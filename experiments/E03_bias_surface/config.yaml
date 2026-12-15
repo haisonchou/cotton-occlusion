@@ -1,0 +1,4 @@
+# E03_bias_surface
+seed: 0
+out: out
+# 参数按实验需要覆盖，未写的用 src/cotton/model.py 的默认值（田间标定版见 E01）

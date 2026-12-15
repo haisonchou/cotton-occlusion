@@ -1,0 +1,3 @@
+camera,distance_m,fov_y_deg,ground_extent_m
+close,1.6,45.0,1.3254833995939042
+far,20.0,3.795841275241682,1.3254833995939042

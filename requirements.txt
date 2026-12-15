@@ -1,0 +1,7 @@
+numpy
+pandas
+matplotlib
+PyYAML
+Pillow
+opencv-python-headless
+statsmodels

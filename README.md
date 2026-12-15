@@ -51,9 +51,9 @@ More figures: [camera-model curves](figures/extra/E19_camera_curves.webp) · [ca
 
 ## Videos
 
-[![Canopy growth and elevation sweep](videos/posters/01_growth_and_view_sweep.webp)](videos/01_growth_and_view_sweep.webp)
+[![Canopy growth and elevation sweep storyboard](videos/posters/01_growth_storyboard.webp)](videos/posters/01_growth_storyboard.webp)
 
-*15-second growth and elevation sweep (animated WebP): one canopy from thermal time 250 to 1150 °C·d at nadir, then elevations 90°→15° along rows. [Open animation](videos/01_growth_and_view_sweep.webp) · [Video notes](videos/README.md)*
+*Storyboard of the 15-second growth and elevation sweep: one canopy from thermal time 250 to 1150 °C·d at nadir, then elevations 90°→15° along rows. The full animation is part of the submission video package; see [Video notes](videos/README.md).*
 
 Additional camera-model, calibration-transfer, and composition videos are planned in [videos/README.md](videos/README.md). Videos are illustrative; none of the paper's results depends on them.
 

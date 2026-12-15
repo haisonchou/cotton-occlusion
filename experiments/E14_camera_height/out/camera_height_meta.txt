@@ -1,0 +1,2 @@
+far_distance_m=20.0
+far_fov_y_deg=3.795841

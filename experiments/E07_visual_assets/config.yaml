@@ -1,0 +1,9 @@
+# E07_visual_assets
+res: 512
+dist: 1.60
+crop: 0.06
+tt: 1150.0
+views:
+  - {label: "nadir (90)", el: 90.0, az: 0.0}
+  - {label: "60 along rows", el: 60.0, az: 0.0}
+  - {label: "60 across rows", el: 60.0, az: 90.0}

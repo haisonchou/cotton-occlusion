@@ -1,0 +1,1686 @@
+meta:
+  generated: '2026-12-15'
+  note: D9 更正拓扑后（10 枝×1 铃）全部重跑；2026-12-13 三期积温改由数据集气象文件派生并重跑 E05； 株高改为 14 株均值（与田间 50 株均值同口径）；数值与 PDF 同源
+numbers:
+  calib.height.model:
+    value: 0.7271
+    unit: m
+    fmt: '%.2f'
+    status: final
+    source: E01
+    note: 14 株株高的均值（田间 0.79 为 50 株均值）
+  calib.height.field:
+    value: 0.7934
+    unit: m
+    fmt: '%.2f'
+    status: final
+    source: E01
+  calib.bolls.model:
+    value: 10.0
+    unit: per plant
+    fmt: '%.1f'
+    status: final
+    source: E01
+  calib.bolls.field:
+    value: 8.2514
+    unit: per plant
+    fmt: '%.1f'
+    status: final
+    source: E01
+  calib.nodes:
+    value: 16.0
+    unit: ''
+    fmt: '%d'
+    status: final
+    source: E01
+  calib.internode:
+    value: 5.5807
+    unit: cm
+    fmt: '%.1f'
+    status: final
+    source: E01
+  calib.leaf_angle:
+    value: 65.9
+    unit: deg
+    fmt: '%.0f'
+    status: final
+    source: E01
+  calib.branch_angle:
+    value: 56.7
+    unit: deg
+    fmt: '%.0f'
+    status: final
+    source: E01
+  calib.density:
+    value: 18.5267
+    unit: plants m-2
+    fmt: '%.1f'
+    status: final
+    source: E01
+  calib.open_model:
+    value: 1.0
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E01
+  calib.open_field:
+    value: 0.9524
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E01
+  calib.tt_harvest:
+    value: 2452.1
+    unit: degC d
+    fmt: '%d'
+    status: final
+    source: E01
+    note: GDD10（base 10 °C）自 2024-04-20 至 2024-09-25，由数据集 Weather.csv 累加
+  calib.tt_mid:
+    value: 1150
+    unit: degC d
+    fmt: '%d'
+    status: final
+    source: E01
+    note: 模型中 50% 棉铃吐絮的冠层状态（用于偏差曲面），不对应具体历期
+  valid.white.0630.model:
+    value: 0.0023
+    unit: ''
+    fmt: '%.3f'
+    status: final
+    source: E05
+  valid.white.0630.field:
+    value: 0.0049
+    unit: ''
+    fmt: '%.3f'
+    status: final
+    source: E05
+  valid.white.0730.model:
+    value: 0.0428
+    unit: ''
+    fmt: '%.3f'
+    status: final
+    source: E05
+  valid.white.0730.field:
+    value: 0.0218
+    unit: ''
+    fmt: '%.3f'
+    status: final
+    source: E05
+  valid.white.0930.model:
+    value: 0.129
+    unit: ''
+    fmt: '%.3f'
+    status: final
+    source: E05
+  valid.white.0930.field:
+    value: 0.2176
+    unit: ''
+    fmt: '%.3f'
+    status: final
+    source: E05
+  valid.green.0630.model:
+    value: 0.1996
+    unit: ''
+    fmt: '%.3f'
+    status: final
+    source: E05
+  valid.green.0630.field:
+    value: 0.88
+    unit: ''
+    fmt: '%.3f'
+    status: final
+    source: E05
+  valid.green.0730.model:
+    value: 0.1618
+    unit: ''
+    fmt: '%.3f'
+    status: final
+    source: E05
+  valid.green.0730.field:
+    value: 0.3272
+    unit: ''
+    fmt: '%.3f'
+    status: final
+    source: E05
+  valid.green.0930.model:
+    value: 0.0325
+    unit: ''
+    fmt: '%.3f'
+    status: final
+    source: E05
+  valid.green.0930.field:
+    value: 0.0052
+    unit: ''
+    fmt: '%.3f'
+    status: final
+    source: E05
+  valid.wg.0930.model:
+    value: 0.7988
+    unit: ''
+    fmt: '%.3f'
+    status: final
+    source: E05
+  readout.area.nadir.t15:
+    value: 1.34
+    unit: ''
+    fmt: '%.2f'
+    status: deprecated
+    source: E04
+  readout.count.nadir.t15:
+    value: 0.72
+    unit: ''
+    fmt: '%.2f'
+    status: deprecated
+    source: E04
+  readout.det.nadir.t15:
+    value: 0.76
+    unit: ''
+    fmt: '%.2f'
+    status: deprecated
+    source: E04
+  sens.range.t12:
+    value:
+    - 1.14
+    - 1.67
+    unit: ''
+    fmt: '%.2f'
+    status: deprecated
+    source: E02
+  sens.range.t15:
+    value:
+    - 0.67
+    - 1.21
+    unit: ''
+    fmt: '%.2f'
+    status: deprecated
+    source: E02
+  sens.range.t18:
+    value:
+    - 0.05
+    - 0.26
+    unit: ''
+    fmt: '%.2f'
+    status: deprecated
+    source: E02
+  ob.nadir.intact:
+    value: 0.3032
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E03
+    note: azimuth invariant
+  ob.el60.az0:
+    value: 0.5368
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E03
+    note: along rows
+  ob.el60.az45:
+    value: 0.6688
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E03
+  ob.el60.az90:
+    value: 0.7471
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E03
+    note: across rows
+  ob.el60.az135:
+    value: 0.7102
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E03
+  ob.ratio.across_over_along.60:
+    value: 1.3919
+    unit: ''
+    fmt: '%.1f'
+    status: final
+    source: E03
+    note: across-rows / along-rows; >1 means across is closer to unbiased
+  site.lat:
+    value: 44.2
+    unit: deg N
+    fmt: '%.1f'
+    status: final
+    source: DATA
+  site.lon:
+    value: 87.3
+    unit: deg E
+    fmt: '%.1f'
+    status: final
+    source: DATA
+  site.elev:
+    value: 572.8
+    unit: m
+    fmt: '%.1f'
+    status: final
+    source: DATA
+  site.plots:
+    value: 22.0
+    unit: ''
+    fmt: '%d'
+    status: final
+    source: E01
+  site.quadrats:
+    value: 66.0
+    unit: ''
+    fmt: '%d'
+    status: final
+    source: E01
+  readout.area.nadir:
+    value: 0.3032
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E04
+  readout.count.nadir:
+    value: 1.0667
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E04
+  readout.det.nadir:
+    value: 1.3333
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E04
+  readout.area.worst:
+    value: 0.2965
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E04
+    note: worst nadir case in the grid
+  readout.area.max:
+    value: 1.8793
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E04
+    note: grid maximum (topping 12, defoliation 0.3, 15 deg, across rows)
+  sens.overall.min:
+    value: 0.0973
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E02
+  sens.overall.max:
+    value: 0.9913
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E02
+  sens.leaflen.plus.min:
+    value: 0.114
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E02
+  sens.leaflen.plus.max:
+    value: 0.3372
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E02
+  sens.pitch.min:
+    value: 0.1438
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E02
+  sens.pitch.max:
+    value: 0.8839
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E02
+  ob.nadir.t15.defol0:
+    value: 0.85
+    unit: ''
+    fmt: '%.2f'
+    status: deprecated
+    source: E03
+    note: 旧拓扑（每三节一果枝），已被 ob.nadir.intact=0.30 取代
+  ob.nadir.t15.defol06:
+    value: 0.71
+    unit: ''
+    fmt: '%.2f'
+    status: deprecated
+    source: E03
+    note: 旧拓扑，未入稿
+  ob.nadir.t15.defol09:
+    value: 0.8
+    unit: ''
+    fmt: '%.2f'
+    status: deprecated
+    source: E03
+    note: 旧拓扑，未入稿；见 ob.nadir.defol9=0.55
+  calib.branches.model:
+    value: 10.0
+    unit: per plant
+    fmt: '%.1f'
+    status: final
+    source: E01
+  calib.branches.field:
+    value: 10.86
+    unit: per plant
+    fmt: '%.1f'
+    status: final
+    source: E01
+  calib.lai:
+    value: 2.3178
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E01
+  ob.el15.az0:
+    value: 1.5139
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E03
+    note: grazing view
+  ob.nadir.defol9:
+    value: 0.55
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E03
+    note: topping 15, defoliation 0.9, density 18.5
+  ob.bollrestricted.nadir:
+    value: 1.0511
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E03
+    note: Vb/Tb, boll area only; topping 15, density 18.5, intact, 384 px
+  ob.bollrestricted.el45:
+    value: 0.952
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E03
+    note: Vb/Tb, boll area only; 45 deg along rows
+  ob.bollrestricted.el15:
+    value: 0.9843
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E03
+    note: Vb/Tb, boll area only; 15 deg along rows
+  readout.area.el60:
+    value: 0.5368
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E04
+    note: 60 deg along rows; E04 mask figure frame
+  readout.count.el60:
+    value: 0.9831
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E04
+    note: 60 deg along rows; E04 mask figure frame
+  readout.det.el60:
+    value: 1.2941
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E04
+    note: 60 deg along rows; E04 mask figure frame (17/140 detected)
+  sens.overall.t15.min:
+    value: 0.0973
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E02
+    note: nadir, reference topping 15, all variants
+  sens.overall.t15.max:
+    value: 0.8335
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E02
+    note: nadir, reference topping 15, all variants
+  sens.branch.min:
+    value: 0.0973
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E02
+    note: branch angle +15 deg, topping 15, nadir
+  sens.branch.max:
+    value: 0.963
+    unit: ''
+    fmt: '%.2f'
+    status: final
+    source: E02
+    note: branch angle -15 deg, topping 12, nadir
+  valid.wg.0630.model:
+    value: 0.0115
+    fmt: '%.3f'
+    source: E05
+    status: final
+  valid.wg.0630.field:
+    value: 0.0055
+    fmt: '%.3f'
+    source: E05
+    status: final
+  valid.wg.0630.ratio:
+    value: 2.0689
+    fmt: '%.1f'
+    source: E05
+    status: final
+  valid.wg.0730.model:
+    value: 0.2093
+    fmt: '%.3f'
+    source: E05
+    status: final
+  valid.wg.0730.field:
+    value: 0.0623
+    fmt: '%.3f'
+    source: E05
+    status: final
+  valid.wg.0730.ratio:
+    value: 3.3579
+    fmt: '%.1f'
+    source: E05
+    status: final
+  valid.wg.0930.field:
+    value: 0.9765
+    fmt: '%.3f'
+    source: E05
+    status: final
+  valid.wg.0930.ratio:
+    value: 0.818
+    fmt: '%.1f'
+    source: E05
+    status: final
+  calib.height.model.sd:
+    value: 0.0155
+    fmt: '%.2f'
+    source: E01
+    status: final
+  calib.height.field.sd:
+    value: 0.0704
+    fmt: '%.2f'
+    source: E01
+    status: final
+  calib.bolls.model.sd:
+    value: 0.0
+    fmt: '%.1f'
+    source: E01
+    status: final
+  calib.bolls.field.sd:
+    value: 2.7658
+    fmt: '%.1f'
+    source: E01
+    status: final
+  calib.branches.model.sd:
+    value: 0.0
+    fmt: '%.1f'
+    source: E01
+    status: final
+  calib.branches.field.sd:
+    value: 3.017
+    fmt: '%.1f'
+    source: E01
+    status: final
+  calib.internode.field.sd:
+    value: 2.1696
+    fmt: '%.1f'
+    source: E01
+    status: final
+  calib.leaf_angle.field.sd:
+    value: 19.5828
+    fmt: '%.1f'
+    source: E01
+    status: final
+  calib.leaf_angle.field.iqr:
+    value: 24.9
+    fmt: '%.0f'
+    source: E01
+    status: final
+  calib.branch_angle.field.sd:
+    value: 12.4207
+    fmt: '%.1f'
+    source: E01
+    status: final
+  calib.branch_angle.field.iqr:
+    value: 18.0
+    fmt: '%.0f'
+    source: E01
+    status: final
+  calib.density.field.sd:
+    value: 5.7238
+    fmt: '%.1f'
+    source: E01
+    status: final
+  calib.open_model.sd:
+    value: 0.0
+    fmt: '%.2f'
+    source: E01
+    status: final
+  calib.open_field.sd:
+    value: 0.0514
+    fmt: '%.2f'
+    source: E01
+    status: final
+  ob.seed.nadir:
+    value: 0.3279
+    fmt: '%.2f'
+    source: E10
+    status: final
+  ob.seed.nadir.lo:
+    value: 0.3111
+    fmt: '%.2f'
+    source: E10
+    status: final
+  ob.seed.nadir.hi:
+    value: 0.3448
+    fmt: '%.2f'
+    source: E10
+    status: final
+  ob.seed.nadir.bollrestricted:
+    value: 1.0525
+    fmt: '%.2f'
+    source: E10
+    status: final
+  ob.seed.nadir.bollrestricted.lo:
+    value: 1.0341
+    fmt: '%.2f'
+    source: E10
+    status: final
+  ob.seed.nadir.bollrestricted.hi:
+    value: 1.0708
+    fmt: '%.2f'
+    source: E10
+    status: final
+  ob.seed.nadir.count:
+    value: 0.9586
+    fmt: '%.2f'
+    source: E10
+    status: final
+  ob.seed.nadir.count.lo:
+    value: 0.9094
+    fmt: '%.2f'
+    source: E10
+    status: final
+  ob.seed.nadir.count.hi:
+    value: 1.0078
+    fmt: '%.2f'
+    source: E10
+    status: final
+  ob.seed.nadir.det:
+    value: 1.7881
+    fmt: '%.2f'
+    source: E10
+    status: final
+  ob.seed.nadir.det.lo:
+    value: 1.6428
+    fmt: '%.2f'
+    source: E10
+    status: final
+  ob.seed.nadir.det.hi:
+    value: 1.9334
+    fmt: '%.2f'
+    source: E10
+    status: final
+  ob.seed.el45:
+    value: 0.9583
+    fmt: '%.2f'
+    source: E10
+    status: final
+  ob.seed.el45.lo:
+    value: 0.9263
+    fmt: '%.2f'
+    source: E10
+    status: final
+  ob.seed.el45.hi:
+    value: 0.9903
+    fmt: '%.2f'
+    source: E10
+    status: final
+  ob.seed.el15:
+    value: 1.5437
+    fmt: '%.2f'
+    source: E10
+    status: final
+  ob.seed.el15.lo:
+    value: 1.5121
+    fmt: '%.2f'
+    source: E10
+    status: final
+  ob.seed.el15.hi:
+    value: 1.5754
+    fmt: '%.2f'
+    source: E10
+    status: final
+  ob.seed.el60.az0:
+    value: 0.6035
+    fmt: '%.2f'
+    source: E10
+    status: final
+  ob.seed.el60.az45:
+    value: 0.7186
+    fmt: '%.2f'
+    source: E10
+    status: final
+  ob.seed.el60.az90:
+    value: 0.7682
+    fmt: '%.2f'
+    source: E10
+    status: final
+  ob.seed.el60.az135:
+    value: 0.706
+    fmt: '%.2f'
+    source: E10
+    status: final
+  ob.seed.ratio.across_over_along.60:
+    value: 1.2728
+    fmt: '%.1f'
+    source: E10
+    status: final
+  ob.seed.el60.az0.lo:
+    value: 0.5782
+    fmt: '%.2f'
+    source: E10
+    status: final
+  ob.seed.el60.az0.hi:
+    value: 0.6288
+    fmt: '%.2f'
+    source: E10
+    status: final
+  readout.err.area.nadir:
+    value: -45.5781
+    fmt: '%.1f'
+    source: E10
+    status: final
+  readout.err.area.nadir.lo:
+    value: -45.8051
+    fmt: '%.1f'
+    source: E10
+    status: final
+  readout.err.area.nadir.hi:
+    value: -45.351
+    fmt: '%.1f'
+    source: E10
+    status: final
+  readout.err.count.nadir:
+    value: -2.0705
+    fmt: '%.1f'
+    source: E10
+    status: final
+  readout.err.count.nadir.lo:
+    value: -4.5294
+    fmt: '%.1f'
+    source: E10
+    status: final
+  readout.err.count.nadir.hi:
+    value: 0.3884
+    fmt: '%.1f'
+    source: E10
+    status: final
+  readout.err.det.nadir:
+    value: 39.404
+    fmt: '%.1f'
+    source: E10
+    status: final
+  readout.err.det.nadir.lo:
+    value: 32.1381
+    fmt: '%.1f'
+    source: E10
+    status: final
+  readout.err.det.nadir.hi:
+    value: 46.67
+    fmt: '%.1f'
+    source: E10
+    status: final
+  readout.err.area.el60:
+    value: -41.8635
+    fmt: '%.1f'
+    source: E10
+    status: final
+  readout.err.area.el60.lo:
+    value: -42.1928
+    fmt: '%.1f'
+    source: E10
+    status: final
+  readout.err.area.el60.hi:
+    value: -41.5342
+    fmt: '%.1f'
+    source: E10
+    status: final
+  readout.err.count.el60:
+    value: -2.0504
+    fmt: '%.1f'
+    source: E10
+    status: final
+  readout.err.count.el60.lo:
+    value: -3.4276
+    fmt: '%.1f'
+    source: E10
+    status: final
+  readout.err.count.el60.hi:
+    value: -0.6732
+    fmt: '%.1f'
+    source: E10
+    status: final
+  readout.err.det.el60:
+    value: 13.0884
+    fmt: '%.1f'
+    source: E10
+    status: final
+  readout.err.det.el60.lo:
+    value: 9.3157
+    fmt: '%.1f'
+    source: E10
+    status: final
+  readout.err.det.el60.hi:
+    value: 16.8612
+    fmt: '%.1f'
+    source: E10
+    status: final
+  readout.err.area.el45:
+    value: -37.0801
+    fmt: '%.1f'
+    source: E10
+    status: final
+  readout.err.area.el45.lo:
+    value: -37.4925
+    fmt: '%.1f'
+    source: E10
+    status: final
+  readout.err.area.el45.hi:
+    value: -36.6677
+    fmt: '%.1f'
+    source: E10
+    status: final
+  readout.err.count.el45:
+    value: 0.4527
+    fmt: '%.1f'
+    source: E10
+    status: final
+  readout.err.count.el45.lo:
+    value: -0.6464
+    fmt: '%.1f'
+    source: E10
+    status: final
+  readout.err.count.el45.hi:
+    value: 1.5517
+    fmt: '%.1f'
+    source: E10
+    status: final
+  readout.err.det.el45:
+    value: 7.728
+    fmt: '%.1f'
+    source: E10
+    status: final
+  readout.err.det.el45.lo:
+    value: 6.2645
+    fmt: '%.1f'
+    source: E10
+    status: final
+  readout.err.det.el45.hi:
+    value: 9.1915
+    fmt: '%.1f'
+    source: E10
+    status: final
+  sens.joint.nadir.p05:
+    value: 0.1019
+    fmt: '%.2f'
+    source: E11
+    status: final
+  sens.joint.nadir.p50:
+    value: 0.4879
+    fmt: '%.2f'
+    source: E11
+    status: final
+  sens.joint.nadir.p95:
+    value: 1.031
+    fmt: '%.2f'
+    source: E11
+    status: final
+  sens.joint.el60.p05:
+    value: 0.2543
+    fmt: '%.2f'
+    source: E11
+    status: final
+  sens.joint.el60.p50:
+    value: 0.6534
+    fmt: '%.2f'
+    source: E11
+    status: final
+  sens.joint.el60.p95:
+    value: 1.0403
+    fmt: '%.2f'
+    source: E11
+    status: final
+  sens.joint.el45.p05:
+    value: 0.6284
+    fmt: '%.2f'
+    source: E11
+    status: final
+  sens.joint.el45.p50:
+    value: 0.9498
+    fmt: '%.2f'
+    source: E11
+    status: final
+  sens.joint.el45.p95:
+    value: 1.2085
+    fmt: '%.2f'
+    source: E11
+    status: final
+  sens.joint.el30.p05:
+    value: 1.1315
+    fmt: '%.2f'
+    source: E11
+    status: final
+  sens.joint.el30.p50:
+    value: 1.3169
+    fmt: '%.2f'
+    source: E11
+    status: final
+  sens.joint.el30.p95:
+    value: 1.421
+    fmt: '%.2f'
+    source: E11
+    status: final
+  sens.joint.across45.p05:
+    value: 0.9174
+    fmt: '%.2f'
+    source: E11
+    status: final
+  sens.joint.across45.p50:
+    value: 1.2267
+    fmt: '%.2f'
+    source: E11
+    status: final
+  sens.joint.across45.p95:
+    value: 1.5147
+    fmt: '%.2f'
+    source: E11
+    status: final
+  camera.nadir.close:
+    value: 0.3279
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camera.nadir.far:
+    value: 0.0669
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camera.el45.close:
+    value: 0.9583
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camera.el45.far:
+    value: 0.8236
+    fmt: '%.2f'
+    source: E19
+    status: final
+  leaf.transp.nadir:
+    value: 2.4073
+    fmt: '%.2f'
+    source: E15
+    status: final
+  leaf.transp.el45:
+    value: 2.5194
+    fmt: '%.2f'
+    source: E15
+    status: final
+  stage.nadir.20:
+    value: 0.1689
+    fmt: '%.2f'
+    source: E13
+    status: final
+  stage.el45.20:
+    value: 0.6894
+    fmt: '%.2f'
+    source: E13
+    status: final
+  stage.nadir.80:
+    value: 0.3882
+    fmt: '%.2f'
+    source: E13
+    status: final
+  stage.el45.80:
+    value: 1.1091
+    fmt: '%.2f'
+    source: E13
+    status: final
+  decision.40.nadir.err_pp:
+    value: -37.058
+    fmt: '%.1f'
+    source: E13
+    status: final
+  decision.40.nadir.days:
+    value: 11.0
+    fmt: '%.0f'
+    source: E13
+    status: final
+  decision.40.el45.err_pp:
+    value: -30.2789
+    fmt: '%.1f'
+    source: E13
+    status: final
+  decision.40.el45.days:
+    value: 9.0
+    fmt: '%.0f'
+    source: E13
+    status: final
+  decision.60.nadir.err_pp:
+    value: -55.5895
+    fmt: '%.1f'
+    source: E13
+    status: final
+  decision.60.nadir.days:
+    value: 14.0
+    fmt: '%.0f'
+    source: E13
+    status: final
+  decision.60.el45.err_pp:
+    value: -44.0899
+    fmt: '%.1f'
+    source: E13
+    status: final
+  decision.60.el45.days:
+    value: 11.0
+    fmt: '%.0f'
+    source: E13
+    status: final
+  det.thresh.nadir.min:
+    value: 13.6364
+    fmt: '%.1f'
+    source: E09
+    status: final
+  det.thresh.nadir.max:
+    value: 50.0
+    fmt: '%.1f'
+    source: E09
+    status: final
+  density_topping.intact.min:
+    value: 0.8876
+    fmt: '%.2f'
+    source: E12
+    status: final
+  density_topping.intact.max:
+    value: 1.0599
+    fmt: '%.2f'
+    source: E12
+    status: final
+  density_topping.all.min:
+    value: 0.7794
+    fmt: '%.2f'
+    source: E12
+    status: final
+  density_topping.all.max:
+    value: 1.0599
+    fmt: '%.2f'
+    source: E12
+    status: final
+  regression.r2.nadir:
+    value: 0.7575
+    fmt: '%.2f'
+    source: E17
+    status: final
+  regression.rmse.nadir:
+    value: 0.156
+    fmt: '%.2f'
+    source: E17
+    status: final
+  regression.r2.el45:
+    value: 0.8557
+    fmt: '%.2f'
+    source: E17
+    status: final
+  regression.rmse.el45:
+    value: 0.0759
+    fmt: '%.2f'
+    source: E17
+    status: final
+  regression.r2.el30:
+    value: 0.7872
+    fmt: '%.2f'
+    source: E17
+    status: final
+  regression.rmse.el30:
+    value: 0.0495
+    fmt: '%.2f'
+    source: E17
+    status: final
+  regression.r2.across45:
+    value: 0.8839
+    fmt: '%.2f'
+    source: E17
+    status: final
+  regression.rmse.across45:
+    value: 0.0749
+    fmt: '%.2f'
+    source: E17
+    status: final
+  boundary.nadir.min:
+    value: 0.2404
+    fmt: '%.2f'
+    source: E18
+    status: final
+  boundary.nadir.max:
+    value: 0.3477
+    fmt: '%.2f'
+    source: E18
+    status: final
+  boundary.el30.min:
+    value: 1.1991
+    fmt: '%.2f'
+    source: E18
+    status: final
+  boundary.el30.max:
+    value: 1.3336
+    fmt: '%.2f'
+    source: E18
+    status: final
+  boundary.el15.min:
+    value: 1.5005
+    fmt: '%.2f'
+    source: E18
+    status: final
+  boundary.el15.max:
+    value: 1.5541
+    fmt: '%.2f'
+    source: E18
+    status: final
+  camera.nadir.close.lo:
+    value: 0.3111
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camera.nadir.close.hi:
+    value: 0.3448
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camera.el45.close.lo:
+    value: 0.9263
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camera.el45.close.hi:
+    value: 0.9903
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camera.el30.close:
+    value: 1.3423
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camera.el30.close.lo:
+    value: 1.3082
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camera.el30.close.hi:
+    value: 1.3763
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camera.el15.close:
+    value: 1.5437
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camera.el15.close.lo:
+    value: 1.5121
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camera.el15.close.hi:
+    value: 1.5754
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camera.best.el.close:
+    value: 45.0
+    fmt: '%.0f'
+    source: E19
+    status: final
+  camera.nadir.far.lo:
+    value: 0.0566
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camera.nadir.far.hi:
+    value: 0.0773
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camera.el45.far.lo:
+    value: 0.7892
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camera.el45.far.hi:
+    value: 0.858
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camera.el30.far:
+    value: 1.0991
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camera.el30.far.lo:
+    value: 1.062
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camera.el30.far.hi:
+    value: 1.1362
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camera.el15.far:
+    value: 1.2192
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camera.el15.far.lo:
+    value: 1.1885
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camera.el15.far.hi:
+    value: 1.25
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camera.best.el.far:
+    value: 30.0
+    fmt: '%.0f'
+    source: E19
+    status: final
+  calib.err.close.nadir:
+    value: 2.2712
+    fmt: '%.1f'
+    source: E20
+    status: final
+  calib.err.close.el45:
+    value: 94.0439
+    fmt: '%.1f'
+    source: E20
+    status: final
+  calib.err.close.el30:
+    value: 149.9783
+    fmt: '%.1f'
+    source: E20
+    status: final
+  calib.err.close.el15:
+    value: 179.3285
+    fmt: '%.1f'
+    source: E20
+    status: final
+  calib.err.far.nadir:
+    value: -16.0049
+    fmt: '%.1f'
+    source: E20
+    status: final
+  calib.err.far.el45:
+    value: 187.5334
+    fmt: '%.1f'
+    source: E20
+    status: final
+  calib.err.far.el30:
+    value: 261.6482
+    fmt: '%.1f'
+    source: E20
+    status: final
+  calib.err.far.el15:
+    value: 293.9645
+    fmt: '%.1f'
+    source: E20
+    status: final
+  decision_cal.close.nadir.40.days:
+    value: 1.9
+    fmt: '%.1f'
+    source: E20
+    status: final
+  decision_cal.close.nadir.60.days:
+    value: 2.0
+    fmt: '%.1f'
+    source: E20
+    status: final
+  decision_cal.close.el45.40.days:
+    value: -6.6
+    fmt: '%.1f'
+    source: E20
+    status: final
+  decision_cal.close.el45.60.days:
+    value: -10.1
+    fmt: '%.1f'
+    source: E20
+    status: final
+  decision_cal.far.nadir.40.days:
+    value: 5.4
+    fmt: '%.1f'
+    source: E20
+    status: final
+  decision_cal.far.nadir.60.days:
+    value: 2.7
+    fmt: '%.1f'
+    source: E20
+    status: final
+  decision_cal.far.el45.40.days:
+    value: -8.0
+    fmt: '%.1f'
+    source: E20
+    status: final
+  decision_cal.far.el45.60.days:
+    value: -13.1
+    fmt: '%.1f'
+    source: E20
+    status: final
+  camera.el60.az0.close:
+    value: 0.6035
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camera.el60.az90.close:
+    value: 0.7682
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camera.el60.ratio.close:
+    value: 1.2728
+    fmt: '%.1f'
+    source: E19
+    status: final
+  camera.el60.az0.far:
+    value: 0.5047
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camera.el60.az90.far:
+    value: 1.0122
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camera.el60.ratio.far:
+    value: 2.0057
+    fmt: '%.1f'
+    source: E19
+    status: final
+  camjoint.close.nadir.p05:
+    value: 0.0933
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camjoint.close.nadir.p50:
+    value: 0.4766
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camjoint.close.nadir.p95:
+    value: 1.0635
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camjoint.close.el45.p05:
+    value: 0.6295
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camjoint.close.el45.p50:
+    value: 0.9364
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camjoint.close.el45.p95:
+    value: 1.2678
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camjoint.close.el30.p05:
+    value: 1.128
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camjoint.close.el30.p50:
+    value: 1.3124
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camjoint.close.el30.p95:
+    value: 1.453
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camjoint.close.el15.p05:
+    value: 1.4065
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camjoint.close.el15.p50:
+    value: 1.5008
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camjoint.close.el15.p95:
+    value: 1.597
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camjoint.close.across45.p05:
+    value: 0.8811
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camjoint.close.across45.p50:
+    value: 1.2167
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camjoint.close.across45.p95:
+    value: 1.483
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camjoint.far.nadir.p05:
+    value: 0.0042
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camjoint.far.nadir.p50:
+    value: 0.171
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camjoint.far.nadir.p95:
+    value: 1.1221
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camjoint.far.el45.p05:
+    value: 0.6153
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camjoint.far.el45.p50:
+    value: 0.8427
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camjoint.far.el45.p95:
+    value: 1.2368
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camjoint.far.el30.p05:
+    value: 0.9153
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camjoint.far.el30.p50:
+    value: 1.1095
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camjoint.far.el30.p95:
+    value: 1.2982
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camjoint.far.el15.p05:
+    value: 1.1778
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camjoint.far.el15.p50:
+    value: 1.2754
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camjoint.far.el15.p95:
+    value: 1.3635
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camjoint.far.across45.p05:
+    value: 0.9785
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camjoint.far.across45.p50:
+    value: 1.3395
+    fmt: '%.2f'
+    source: E19
+    status: final
+  camjoint.far.across45.p95:
+    value: 1.6071
+    fmt: '%.2f'
+    source: E19
+    status: final
+  calib.fit.close.nadir.r2:
+    value: 0.9318
+    fmt: '%.2f'
+    source: E20
+    status: final
+  calib.fit.far.nadir.r2:
+    value: 0.726
+    fmt: '%.2f'
+    source: E20
+    status: final
+  camera20.white_ratio.close:
+    value: 1.9695
+    fmt: '%.2f'
+    source: E26
+    status: final
+  camera20.green_ratio.close:
+    value: 0.4946
+    fmt: '%.2f'
+    source: E26
+    status: final
+  camera20.wg_ratio.close:
+    value: 3.3579
+    fmt: '%.2f'
+    source: E26
+    status: final
+  camera20.white_ratio.far:
+    value: 1.1923
+    fmt: '%.2f'
+    source: E26
+    status: final
+  camera20.green_ratio.far:
+    value: 0.3339
+    fmt: '%.2f'
+    source: E26
+    status: final
+  camera20.wg_ratio.far:
+    value: 3.0773
+    fmt: '%.2f'
+    source: E26
+    status: final
+  oracle.bias.20.nadir:
+    value: 2.1235
+    fmt: '%.1f'
+    source: E22
+    status: final
+  oracle.bias.20.el45:
+    value: 4.691
+    fmt: '%.1f'
+    source: E22
+    status: final
+  oracle.bias.50.nadir:
+    value: -2.0705
+    fmt: '%.1f'
+    source: E22
+    status: final
+  oracle.bias.50.el45:
+    value: 0.4527
+    fmt: '%.1f'
+    source: E22
+    status: final
+  oracle.bias.80.nadir:
+    value: -9.791
+    fmt: '%.1f'
+    source: E22
+    status: final
+  oracle.bias.80.el45:
+    value: -7.7428
+    fmt: '%.1f'
+    source: E22
+    status: final
+  detector.nsettings.close.nadir:
+    value: 3.0
+    fmt: '%.0f'
+    source: E22
+    status: final
+  detector.min_recall.close.nadir:
+    value: 0.27
+    fmt: '%.2f'
+    source: E22
+    status: final
+  detector.nsettings.far.nadir:
+    value: 0.0
+    fmt: '%.0f'
+    source: E22
+    status: final
+  regression.transfer.max_r2:
+    value: 0.7657
+    fmt: '%.2f'
+    source: E23
+    status: final
+  regression.transfer.n_positive:
+    value: 7.0
+    fmt: '%.0f'
+    source: E23
+    status: final
+  regression.transfer.n_pair:
+    value: 44.0
+    fmt: '%.0f'
+    source: E23
+    status: final
+  regression.within.r2.min:
+    value: 0.4307
+    fmt: '%.2f'
+    source: E23
+    status: final
+  regression.within.r2.max:
+    value: 0.8993
+    fmt: '%.2f'
+    source: E23
+    status: final
+  sens.emp.close.el45.p05:
+    value: 0.6689
+    fmt: '%.2f'
+    source: E21
+    status: final
+  sens.emp.close.el45.p50:
+    value: 0.8564
+    fmt: '%.2f'
+    source: E21
+    status: final
+  sens.emp.close.el45.p95:
+    value: 1.1493
+    fmt: '%.2f'
+    source: E21
+    status: final
+  sens.emp.close.nadir.p05:
+    value: 0.0933
+    fmt: '%.2f'
+    source: E21
+    status: final
+  sens.emp.close.nadir.p50:
+    value: 0.364
+    fmt: '%.2f'
+    source: E21
+    status: final
+  sens.emp.close.nadir.p95:
+    value: 0.9583
+    fmt: '%.2f'
+    source: E21
+    status: final
+  sens.emp.far.el30.p05:
+    value: 0.7768
+    fmt: '%.2f'
+    source: E21
+    status: final
+  sens.emp.far.el30.p50:
+    value: 0.9407
+    fmt: '%.2f'
+    source: E21
+    status: final
+  sens.emp.far.el30.p95:
+    value: 1.144
+    fmt: '%.2f'
+    source: E21
+    status: final
+  sens.emp.far.el45.p05:
+    value: 0.6465
+    fmt: '%.2f'
+    source: E21
+    status: final
+  sens.emp.far.el45.p50:
+    value: 0.812
+    fmt: '%.2f'
+    source: E21
+    status: final
+  sens.emp.far.el45.p95:
+    value: 1.1441
+    fmt: '%.2f'
+    source: E21
+    status: final
+  sens.emp.far.nadir.p05:
+    value: 0.0271
+    fmt: '%.2f'
+    source: E21
+    status: final
+  sens.emp.far.nadir.p50:
+    value: 0.2705
+    fmt: '%.2f'
+    source: E21
+    status: final
+  sens.emp.far.nadir.p95:
+    value: 1.112
+    fmt: '%.2f'
+    source: E21
+    status: final
+  leafmatch.close.scale:
+    value: 1.75
+    fmt: '%.2f'
+    source: E24
+    status: final
+  leafmatch.close.wg_ratio:
+    value: 0.1468
+    fmt: '%.2f'
+    source: E24
+    status: final
+  leafmatch.close.ob_nadir:
+    value: 0.0913
+    fmt: '%.2f'
+    source: E24
+    status: final
+  leafmatch.far.scale:
+    value: 2.5
+    fmt: '%.2f'
+    source: E24
+    status: final
+  leafmatch.far.wg_ratio:
+    value: 0.0087
+    fmt: '%.2f'
+    source: E24
+    status: final
+  leafmatch.far.ob_nadir:
+    value: 0.0104
+    fmt: '%.2f'
+    source: E24
+    status: final

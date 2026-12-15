@@ -1,0 +1,4 @@
+date,white,green,n_images,white_thresholds,green_thresholds,denominator
+2024-06-30,0.004897993638675708,0.8800426991583269,5,"V>=0.55,S<=0.10","G>1.10R,G>1.10B,G>=0.20",opaque (alpha>127) plot pixels; full resolution
+2024-07-30,0.021751185046535552,0.3272228315654926,5,"V>=0.55,S<=0.10","G>1.10R,G>1.10B,G>=0.20",opaque (alpha>127) plot pixels; full resolution
+2024-09-30,0.2175542743359884,0.0052306896338321805,4,"V>=0.55,S<=0.10","G>1.10R,G>1.10B,G>=0.20",opaque (alpha>127) plot pixels; full resolution

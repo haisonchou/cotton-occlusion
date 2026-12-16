@@ -5,7 +5,7 @@ Step 2  derive the parameter set from them (no free hand-tuning except where the
         dataset is silent) and print a model-versus-field table
 Step 3  re-run the occlusion-bias sweep on that baseline and write the figures
 
-    python scripts/fieldcal.py --root data/heliang --out out/fieldcal
+    python scripts/fieldcal.py --root data/changji --out out/fieldcal
 """
 
 from __future__ import annotations
@@ -227,7 +227,7 @@ def figures(df, out):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--root", default=r"data/heliang")
+    ap.add_argument("--root", default=r"data/changji")
     ap.add_argument("--out", default="out/fieldcal")
     ap.add_argument("--res", type=int, default=256)
     args = ap.parse_args()

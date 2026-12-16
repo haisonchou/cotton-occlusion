@@ -82,7 +82,6 @@ experiments/      E01–E26: run.py, README, small result tables
 results/tables/   all final CSV tables (T03–T44)
 results/numbers.yaml   single source of truth for every number in the paper
 src/              structural cotton model, renderer, readout metrics
-tools/            table collection, report generation, consistency checks
 docs/             reviewer guide, reproduction, data/licences, limitations
 ```
 
@@ -90,10 +89,9 @@ docs/             reviewer guide, reproduction, data/licences, limitations
 
 ```bash
 python -m pip install -r requirements.txt
-python tools/check_reports.py     # report/table consistency
 ```
 
-Full simulation runs need the public Changji dataset (not redistributed here); see [docs/reproduce.md](docs/reproduce.md) for `HELIANG_ROOT`, experiment commands, runtimes, and the lightweight checks that work without raw data.
+Full simulation runs need the public Changji dataset (not redistributed here); see [docs/reproduce.md](docs/reproduce.md) for `DATA_ROOT`, experiment commands, and runtimes.
 
 ## Data, licences, and scope
 

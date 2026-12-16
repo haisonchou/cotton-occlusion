@@ -47,4 +47,4 @@ The repository contains one six-part report per experiment. The reviewer-facing 
 | E25 | Real image composition | [E25-real-image-composition.md](E25-real-image-composition.md) |
 | E26 | 20 m orthophoto check | [E26-20m-orthophoto-check.md](E26-20m-orthophoto-check.md) |
 
-`tools/check_reports.py` checks that every table is covered by a report and that reports are not older than tables. See the [reviewer guide](../docs/reviewer_guide.md) for the claim → evidence map.
+See the [reviewer guide](../docs/reviewer_guide.md) for the claim → evidence map.

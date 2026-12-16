@@ -38,4 +38,4 @@ Pixel fraction as an estimate of T_count substantially underestimates; oracle co
 The grid uses seed 0; the detector is a hypothetical recall model, not a real detector; T and T_count are different targets and cannot be ranked solely by distance from 1.
 
 ## Reproduction and artifacts
-Run `python experiments\E09_readout_target\run.py`; artifacts `results/tables/T08_readout_target.csv`, `T09_readout_target_summary.csv`, `T18_detector_thresholds_summary.csv`; regenerate tables: `python tools\make_r2_tables.py`.
+Run `python experiments\E09_readout_target\run.py`; artifacts `results/tables/T08_readout_target.csv`, `T09_readout_target_summary.csv`, `T18_detector_thresholds_summary.csv`.

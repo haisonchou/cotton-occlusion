@@ -8,7 +8,6 @@ Videos are illustrative and not required to reproduce any paper result.
 | `01_growth_and_view_sweep.gif` | Same animation as GIF | 15 s | same |
 | `01_growth_and_view_sweep.webp` | Same animation as animated WebP | 15 s | same |
 | `posters/01_growth_and_view_sweep.webp` | Poster frame | — | same |
-| `posters/01_growth_storyboard.webp` | Seven sampled frames | — | same |
 
 The animation is illustrative and no paper result depends on it.
 

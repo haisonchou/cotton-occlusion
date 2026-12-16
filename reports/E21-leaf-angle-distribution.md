@@ -27,4 +27,4 @@ Per-leaf sampling from the empirical distribution gives different intervals than
 Only 3 plants provide leaf angle distributions; per-leaf sampling treats leaves as independent samples; only 5 views tested; no true oblique views; scalar and empirical share other parameter sampling.
 
 ## Reproduction and artifacts
-Run `python experiments\E21_leaf_angle_empirical\run.py`, then `python tools\make_r5_tables.py`; table `T27_leaf_angle_empirical.csv`.
+Run `python experiments\E21_leaf_angle_empirical\run.py`; table `T27_leaf_angle_empirical.csv`.

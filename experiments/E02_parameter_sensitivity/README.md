@@ -1,4 +1,4 @@
-# E02_parameter_sensitivity
+﻿# E02_parameter_sensitivity
 
 **Parameter sensitivity (±20%)**
 
@@ -20,6 +20,6 @@ python experiments\E02_parameter_sensitivity\run.py
 §4.4 Robustness
 
 ## Conventions
-- Read-only raw data (`HELIANG_ROOT`) (see data/README.md), outputs written to this directory's `out/`;
+- Read-only raw data (`DATA_ROOT`) (see data/README.md), outputs written to this directory's `out/`;
 - Change parameters in `config.yaml`, do not modify code;
-- Before numbers enter the manuscript, first put them into `results/tables/`, then have `tools/collect_numbers.py` collect them into `numbers.yaml`.
+- Numbers are stored in `results/tables/` and `results/numbers.yaml`.

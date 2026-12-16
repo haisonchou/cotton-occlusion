@@ -1,4 +1,4 @@
-# Data
+﻿# Data
 
 Raw field data and UAV images are **not** included in this repository. This folder contains the field dictionary; the original data must be obtained from the published dataset.
 
@@ -13,10 +13,10 @@ L. He, R. Xu, Y. Liu, et al., "Comprehensive climate, soil, and management datas
 
 ## Local layout
 
-Set `HELIANG_ROOT` to the dataset root (the folder containing `CottonYield.csv`). The code defaults to `data/heliang` relative to the repository; the raw data are not shipped.
+Set `DATA_ROOT` to the dataset root (the folder containing `CottonYield.csv`). The code defaults to `data/changji` relative to the repository; the raw data are not shipped.
 
 ```text
-$HELIANG_ROOT/
+$DATA_ROOT/
 ├── CottonYield.csv
 ├── Agronomic/Agronomic.csv
 ├── Agronomic/Morphological.csv

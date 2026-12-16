@@ -1,4 +1,4 @@
-# E06_resolution_convergence
+﻿# E06_resolution_convergence
 
 **Rendering Resolution Convergence**
 
@@ -21,6 +21,6 @@ python experiments\E06_resolution_convergence\run.py
 §3.3 Method Description
 
 ## Conventions
-- Read-only raw data (`HELIANG_ROOT`) (see data/README.md), outputs written to this directory's `out/`;
+- Read-only raw data (`DATA_ROOT`) (see data/README.md), outputs written to this directory's `out/`;
 - To change parameters, edit `config.yaml`, do not modify the code;
-- Before numbers enter the manuscript, they first go into `results/tables/`, then are collected into `numbers.yaml` by `tools/collect_numbers.py`.
+- Numbers are stored in `results/tables/` and `results/numbers.yaml`.

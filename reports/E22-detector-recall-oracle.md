@@ -59,4 +59,4 @@ At close nadir, only 3 of 45 threshold settings achieve |error|≤10 points, wit
 The detector is a hypothetical threshold model, not a trained real detector; recall is derived from visible score/area thresholds, not recall in the annotation sense; oracle bias varies with stage and view (with 10 seeds, 20/50/80% nadir is about +2.1/−2.1/−9.8 points, and 45° along-row is about +4.7/+0.5/−7.7 points).
 
 ## Reproduction and artifacts
-Run `python experiments\E22_recall_oracle\run.py`, then `python tools\make_r5_tables.py`; tables `T28_detector_recall_summary.csv`, `T29_oracle_decomposition_summary.csv`, `T43_required_recall.csv`.
+Run `python experiments\E22_recall_oracle\run.py`; tables `T28_detector_recall_summary.csv`, `T29_oracle_decomposition_summary.csv`, `T43_required_recall.csv`.

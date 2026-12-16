@@ -24,7 +24,7 @@ from cotton.render import pose_grid, render_id, openness_metrics     # noqa: E40
 
 use_paper_style()
 
-DATA = os.environ.get("HELIANG_ROOT", r"data/heliang")
+DATA = os.environ.get("DATA_ROOT", r"data/changji")
 FIG = os.path.join(ROOT, "results", "figures", "fig02_sweep3.png")
 
 RES = 512

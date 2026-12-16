@@ -80,4 +80,4 @@ Elevation angle along-row closest to 1: close=45°, far=30°; under the far came
 Two rows of 14 plants, no periodic boundary; far is a narrow-field-of-view camera with the same ground coverage, not a full wide-field-of-view UAV model; no real oblique-view validation.
 
 ## Reproduction and artifacts
-Run `python experiments\E19_camera_model\run.py`, then `python tools\make_r5_tables.py`; tables `T23_camera_height_curve.csv`, `T24_camera_joint_quantiles.csv`, `T38_camera_stage_summary.csv`.
+Run `python experiments\E19_camera_model\run.py`; tables `T23_camera_height_curve.csv`, `T24_camera_joint_quantiles.csv`, `T38_camera_stage_summary.csv`.

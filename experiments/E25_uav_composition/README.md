@@ -1,4 +1,4 @@
-# E25_uav_composition
+﻿# E25_uav_composition
 
 **Local real UAV image inventory audit and three-date composition recalculation (R5-E9)**
 
@@ -8,8 +8,8 @@
 - Provide threshold, denominator, and resolution sensitivity.
 
 ## Inputs
-- `data/heliang\29250797\CSAMD-Database-v1.6\CSAMD-Database-v1.6\Visible&MultiSpecPhotos`
-- The environment variable `HELIANG_ROOT` can be used to change the root directory.
+- `data/changji\29250797\CSAMD-Database-v1.6\CSAMD-Database-v1.6\Visible&MultiSpecPhotos`
+- The environment variable `DATA_ROOT` can be used to change the root directory.
 
 ## Method (fixed protocol)
 - Main analysis: 14 plot-strip visible-light images (5 on 6/30, 5 on 7/30, 4 on 9/30; `Cotton3Dt` visible-light is missing).
@@ -31,8 +31,6 @@
 ```powershell
 python experiments\E25_uav_composition\run.py
 python experiments\E05_three_date_validation\run.py
-python tools\make_r5_tables.py
-python tools\make_reports.py
 ```
 
 ## Notes

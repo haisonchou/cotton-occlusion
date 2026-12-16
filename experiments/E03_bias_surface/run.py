@@ -3,7 +3,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(ROOT, "src"))
-DATA = os.environ.get("HELIANG_ROOT", r"data/heliang")
+DATA = os.environ.get("DATA_ROOT", r"data/changji")
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "out")
 SHEETS = os.path.join(OUT, "sheets")
 for d in (OUT, SHEETS):

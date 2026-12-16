@@ -1,4 +1,4 @@
-# E05_three_date_validation
+﻿# E05_three_date_validation
 
 **Three-date UAV image validation**
 
@@ -21,6 +21,6 @@ python experiments\E05_three_date_validation\run.py
 §4.5 Table 3
 
 ## Conventions
-- Read-only raw data (`HELIANG_ROOT`) (see data/README.md), outputs written to this directory's `out/`;
+- Read-only raw data (`DATA_ROOT`) (see data/README.md), outputs written to this directory's `out/`;
 - Change parameters in `config.yaml`, do not modify code;
-- Numbers must go into `results/tables/` before entering the manuscript, then be collected into `numbers.yaml` by `tools/collect_numbers.py`.
+- Numbers are stored in `results/tables/` and `results/numbers.yaml`.

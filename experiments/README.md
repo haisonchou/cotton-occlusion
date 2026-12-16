@@ -1,6 +1,6 @@
-# Experiment index
+﻿# Experiment index
 
-Each experiment directory contains a `run.py`, a `README.md`, and the small result files used by the paper. Raw field/UAV data are not included; set `HELIANG_ROOT` to rerun. All final tables are in `results/tables/`.
+Each experiment directory contains a `run.py`, a `README.md`, and the small result files used by the paper. Raw field/UAV data are not included; set `DATA_ROOT` to rerun. All final tables are in `results/tables/`.
 
 | ID | Question / content |
 |---|---|
@@ -36,7 +36,7 @@ Key experiments for the main claims: **E19, E20, E21, E22, E23, E24, E25/E26, E1
 Run one experiment (with the dataset available):
 
 ```bash
-export HELIANG_ROOT=/path/to/CSAMD-Database-v1.6
+export DATA_ROOT=/path/to/CSAMD-Database-v1.6
 python experiments/E19_camera_model/run.py
 ```
 

@@ -9,7 +9,7 @@ Part A  three-date validation: model canopy composition versus the UAV images
         (6/30 intact, 7/30 intact, 9/30 fully defoliated)
 Part B  bias surface over defoliation x elevation x topping at mid boll-opening
 
-    python scripts/final_analysis.py --root data/heliang --out out/final
+    python scripts/final_analysis.py --root data/changji --out out/final
 """
 
 from __future__ import annotations
@@ -160,7 +160,7 @@ def figures(df, out):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--root", default=r"data/heliang")
+    ap.add_argument("--root", default=r"data/changji")
     ap.add_argument("--out", default="out/final")
     args = ap.parse_args()
     os.makedirs(args.out, exist_ok=True)

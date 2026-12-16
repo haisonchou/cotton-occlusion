@@ -8,7 +8,7 @@
 
 ## Extra figures (`figures/extra/`)
 
-Generated from the released CSV tables by `tools/make_public_figures.py`.
+Generated from the released CSV tables.
 
 | Figure | Experiment | Content | Source |
 |---|---|---|---|

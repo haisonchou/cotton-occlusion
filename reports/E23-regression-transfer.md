@@ -80,4 +80,4 @@ Same-view R² is 0.43–0.90; across views/cameras only 7/44 combinations yield 
 Features are model parameters rather than RGB-measurable features; linear model, only 100 samples, limited parameter range; no real field detector.
 
 ## Reproduction and artifacts
-Run `python experiments\E23_regression_transfer\run.py`, then `python tools\make_r5_tables.py`; tables `T30_regression_transfer.csv`, `T42_regression_fit_by_view.csv`.
+Run `python experiments\E23_regression_transfer\run.py`; tables `T30_regression_transfer.csv`, `T42_regression_fit_by_view.csv`.

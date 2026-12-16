@@ -60,4 +60,4 @@ Matching the image green fraction on 30 July requires leaf_scale≈1.75 (close) 
 leaf_scale only changes leaf length, not leaf number/boll number/boll position; single seed; image white segmentation is sensitive to threshold; the 21% boll number overestimation is not simulated separately; close/far are parameterized camera models, not real oblique views.
 
 ## Reproduction and artifacts
-Run `python experiments\E24_leaf_area_match\run.py`, then `python tools\make_r5_tables.py`; tables `T31_leaf_area_match.csv`, `T44_leaf_area_match_fit.csv`.
+Run `python experiments\E24_leaf_area_match\run.py`; tables `T31_leaf_area_match.csv`, `T44_leaf_area_match_fit.csv`.

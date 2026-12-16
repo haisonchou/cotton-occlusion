@@ -14,7 +14,7 @@ The field campaign is the Changji cotton dataset:
   - `Visible&MultiSpecPhotos/`: visible UAV images on 30 June, 30 July and 30 September 2024.
 - The MARS multi-camera cotton dataset is cited but **not analysed** in this version. MMCBE was considered (biomass tables only) and **not used** for the main results.
 
-To rerun the image audit or full simulator, point `HELIANG_ROOT` at a local copy of the dataset; see [reproduce.md](reproduce.md). The public repository does not contain the images or their paths.
+To rerun the image audit or full simulator, point `DATA_ROOT` at a local copy of the dataset; see [reproduce.md](reproduce.md). The public repository does not contain the images or their paths.
 
 ## Image protocol (for the provenance audit)
 

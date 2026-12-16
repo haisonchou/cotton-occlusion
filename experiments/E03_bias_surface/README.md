@@ -1,4 +1,4 @@
-# E03_bias_surface
+﻿# E03_bias_surface
 
 **Bias surface (density × defoliation × topping × camera position)**
 
@@ -21,6 +21,6 @@ python experiments\E03_bias_surface\run.py
 §4.2 Figure 3
 
 ## Conventions
-- Read-only raw data (`HELIANG_ROOT`) (see data/README.md), outputs written to this directory's `out/`;
+- Read-only raw data (`DATA_ROOT`) (see data/README.md), outputs written to this directory's `out/`;
 - Change parameters in `config.yaml`, do not modify code;
-- Numbers must first go into `results/tables/` before entering the manuscript, then be collected into `numbers.yaml` by `tools/collect_numbers.py`.
+- Numbers are stored in `results/tables/` and `results/numbers.yaml`.

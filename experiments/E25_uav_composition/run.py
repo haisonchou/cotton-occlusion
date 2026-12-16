@@ -30,7 +30,7 @@ from PIL import Image
 Image.MAX_IMAGE_PIXELS = None
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-DATA = os.environ.get("HELIANG_ROOT", r"data/heliang")
+DATA = os.environ.get("DATA_ROOT", r"data/changji")
 IMG_DIR = os.path.join(DATA, "29250797", "CSAMD-Database-v1.6",
                        "CSAMD-Database-v1.6", "Visible&MultiSpecPhotos")
 if not os.path.isdir(IMG_DIR):

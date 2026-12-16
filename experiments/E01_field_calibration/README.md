@@ -1,4 +1,4 @@
-# E01_field_calibration
+﻿# E01_field_calibration
 
 **Model Parameter Calibration (Changji 2024)**
 
@@ -24,6 +24,6 @@ python experiments\E01_field_calibration\run.py
 Table 1, §4.1
 
 ## Conventions
-- Read-only raw data (`HELIANG_ROOT`) (see data/README.md), outputs written to this directory's `out/`;
+- Read-only raw data (`DATA_ROOT`) (see data/README.md), outputs written to this directory's `out/`;
 - To change parameters, edit `config.yaml`, do not modify code;
-- Before numbers enter the manuscript, first put them into `results/tables/`, then collect them into `numbers.yaml` via `tools/collect_numbers.py`.
+- Numbers are stored in `results/tables/` and `results/numbers.yaml`.

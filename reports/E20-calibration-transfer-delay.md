@@ -68,4 +68,4 @@ The coefficients calibrated at nadir are only valid near nadir; after transfer a
 The calibration is an empirical linear fit on the reference canopy; T_count is determined by the model stage; there are no real oblique-view images; threshold dates still depend on thermal time parameters of unfitted field phenology.
 
 ## Reproduction and artifacts
-First run E19, then run `python experiments\E20_calibration_transfer\run.py`, then `python tools\make_r5_tables.py`; tables `T39_calibration_fit.csv`, `T25_calibration_transfer.csv`, `T40_calibration_joint.csv`, `T26_decision_delays.csv`.
+First run E19, then run `python experiments\E20_calibration_transfer\run.py`; tables `T39_calibration_fit.csv`, `T25_calibration_transfer.csv`, `T40_calibration_joint.csv`, `T26_decision_delays.csv`.

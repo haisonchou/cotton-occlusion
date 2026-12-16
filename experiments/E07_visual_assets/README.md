@@ -7,15 +7,13 @@ Every render saves both images and CSV, not just CSV. The paper's argument is it
 what the camera can see and what it cannot see.
 
 ## Outputs
+The public repository keeps the curated display figures under `figures/`; the scripts below regenerate the underlying image assets.
+
 | File | Content |
 |---|---|
-| `results/figures/fig01_teaser.webp` | Three camera positions × two rows (top: render; bottom: visible open-bell mask + OB) |
-| `results/figures/fig02_site_locator.webp` | Xinjiang location map (Fig. 2, Natural Earth boundaries) |
-| `results/figures/fig02_sweep3.webp` | Compact version of the reference canopy at 90°/60°/15° three pitch angles (Fig. 3) |
-| `results/assets/defoliation_sequence.webp` | Top-down sequence of defoliation 0/0.3/0.6/0.9 |
-| `results/assets/organ_id_map.webp` | Organ instance ID map (source of visibility labels) |
-| `results/assets/orbit_nadir.gif` | 24-frame orbit around the canopy (for supplementary material/demo) |
-| `results/assets/teaser_*_rgb.webp` / `_vis.webp` | Individual high-resolution panels |
+| `figures/paper/fig01_teaser.webp` | Three camera positions × two rows (top: render; bottom: visible open-bell mask + OB) |
+| `figures/paper/results_panel.webp` | Main result panels (camera model, defoliation, calibration residual, composition) |
+| `figures/paper/readout_masks.webp` | Readout illustration from E04 |
 
 ## Run
 ```powershell

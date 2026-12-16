@@ -1,4 +1,4 @@
-# E04_readout_comparison
+﻿# E04_readout_comparison
 
 **Three readout conventions**
 
@@ -21,6 +21,6 @@ python experiments\E04_readout_comparison\run.py
 §4.3 Figure 4
 
 ## Conventions
-- Read only the raw data (`HELIANG_ROOT`) (see data/README.md), and write outputs to `out/` in this directory;
+- Read only the raw data (`DATA_ROOT`) (see data/README.md), and write outputs to `out/` in this directory;
 - To change parameters, edit `config.yaml`; do not modify the code;
-- Before numbers go into the manuscript, they must first go into `results/tables/`, and then be collected into `numbers.yaml` by `tools/collect_numbers.py`.
+- Numbers are stored in `results/tables/` and `results/numbers.yaml`.

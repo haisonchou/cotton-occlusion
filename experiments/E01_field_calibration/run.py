@@ -3,7 +3,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(ROOT, "src"))
-DATA = os.environ.get("HELIANG_ROOT", r"data/heliang")
+DATA = os.environ.get("DATA_ROOT", r"data/changji")
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "out")
 os.makedirs(OUT, exist_ok=True)
 
@@ -106,7 +106,7 @@ def main():
         print(f"  {r.quantity:32s} model {r.model:6.2f}  field {fv}  [{r.kind}]")
 
     # --- per-node boll distribution versus the morphological survey ---------
-    morph = pd.read_csv(os.path.join(ROOT, "..", "..", "data", "heliang",
+    morph = pd.read_csv(os.path.join(ROOT, "..", "..", "data", "changji",
                                      "Agronomic", "Morphological.csv")) \
         if False else None
     # read directly from the raw data root

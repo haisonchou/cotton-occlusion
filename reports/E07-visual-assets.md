@@ -7,7 +7,7 @@ Generate the paper's 3D visual assets (teaser, site locator, pitch mosaic, defol
 Reference configuration and three geometry types; fixed seed; E01 parameters.
 
 ## Results
-Artifacts: `results/figures/fig01_teaser.webp`, `fig02_site_locator.webp`, `fig02_sweep3.webp`; `results/assets/defoliation_sequence.webp`, `organ_id_map.webp`, `orbit_nadir.gif`.
+Artifacts: curated figures are in `figures/paper/` and `figures/extra/`; the script generates the underlying image assets.
 
 ## Conclusion
 The visual assets support Fig. 1; R1 removed the site locator and pitch mosaic from the main text, but the files are retained.

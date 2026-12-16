@@ -1,6 +1,6 @@
 ﻿r"""Reader + calibration summary for the Changji cotton dataset.
 
-    data/heliang\
+    data/changji\
         CottonYield.csv          per-quadrat boll counts -> measured open fraction
         ManagementInfo.csv       irrigation / fertiliser programme, stage dates
         Agronomic/Agronomic.csv  per-plant height, leaf, branch, boll counts
@@ -8,7 +8,7 @@
         Agronomic/DryMatter.csv  organ dry weights
         Weather/Weather.csv      daily Tmean/Tmax/Tmin, rain, radiation
 
-    python scripts/heliang_loader.py --root data/heliang --sowing 20240420 --harvest 20240925
+    python scripts/changji_loader.py --root data/changji --sowing 20240420 --harvest 20240925
 """
 
 from __future__ import annotations
@@ -73,7 +73,7 @@ def thermal_time(weather, sowing, harvest, base=10.0, cap=35.0):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--root", default=r"data/heliang")
+    ap.add_argument("--root", default=r"data/changji")
     ap.add_argument("--sowing", default="20240420")
     ap.add_argument("--harvest", default="20240925")
     args = ap.parse_args()
@@ -120,8 +120,8 @@ def main():
     print(f"  openness    model (tt=1250) 0.48  field {y.T_open.mean():.2f}")
 
     out = y.copy()
-    out.to_csv("out/heliang_yield.csv", index=False)
-    print("\n-> out/heliang_yield.csv")
+    out.to_csv("out/changji_yield.csv", index=False)
+    print("\n-> out/changji_yield.csv")
 
 
 if __name__ == "__main__":

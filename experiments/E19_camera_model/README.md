@@ -1,4 +1,4 @@
-# E19_camera_model
+﻿# E19_camera_model
 
 **Comparison of near-range 1.6 m/45° and far-range 20 m/3.8° camera models (R5-E1)**
 
@@ -6,7 +6,7 @@
 Address reviewer W1/Q1: OB and 10-seed intervals for the two camera models at 90/75/60/45/30/15° elevation angles and 0/45/90/135° orientations; additionally provide 100-sample joint perturbation and 20/50/60/80% bell-opening stages.
 
 ## Inputs
-- E01 field parameters; `HELIANG_ROOT` can change the data root directory.
+- E01 field parameters; `DATA_ROOT` can change the data root directory.
 
 ## Design
 - close: distance 1.6 m, FOV 45°; far: 20 m, FOV back-calculated from the same ground coverage (about 3.8°).

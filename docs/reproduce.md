@@ -10,27 +10,15 @@ python -m pip install -r requirements.txt
 ```
 
 - No GPU is needed. The simulation is CPU-only.
-- Raw field data and UAV images are **not** included; see [data_availability.md](data_availability.md). Variables such as `HELIANG_ROOT` select the data location.
+- Raw field data and UAV images are **not** included; see [data_availability.md](data_availability.md). Set `DATA_ROOT` to the dataset location.
 
-## What works without raw data (quick check)
+## What is in the repository
 
-The repository ships all final tables, `results/numbers.yaml`, reports, and figures. From the repository root:
-
-```bash
-python tools/check_reports.py    # every table is covered and reports are not older
-```
-
-The released figures can be regenerated from tables:
-
-```bash
-python tools/make_public_figures.py
-```
-
-The public README's camera-model hero uses the simulator and needs the raw field data:
+The final tables, `results/numbers.yaml`, English reports, figures, and videos are included, so readers can inspect every claim without rerunning the simulator. The camera-model hero and full result panels can be regenerated with the experiment scripts and the Changji dataset:
 
 ```bash
 # only if the Changji dataset is available locally
-$env:HELIANG_ROOT = "path/to/CSAMD-Database-v1.6"
+$env:DATA_ROOT = "path/to/CSAMD-Database-v1.6"
 python experiments/E07_visual_assets/make_public_hero.py
 ```
 
@@ -39,13 +27,13 @@ python experiments/E07_visual_assets/make_public_hero.py
 Set the data root first. On Windows PowerShell:
 
 ```powershell
-$env:HELIANG_ROOT = "D:\path\to\CSAMD-Database-v1.6"
+$env:DATA_ROOT = "D:\path\to\CSAMD-Database-v1.6"
 ```
 
 On Linux/macOS:
 
 ```bash
-export HELIANG_ROOT=/path/to/CSAMD-Database-v1.6
+export DATA_ROOT=/path/to/CSAMD-Database-v1.6
 ```
 
 Then run experiments from the repository root, for example:
@@ -70,22 +58,9 @@ Each `experiments/E*/README.md` gives the inputs, parameters, outputs, and paper
 | E18 | 10 seeds × 4 layouts × 2 cameras × 5 elevations | several minutes |
 | E24 | leaf-scale 1–4×, 2 dates, 2 cameras | <1 min |
 
-## Table flow
+## Number provenance
 
-```text
-experiments/E*/out/*.csv
-        │  tools/make_r2_tables.py / make_r3_tables.py / make_r5_tables.py
-        ▼
-results/tables/T*.csv
-        │  tools/collect_numbers.py
-        ▼
-results/numbers.yaml
-        │  tools/make_numbers_tex.py
-        ▼
-manuscript/numbers.tex   (internal paper source, not included in the anonymous mirror)
-```
-
-The public repository includes `results/tables/` and `results/numbers.yaml`; the internal source that turns them into the PDF is not needed to inspect or verify the numbers. Every key in `numbers.yaml` records its source experiment, table, and formatting.
+The public repository includes `results/tables/T*.csv` and `results/numbers.yaml`. Every value in `numbers.yaml` records its source experiment, table, and status. The internal build/check scripts are not part of this review snapshot; the released tables and the English reports are sufficient to inspect the numbers.
 
 ## What is not included
 

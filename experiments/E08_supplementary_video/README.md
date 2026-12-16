@@ -14,16 +14,17 @@ Turn the two "static-image-only" processes in the paper into animations:
 
 ## Inputs
 
-- Raw data (`HELIANG_ROOT`) (same as E01, `HELIANG_ROOT` can be overridden), using only E01's field calibration parameters
+- Raw data (`DATA_ROOT`) (same as E01, `DATA_ROOT` can be overridden), using only E01's field calibration parameters
 - No random number changes, seed fixed, frame-by-frame identical when rerun on the same machine
 
 ## Outputs
 
 | File | Description |
 |---|---|
-| `out/supp_video.gif` | Main file, 180 frames, 12 fps, 15 s, 960×540; playable in any environment |
-| `out/supp_video.mp4` | Same content, mp4v encoding, smaller size, smoother playback (playable in VLC/WMP; browsers do not support mp4v) |
-| `results/assets/growth_to_halfopen_poster.webp` | Still frame of the last frame (half-open canopy, straight-down view), usable as a figure caption illustration |
+| `videos/01_growth_and_view_sweep.gif` | Main video file, 180 frames, 12 fps, 15 s, 960×540 |
+| `videos/01_growth_and_view_sweep.mp4` | Same content, MP4 |
+| `videos/01_growth_and_view_sweep.webp` | Animated WebP version |
+| `videos/posters/01_growth_and_view_sweep.webp` | Poster frame |
 
 ## Run
 
@@ -49,5 +50,5 @@ One sentence cited at the end of §3.2 in the main text; the "Supplementary vide
 
 ## Conventions
 
-- Read-only raw data (`HELIANG_ROOT`); outputs written to this directory's `out/` and `results/assets/`;
+- Read-only raw data (`DATA_ROOT`); generated video files are in `videos/`;
 - The video contains no author/institution information (usable for double-blind review).

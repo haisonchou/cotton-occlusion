@@ -1,4 +1,4 @@
-# E09_readout_target
+﻿# E09_readout_target
 
 **Unified comparison of three readouts against T_count (B1)**
 
@@ -7,7 +7,7 @@ On exactly the same renderings, re-score all three readouts—pixel proportion, 
 $T_{\text{count}}$, with errors expressed in percentage points; also perform detector threshold sensitivity analysis.
 
 ## Inputs
-- E01 parameter set (`HELIANG_ROOT`, default `data/heliang`)
+- E01 parameter set (`DATA_ROOT`, default `data/changji`)
 
 ## Outputs
 - `out/readout_target.csv` — T, T_count, V, V_count, V_det, OB, and percentage-point errors for each view

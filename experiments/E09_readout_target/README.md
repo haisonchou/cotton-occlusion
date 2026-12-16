@@ -1,23 +1,23 @@
-﻿# E09_readout_target
+# E09_readout_target
 
-**三读数统一对照 T_count（B1）**
+**Unified comparison of three readouts against T_count (B1)**
 
-## 目的
-在完全相同的渲染上，把像素占比、oracle 计数、检测器代理三种读数都对照农艺目标
-$T_{\text{count}}$ 重新评分，误差用百分点表示；同时做检测器阈值敏感性。
+## Purpose
+On exactly the same renderings, re-score all three readouts—pixel proportion, oracle count, and detector proxy—against the agronomic target
+$T_{\text{count}}$, with errors expressed in percentage points; also perform detector threshold sensitivity analysis.
 
-## 输入
-- E01 的参数集（`HELIANG_ROOT`，默认 `data/heliang`）
+## Inputs
+- E01 parameter set (`HELIANG_ROOT`, default `data/heliang`)
 
-## 输出
-- `out/readout_target.csv` — 每个视图的 T、T_count、V、V_count、V_det、OB 与百分点误差
-- `out/detector_thresholds.csv` — 可见比例 10/20/40% × 面积 40/80/160 px² 的阈值网格
-- `out/readout_summary.csv` — 全网格与参考配置的均值/MAE
+## Outputs
+- `out/readout_target.csv` — T, T_count, V, V_count, V_det, OB, and percentage-point errors for each view
+- `out/detector_thresholds.csv` — threshold grid of visible proportion 10/20/40% × area 40/80/160 px²
+- `out/readout_summary.csv` — mean/MAE for the full grid and the reference configuration
 
-## 运行
+## Run
 ```powershell
 python experiments\E09_readout_target\run.py
 ```
 
-## 论文位置
-§4.3 表/图（R2 整合）
+## Paper Location
+§4.3 table/figure (R2 integration)

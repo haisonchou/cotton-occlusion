@@ -14,4 +14,4 @@
 
 **Limitations.** n=100, linear model, restricted parameter ranges, no field detector.
 
-**Verify.** [T30](../../results/tables/T30_regression_transfer.csv), [T42](../../results/tables/T42_regression_fit_by_view.csv). Full report: [E23](../E23-回归跨视角迁移.md).
+**Verify.** [T30](../../results/tables/T30_regression_transfer.csv), [T42](../../results/tables/T42_regression_fit_by_view.csv). Full report: [E23](../E23-regression-transfer.md).

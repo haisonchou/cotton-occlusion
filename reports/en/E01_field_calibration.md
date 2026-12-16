@@ -14,4 +14,4 @@
 
 **Limitations.** The boll count is about 21% high; the leaf-angle sample is three plants; the model has fixed boll number/size/axil position. Raw field data are not redistributed.
 
-**Verify.** [T03](../../results/tables/T03_three_date_validation.csv), [data notes](../../docs/data_availability.md). Full reports: [E01](../E01-田间标定.md), [E05](../E05-三期组成校验.md). Field image audit: [E25](../E25-真实影像组成重算.md).
+**Verify.** [T03](../../results/tables/T03_three_date_validation.csv), [data notes](../../docs/data_availability.md). Full reports: [E01](../E01-field-calibration.md), [E05](../E05-three-date-validation.md). Field image audit: [E25](../E25-real-image-composition.md).

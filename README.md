@@ -51,9 +51,9 @@ More figures: [camera-model curves](figures/extra/E19_camera_curves.webp) · [ca
 
 ## Videos
 
-[![Canopy growth and elevation sweep storyboard](videos/posters/01_growth_storyboard.webp)](videos/posters/01_growth_storyboard.webp)
+[![Canopy growth and elevation sweep](videos/01_growth_and_view_sweep.gif)](videos/01_growth_and_view_sweep.mp4)
 
-*Storyboard of the 15-second growth and elevation sweep: one canopy from thermal time 250 to 1150 °C·d at nadir, then elevations 90°→15° along rows. The full animation is part of the submission video package; see [Video notes](videos/README.md).*
+*15-second growth and elevation sweep: one canopy from thermal time 250 to 1150 °C·d at nadir, then elevations 90°→15° along rows. [MP4](videos/01_growth_and_view_sweep.mp4) · [GIF preview](videos/01_growth_and_view_sweep.gif) · [Animated WebP](videos/01_growth_and_view_sweep.webp) · [Video notes](videos/README.md)*
 
 Additional camera-model, calibration-transfer, and composition videos are planned in [videos/README.md](videos/README.md). Videos are illustrative; none of the paper's results depends on them.
 
@@ -90,7 +90,6 @@ docs/             reviewer guide, reproduction, data/licences, limitations
 
 ```bash
 python -m pip install -r requirements.txt
-python tools/make_reports.py      # or use the reports already in reports/
 python tools/check_reports.py     # report/table consistency
 ```
 

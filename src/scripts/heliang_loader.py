@@ -1,4 +1,4 @@
-﻿r"""Reader + calibration summary for the Changji (昌吉) cotton dataset.
+﻿r"""Reader + calibration summary for the Changji cotton dataset.
 
     data/heliang\
         CottonYield.csv          per-quadrat boll counts -> measured open fraction

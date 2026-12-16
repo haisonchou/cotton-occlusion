@@ -19,7 +19,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TABLES = os.path.join(ROOT, "results", "tables")
 REPORTS = os.path.join(ROOT, "reports")
 EXPS = os.path.join(ROOT, "experiments")
-SECTIONS = ["## 目的", "## 配置", "## 结果", "## 结论", "## 局限", "## 复现与产物"]
+SECTIONS = ["## Purpose", "## Setup", "## Results", "## Conclusion",
+            "## Limitations", "## Reproduction and artifacts"]
 
 
 def main():
@@ -35,32 +36,32 @@ def main():
             continue
         for s in SECTIONS:
             if s not in rep_text[p]:
-                problems.append(f"{os.path.basename(p)} 缺少段落 {s}")
+                problems.append(f"{os.path.basename(p)} is missing section {s}")
 
     for t in sorted(glob.glob(os.path.join(TABLES, "T*.csv"))):
         name = os.path.basename(t)
         refs = [p for p, txt in rep_text.items() if name in txt]
         if not refs:
-            problems.append(f"{name} 没有被任何 report 引用")
+            problems.append(f"{name} is not referenced by any report")
             continue
         newest = max(os.path.getmtime(p) for p in refs)
         if newest < os.path.getmtime(t):
-            problems.append(f"{name} 比引用它的 report 新（请重跑 make_reports.py）")
+            problems.append(f"{name} is newer than the report that references it")
 
     for e in sorted(glob.glob(os.path.join(EXPS, "E*"))):
         if not os.path.isdir(e):
             continue
         eid = os.path.basename(e).split("_")[0]
         if not any(os.path.basename(p).startswith(eid) for p in reports):
-            problems.append(f"{eid} 没有 report")
+            problems.append(f"{eid} has no report")
 
-    print(f"检查 {len(reports)} 份报告、{len(glob.glob(os.path.join(TABLES, 'T*.csv')))} 张结果表")
+    print(f"checked {len(reports)} reports and {len(glob.glob(os.path.join(TABLES, 'T*.csv')))} tables")
     if problems:
-        print("发现", len(problems), "个问题：")
+        print("found", len(problems), "problems:")
         for p in problems:
             print("  -", p)
         return 1
-    print("OK：报告体系完整")
+    print("OK: report system complete")
     return 0
 
 

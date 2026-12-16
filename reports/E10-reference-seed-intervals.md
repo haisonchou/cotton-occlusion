@@ -1,13 +1,13 @@
-# E10 — 参考配置种子区间.md
+# E10 — Reference seed intervals
 
-## 目的
-量化 plant-level jitter 造成的实现间变异：参考配置 24 视图，每视图 10 个种子。
+## Purpose
+Quantify the inter-implementation variability caused by plant-level jitter: reference configuration with 24 views, 10 seeds per view.
 
-## 配置
-打顶 15、18.5 株/m²、完整冠层、半开状态；4 方位 × 6 俯仰；384²；种子 0–9。
+## Setup
+Topping 15, 18.5 plants/m², full canopy, half-open state; 4 azimuths × 6 elevations; 384²; seeds 0–9.
 
-## 结果
-参考配置（az=0）的 10 种子均值/区间：
+## Results
+10-seed mean/interval for the reference configuration (az=0):
 
 | el | OB_mean | OB_lo | OB_hi | OB_count_mean | OB_det_mean |
 |---|---|---|---|---|---|
@@ -18,7 +18,7 @@
 | 75.000 | 0.357 | 0.340 | 0.373 | 0.884 | 1.439 |
 | 90.000 | 0.328 | 0.311 | 0.345 | 0.959 | 1.788 |
 
-读数误差（百分点，az=0）的 10 种子均值/区间：
+10-seed mean/interval for readout errors (percentage points, az=0):
 
 | el | n | err_area_pp_mean | err_area_pp_lo | err_area_pp_hi | err_count_pp_mean | err_count_pp_lo | err_count_pp_hi | err_det_pp_mean | err_det_pp_lo | err_det_pp_hi |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -29,11 +29,11 @@
 | 75.000 | 10.000 | -45.190 | -45.415 | -44.965 | -5.803 | -7.153 | -4.454 | 21.958 | 17.557 | 26.360 |
 | 90.000 | 10.000 | -45.578 | -45.805 | -45.351 | -2.070 | -4.529 | 0.388 | 39.404 | 32.138 | 46.670 |
 
-## 结论
-种子间差异不能忽略：正俯视 OB 的 95% CI 约 0.31–0.34；45° 与 135° 在 60° 的差异落在种子区间内。
+## Conclusion
+Seed-to-seed differences cannot be ignored: the 95% CI of OB at nadir is approximately 0.31–0.34; the difference between 45° and 135° at 60° falls within the seed interval.
 
-## 局限
-只有参考配置做了种子重复；网格的 defoliation/sensitivity 面板仍用 seed 0。
+## Limitations
+Only the reference configuration was repeated across seeds; the grid's defoliation/sensitivity panels still use seed 0.
 
-## 复现与产物
-运行 `python experiments\E10_seed_intervals\run.py`；产物 `results/tables/T10_seed_intervals.csv`、`T19_seed_readout_errors.csv`。
+## Reproduction and artifacts
+Run `python experiments\E10_seed_intervals\run.py`; artifacts `results/tables/T10_seed_intervals.csv`, `T19_seed_readout_errors.csv`.

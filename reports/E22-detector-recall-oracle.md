@@ -1,13 +1,13 @@
-# E22 — 检测器召回与oracle分解.md
+# E22 — Detector recall and oracle decomposition
 
-## 目的
-检查检测器代理的召回率—误差关系，并把 oracle 计数的偏差按开铃阶段与可见率分解（E16 扩到 10 seeds）。
+## Purpose
+Examine the recall–error relationship of the detector proxy, and decompose the bias of oracle counts by flowering stage and visibility rate (E16 extended to 10 seeds).
 
-## 配置
-参考冠层（topping 15、defoliation 0、TT 1150）；两相机 × 6 个视角（沿行 90/60/45/30/15° 与 90° 横穿 45°）× 10 seeds；φ_min=0.05..0.8，A_min=20..320 px²。Oracle：20/50/80% 开铃，nadir 与 45° 沿行，10 seeds，close 相机。
+## Setup
+Reference canopy (topping 15, defoliation 0, TT 1150); two cameras × 6 views (along-row 90/60/45/30/15° and 90° cross-row 45°) × 10 seeds; φ_min=0.05..0.8, A_min=20..320 px². Oracle: 20/50/80% flowering, nadir and 45° along-row, 10 seeds, close camera.
 
-## 结果
-检测器网格误差范围（按相机/视角）：
+## Results
+Detector grid error ranges (by camera/view):
 
 | camera | az | el | err_min | err_max | recall_min | recall_max |
 |---|---|---|---|---|---|---|
@@ -24,7 +24,7 @@
 | far | 0.000 | 90.000 | -50.000 | 50.000 | 0.000 | 0.044 |
 | far | 90.000 | 45.000 | -36.361 | 50.000 | 0.011 | 0.643 |
 
-达到 |均值误差|≤10 个百分点的最小召回率设置：
+Minimum recall settings achieving |mean error|≤10 percentage points:
 
 | camera | az | el | n_settings | min_recall | min_recall_visible | phi_min | a_min | err_mean_pp |
 |---|---|---|---|---|---|---|---|---|
@@ -41,7 +41,7 @@
 | far | 0.000 | 90.000 | 0 | nan | nan | nan | nan | nan |
 | far | 90.000 | 45.000 | 11 | 0.013 | 0.019 | 0.800 | 80.000 | -9.375 |
 
-Oracle 可见率与偏差：
+Oracle visibility rates and bias:
 
 | stage | az | el | n | n_open | n_closed | vis_open | vis_closed | vis_rate_open | vis_rate_closed | oracle_readout | T_count | bias_pp | bias_sd_pp |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -52,11 +52,11 @@ Oracle 可见率与偏差：
 | 80pct | 0.000 | 45.000 | 10 | 112.000 | 28.000 | 51.800 | 19.900 | 0.463 | 0.711 | 0.723 | 0.800 | -7.743 | 1.611 |
 | 80pct | 0.000 | 90.000 | 10 | 112.000 | 28.000 | 42.200 | 17.900 | 0.377 | 0.639 | 0.702 | 0.800 | -9.791 | 3.003 |
 
-## 结论
-在 close 天底，45 个阈值设置中只有 3 个使 |误差|≤10 点，其最低全部开铃召回率约 0.27、可见开铃召回率约 0.83；20 m 天底没有一个设置满足，因此“召回率足够就行”需要按视角与阈值判断。
+## Conclusion
+At close nadir, only 3 of 45 threshold settings achieve |error|≤10 points, with a minimum all-flowering recall of about 0.27 and a visible-flowering recall of about 0.83; at 20 m nadir no setting satisfies this, so "sufficient recall is enough" must be judged by view and threshold.
 
-## 局限
-检测器是假想阈值模型，不是训练过的真实检测器；召回率由可见分数/面积阈值导出，不是标注意义上的 recall；oracle 偏差随阶段和视角变化（10 seeds 下 20/50/80% 天底约 +2.1/−2.1/−9.8 点，45° 沿行约 +4.7/+0.5/−7.7 点）。
+## Limitations
+The detector is a hypothetical threshold model, not a trained real detector; recall is derived from visible score/area thresholds, not recall in the annotation sense; oracle bias varies with stage and view (with 10 seeds, 20/50/80% nadir is about +2.1/−2.1/−9.8 points, and 45° along-row is about +4.7/+0.5/−7.7 points).
 
-## 复现与产物
-运行 `python experiments\E22_recall_oracle\run.py`，再 `python tools\make_r5_tables.py`；表 `T28_detector_recall_summary.csv`、`T29_oracle_decomposition_summary.csv`、`T43_required_recall.csv`。
+## Reproduction and artifacts
+Run `python experiments\E22_recall_oracle\run.py`, then `python tools\make_r5_tables.py`; tables `T28_detector_recall_summary.csv`, `T29_oracle_decomposition_summary.csv`, `T43_required_recall.csv`.

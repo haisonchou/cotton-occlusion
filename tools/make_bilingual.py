@@ -51,16 +51,16 @@ def main():
 
     out = PH.sub(sub, text)
     if missing:
-        print("未知键:", ", ".join(sorted(set(missing))))
+        print("unknown keys:", ", ".join(sorted(set(missing))))
     if blocked:
         for k, s in blocked:
-            print(f"非 final 状态: {k} ({s})")
+            print(f"non-final status: {k} ({s})")
     if missing or blocked:
         return 1
 
     with open(OUT, "w", encoding="utf-8") as fh:
         fh.write(out)
-    print(f"{len(seen)} 个数值已注入 -> {OUT}")
+    print(f"{len(seen)} values injected -> {OUT}")
     return 0
 
 

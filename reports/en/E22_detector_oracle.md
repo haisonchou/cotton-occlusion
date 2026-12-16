@@ -15,4 +15,4 @@
 
 **Limitations.** The detector is a hypothetical threshold model, not a trained detector; recall is defined by visibility fraction/area, not annotations.
 
-**Verify.** [T28](../../results/tables/T28_detector_recall_summary.csv), [T29](../../results/tables/T29_oracle_decomposition_summary.csv), [T43](../../results/tables/T43_required_recall.csv). Full report: [E22](../E22-检测器召回与oracle分解.md). Extra figure: [E22 oracle](../../figures/extra/E22_oracle.webp).
+**Verify.** [T28](../../results/tables/T28_detector_recall_summary.csv), [T29](../../results/tables/T29_oracle_decomposition_summary.csv), [T43](../../results/tables/T43_required_recall.csv). Full report: [E22](../E22-detector-recall-oracle.md). Extra figure: [E22 oracle](../../figures/extra/E22_oracle.webp).

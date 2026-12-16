@@ -1,38 +1,38 @@
-# 字段字典 — 昌吉数据集
+# Field Dictionary — Changji Dataset
 
-## CottonYield.csv（每行 = 一个 1.5 m × 2.05 m 样方）
+## CottonYield.csv (each row = one 1.5 m × 2.05 m quadrat)
 
-| 列 | 含义 | 单位 | 备注 |
+| Column | Meaning | Unit | Notes |
 |---|---|---|---|
-| treatment | 处理代号 | — | T1–T3, Tw, D1, M1–M6（灌溉梯度）, Z1–Z6（施肥梯度） |
-| 1.5m*2.05m | 样方编号 | — | Quadrat1(1-1) 形式 |
-| total_boll_count(...) | 总铃数（含开铃） | 个 | 破坏性计数 |
-| number_of_open_cotton_bolls | 开铃数 | 个 | → T = 开铃/总铃 |
-| number_of_unopened_bolls | 未开铃数 | 个 | |
-| number_of_plants | 株数 | 株 | → 密度 = 株数/3.075 m² |
-| Lint_cotton_yield (kg/Hectare) | 皮棉产量 | kg/ha | |
+| treatment | Treatment code | — | T1–T3, Tw, D1, M1–M6 (irrigation gradient), Z1–Z6 (fertilization gradient) |
+| 1.5m*2.05m | Quadrat ID | — | Quadrat1(1-1) format |
+| total_boll_count(...) | Total boll count (including open bolls) | count | Destructive count |
+| number_of_open_cotton_bolls | Open boll count | count | → T = open bolls/total bolls |
+| number_of_unopened_bolls | Unopened boll count | count | |
+| number_of_plants | Plant count | plants | → density = plant count/3.075 m² |
+| Lint_cotton_yield (kg/Hectare) | Lint yield | kg/ha | |
 
-## Agronomic/Agronomic.csv（每行 = 一株，两次调查）
+## Agronomic/Agronomic.csv (each row = one plant, two surveys)
 
-`create_time` 20240726 / 20240803；`plant_hight(cm)`（原文拼写如此）、`stem_diameter(mm)`、
-`leaf_count`、`fruit_branch_count`、`flower_buds_count`、`bolls_count`、`flower_count`。
+`create_time` 20240726 / 20240803; `plant_hight(cm)` (original spelling), `stem_diameter(mm)`,
+`leaf_count`, `fruit_branch_count`, `flower_buds_count`, `bolls_count`, `flower_count`.
 
-## Agronomic/Morphological.csv（每行 = 一株的一个节位）
+## Agronomic/Morphological.csv (each row = one node position of one plant)
 
-`crop_batch` = 株号（1–3），`cotton_sections` = 主茎节位（1–16），
-`internode_length(cm)`、`internode_diameter(mm)`、`fruit_branch_inclination(°)`、
-`average_leaf_inclination(°)`、`average_blade_width(mm)`、`average_cotton_boll_diameter(mm)`、
-`average_bolls_weight(g)`、`bell_count`（原文拼写）。
+`crop_batch` = plant number (1–3), `cotton_sections` = main-stem node position (1–16),
+`internode_length(cm)`, `internode_diameter(mm)`, `fruit_branch_inclination(°)`,
+`average_leaf_inclination(°)`, `average_blade_width(mm)`, `average_cotton_boll_diameter(mm)`,
+`average_bolls_weight(g)`, `bell_count` (original spelling).
 
-**已知问题**：
-- 第 2、3 株的 `internode_length` 为 17–68 cm，明显不合理（第 1 株 3–10 cm 合理）→ 只用第 1 株；
-- `average_leaf_inclination` 出现 >90° 值（若定义为“低于水平”则不可能）→ 取中位数；
-- `average_bolls_weight` 18–35 g 不是单铃重（应为整节合计）；
-- 铃径 75 mm 为**含絮开铃**，不是青铃。
+**Known issues**:
+- `internode_length` for plants 2 and 3 is 17–68 cm, clearly unreasonable (plant 1 is 3–10 cm, reasonable) → use plant 1 only;
+- `average_leaf_inclination` has values >90° (impossible if defined as "below horizontal") → take the median;
+- `average_bolls_weight` 18–35 g is not single-boll weight (should be the total for the whole node);
+- Boll diameter 75 mm is for **open bolls with lint**, not green bolls.
 
 ## Weather/Weather.csv
 
-`date`（yyyymmdd）、`rain(mm/day)`、`wind(km/d)`、`daily_mean_temperature(°C)`、
-`tmax(°C)`、`tmin(°C)`、`srad(MJ/(m2*day))`；含 1981 年起历史，取 2024 年。
+`date` (yyyymmdd), `rain(mm/day)`, `wind(km/d)`, `daily_mean_temperature(°C)`,
+`tmax(°C)`, `tmin(°C)`, `srad(MJ/(m2*day))`; includes history from 1981 onward, use 2024.
 
-积温约定：base 10 °C，上限 35 °C；播期 2024-04-20，收获 2024-09-25 → 2451 °C·d。
+Growing degree day convention: base 10 °C, upper limit 35 °C; sowing date 2024-04-20, harvest 2024-09-25 → 2451 °C·d.

@@ -1,6 +1,6 @@
 # Experiment reports
 
-The repository contains one six-part report per experiment. The reviewer-facing **English one-pagers** are in [reports/en/](en/); the full reports (mostly Chinese) are in this directory and contain the complete settings, numbers, limitations, and reproduction commands.
+The repository contains one six-part report per experiment. The reviewer-facing **English one-pagers** are in [reports/en/](en/); the full reports are in this directory and contain the complete settings, numbers, limitations, and reproduction commands.
 
 ## English one-pagers (start here)
 
@@ -20,31 +20,31 @@ The repository contains one six-part report per experiment. The reviewer-facing 
 
 | ID | Topic | Report |
 |---|---|---|
-| E01 | Field calibration | [E01-田间标定.md](E01-田间标定.md) |
-| E02 | Parameter sensitivity | [E02-参数敏感性.md](E02-参数敏感性.md) |
-| E03 | Bias surface | [E03-偏差曲面.md](E03-偏差曲面.md) |
-| E04 | Three readouts | [E04-三读数对比.md](E04-三读数对比.md) |
-| E05 | Three-date validation | [E05-三期组成校验.md](E05-三期组成校验.md) |
-| E06 | Resolution convergence | [E06-分辨率收敛.md](E06-分辨率收敛.md) |
-| E07 | Visual assets | [E07-可视化素材.md](E07-可视化素材.md) |
-| E08 | Supplementary video | [E08-补充视频.md](E08-补充视频.md) |
-| E09 | Unified target T_count | [E09-三读数统一对照T_count.md](E09-三读数统一对照T_count.md) |
-| E10 | Seed intervals | [E10-参考配置种子区间.md](E10-参考配置种子区间.md) |
-| E11 | Joint sensitivity | [E11-联合抽样敏感性.md](E11-联合抽样敏感性.md) |
-| E12 | Density and topping | [E12-密度与打顶.md](E12-密度与打顶.md) |
-| E13 | Opening stages / decisions | [E13-开铃阶段与决策换算.md](E13-开铃阶段与决策换算.md) |
-| E14 | Camera height | [E14-相机高度.md](E14-相机高度.md) |
-| E15 | Leaf-transparent control | [E15-叶片透明对照.md](E15-叶片透明对照.md) |
-| E16 | Boll height distribution | [E16-开铃高度分布.md](E16-开铃高度分布.md) |
-| E17 | OB regression | [E17-OB回归.md](E17-OB回归.md) |
-| E18 | Boundary effect | [E18-边界效应.md](E18-边界效应.md) |
-| E19 | Camera-model curves | [E19-相机模型曲线.md](E19-相机模型曲线.md) |
-| E20 | Calibration transfer / delays | [E20-标定迁移与决策延迟.md](E20-标定迁移与决策延迟.md) |
-| E21 | Leaf-angle distribution | [E21-叶角经验分布.md](E21-叶角经验分布.md) |
-| E22 | Detector recall / oracle | [E22-检测器召回与oracle分解.md](E22-检测器召回与oracle分解.md) |
-| E23 | Regression transfer | [E23-回归跨视角迁移.md](E23-回归跨视角迁移.md) |
-| E24 | Leaf-area matching | [E24-叶面积匹配.md](E24-叶面积匹配.md) |
-| E25 | Real image composition | [E25-真实影像组成重算.md](E25-真实影像组成重算.md) |
-| E26 | 20 m orthophoto check | [E26-20m正射天底检查.md](E26-20m正射天底检查.md) |
+| E01 | Field calibration | [E01-field-calibration.md](E01-field-calibration.md) |
+| E02 | Parameter sensitivity | [E02-parameter-sensitivity.md](E02-parameter-sensitivity.md) |
+| E03 | Bias surface | [E03-bias-surface.md](E03-bias-surface.md) |
+| E04 | Three readouts | [E04-readout-comparison.md](E04-readout-comparison.md) |
+| E05 | Three-date validation | [E05-three-date-validation.md](E05-three-date-validation.md) |
+| E06 | Resolution convergence | [E06-resolution-convergence.md](E06-resolution-convergence.md) |
+| E07 | Visual assets | [E07-visual-assets.md](E07-visual-assets.md) |
+| E08 | Supplementary video | [E08-supplementary-video.md](E08-supplementary-video.md) |
+| E09 | Unified target T_count | [E09-unified-readout-target.md](E09-unified-readout-target.md) |
+| E10 | Seed intervals | [E10-reference-seed-intervals.md](E10-reference-seed-intervals.md) |
+| E11 | Joint sensitivity | [E11-joint-sensitivity.md](E11-joint-sensitivity.md) |
+| E12 | Density and topping | [E12-density-and-topping.md](E12-density-and-topping.md) |
+| E13 | Opening stages / decisions | [E13-opening-stages-and-decisions.md](E13-opening-stages-and-decisions.md) |
+| E14 | Camera height | [E14-camera-height.md](E14-camera-height.md) |
+| E15 | Leaf-transparent control | [E15-leaf-transparency.md](E15-leaf-transparency.md) |
+| E16 | Boll height distribution | [E16-boll-height-distribution.md](E16-boll-height-distribution.md) |
+| E17 | OB regression | [E17-ob-regression.md](E17-ob-regression.md) |
+| E18 | Boundary effect | [E18-boundary-effect.md](E18-boundary-effect.md) |
+| E19 | Camera-model curves | [E19-camera-model-curves.md](E19-camera-model-curves.md) |
+| E20 | Calibration transfer / delays | [E20-calibration-transfer-delay.md](E20-calibration-transfer-delay.md) |
+| E21 | Leaf-angle distribution | [E21-leaf-angle-distribution.md](E21-leaf-angle-distribution.md) |
+| E22 | Detector recall / oracle | [E22-detector-recall-oracle.md](E22-detector-recall-oracle.md) |
+| E23 | Regression transfer | [E23-regression-transfer.md](E23-regression-transfer.md) |
+| E24 | Leaf-area matching | [E24-leaf-area-matching.md](E24-leaf-area-matching.md) |
+| E25 | Real image composition | [E25-real-image-composition.md](E25-real-image-composition.md) |
+| E26 | 20 m orthophoto check | [E26-20m-orthophoto-check.md](E26-20m-orthophoto-check.md) |
 
-Reports are generated from the released tables by `tools/make_reports.py`; `tools/check_reports.py` checks that every table is covered and reports are not older than tables. See the [reviewer guide](../docs/reviewer_guide.md) for the claim → evidence map.
+`tools/check_reports.py` checks that every table is covered by a report and that reports are not older than tables. See the [reviewer guide](../docs/reviewer_guide.md) for the claim → evidence map.

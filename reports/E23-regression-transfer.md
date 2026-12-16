@@ -1,13 +1,13 @@
-# E23 — 回归跨视角迁移.md
+# E23 — Regression transfer
 
-## 目的
-用 E19 的 100 个扰动样本，检验以冠层参数预测 OB 的参数化校正在同视角与跨视角/跨相机上的表现。
+## Purpose
+Using the 100 perturbed samples from E19, test the performance of parametric correction that predicts OB from canopy parameters within the same view and across views/cameras.
 
-## 配置
-特征 leaf_scale、internode_scale、leaf_pitch、branch_angle、topping、LAI；两相机 × 6 视角；线性回归，n=100；指标 R²/RMSE。
+## Setup
+Features leaf_scale, internode_scale, leaf_pitch, branch_angle, topping, LAI; two cameras × 6 views; linear regression, n=100; metrics R²/RMSE.
 
-## 结果
-同视角拟合：
+## Results
+Same-view fits:
 
 | camera | az | el | target | n | r2 | rmse |
 |---|---|---|---|---|---|---|
@@ -24,7 +24,7 @@
 | far | 0.000 | 90.000 | far_0_90 | 100 | 0.748 | 0.202 |
 | far | 90.000 | 45.000 | far_90_45 | 100 | 0.822 | 0.083 |
 
-跨视角/跨相机迁移：
+Cross-view/cross-camera transfer:
 
 | source | target | n | r2_source | r2_target | rmse_source | rmse_target | bias_target |
 |---|---|---|---|---|---|---|---|
@@ -73,11 +73,11 @@
 | far_0_30 | far_0_90 | 100 | 0.841 | -3.202 | 0.046 | 0.824 | 0.732 |
 | far_0_30 | far_90_45 | 100 | 0.841 | -0.769 | 0.046 | 0.262 | -0.205 |
 
-## 结论
-同视角 R² 为 0.43–0.90；跨视角/跨相机只有 7/44 个组合得到正 R²（最好约为 0.77）。参数化校正需要田间可测的冠层参数，且不能当作跨视角/跨相机的通用修正。
+## Conclusion
+Same-view R² is 0.43–0.90; across views/cameras only 7/44 combinations yield positive R² (best about 0.77). Parametric correction requires field-measurable canopy parameters and cannot be treated as a universal correction across views/cameras.
 
-## 局限
-特征是模型参数而非 RGB 可测特征；线性模型、样本仅 100、参数范围有限；没有真实田间检测器。
+## Limitations
+Features are model parameters rather than RGB-measurable features; linear model, only 100 samples, limited parameter range; no real field detector.
 
-## 复现与产物
-运行 `python experiments\E23_regression_transfer\run.py`，再 `python tools\make_r5_tables.py`；表 `T30_regression_transfer.csv`、`T42_regression_fit_by_view.csv`。
+## Reproduction and artifacts
+Run `python experiments\E23_regression_transfer\run.py`, then `python tools\make_r5_tables.py`; tables `T30_regression_transfer.csv`, `T42_regression_fit_by_view.csv`.

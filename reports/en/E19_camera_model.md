@@ -19,4 +19,4 @@ The elevation closest to unity is 45° for the close camera and 30° for the 20 
 
 **Limitations.** Two parameterised camera models, not real oblique imagery. See the full report and [limitations](../../docs/limitations.md).
 
-**Verify.** [T23](../../results/tables/T23_camera_height_curve.csv), [T24](../../results/tables/T24_camera_joint_quantiles.csv), [T38](../../results/tables/T38_camera_stage_summary.csv). Full report: [E19](../E19-相机模型曲线.md). Extra figure: [E19 camera curves](../../figures/extra/E19_camera_curves.webp).
+**Verify.** [T23](../../results/tables/T23_camera_height_curve.csv), [T24](../../results/tables/T24_camera_joint_quantiles.csv), [T38](../../results/tables/T38_camera_stage_summary.csv). Full report: [E19](../E19-camera-model-curves.md). Extra figure: [E19 camera curves](../../figures/extra/E19_camera_curves.webp).

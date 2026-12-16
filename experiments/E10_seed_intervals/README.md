@@ -1,19 +1,18 @@
 # E10_seed_intervals
 
-**参考配置 24 视图 × 10 种子（B2）**
+**Reference configuration 24 views × 10 seeds (B2)**
 
-## 目的
-量化 plant-level jitter 造成的实现间变异：参考配置（打顶 15、18.5 株/m²、完整冠层、
-半开状态）下 6 个俯仰 × 4 个方位，每视图重复 10 个种子，给出均值与 95% 区间。
+## Purpose
+Quantify the inter-implementation variation caused by plant-level jitter: under the reference configuration (topping 15, 18.5 plants/m², full canopy, half-open state), 6 pitch × 4 azimuth, repeat 10 seeds per view, and report the mean and 95% interval.
 
-## 输入
-- E01 的参数集（`HELIANG_ROOT`）
+## Inputs
+- Parameter set from E01 (`HELIANG_ROOT`)
 
-## 输出
-- `out/seed_raw.csv` — 每个种子/视图的 OB、T、V、T_count
-- `out/seed_intervals.csv` — 每个视图的均值、SD、95% CI、n
+## Outputs
+- `out/seed_raw.csv` — OB, T, V, T_count for each seed/view
+- `out/seed_intervals.csv` — mean, SD, 95% CI, n for each view
 
-## 运行
+## Run
 ```powershell
 python experiments\E10_seed_intervals\run.py
 ```

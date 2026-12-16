@@ -1,19 +1,19 @@
 # E26_camera_20m_check
 
-**用 20 m 正射影像的实测组成检查 close/far 相机模型（R5-E10）**
+**Check the close/far camera models using measured composition from 20 m orthoimagery (R5-E10)**
 
-## 目的
-用 E25 重算的三期真实影像份额，比较 1.6 m/45° 与 20 m/3.8° 模型在三个日期的 nadir white/green/W/(W+G)；只做天底一致性与构成检查，不能替代斜视验证。
+## Purpose
+Using the three-date real image fractions recomputed in E25, compare the 1.6 m/45° and 20 m/3.8° models on nadir white/green/W/(W+G) for the three dates; this is only a nadir consistency and composition check and cannot replace oblique-view validation.
 
-## 输入
-- E25 `out/e05_measured.csv`（14 plot-strip 可见光、全分辨率）
-- E05 同款日期/积温/脱叶设置（6/30 完整、7/30 完整、9/30 defoliation 95%）
-- seed 0，384²
+## Inputs
+- E25 `out/e05_measured.csv` (14 plot-strip visible light, full resolution)
+- Same date/accumulated temperature/defoliation settings as E05 (6/30 full, 7/30 full, 9/30 defoliation 95%)
+- seed 0, 384²
 
-## 输出
+## Outputs
 - `out/camera_20m_check.csv`
 
-## 运行
+## Run
 ```powershell
 python experiments\E26_camera_20m_check\run.py
 ```

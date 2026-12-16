@@ -1,26 +1,26 @@
-﻿# E05_three_date_validation
+# E05_three_date_validation
 
-**三期无人机图像验证**
+**Three-date UAV image validation**
 
-## 目的
-6/30、7/30、9/30 的白色/绿色像素占比 vs 模型预测，验证冠层组成随脱叶的演化。
+## Purpose
+White/green pixel proportions on 6/30, 7/30, 9/30 vs model predictions, to validate the evolution of canopy composition with defoliation.
 
-## 输入
-- Visible&MultiSpecPhotos（20 张可见光）
-- E01 的参数集
+## Inputs
+- Visible&MultiSpecPhotos (20 visible-light images)
+- Parameter set from E01
 
-## 输出
+## Outputs
 - `out/three_date_validation.csv`
 
-## 运行
+## Run
 ```powershell
 python experiments\E05_three_date_validation\run.py
 ```
 
-## 论文位置
-§4.5 表 3
+## Paper location
+§4.5 Table 3
 
-## 约定
-- 只读 原始数据（`HELIANG_ROOT`）（见 data/README.md），输出写本目录 `out/`；
-- 参数改 `config.yaml`，不要改代码；
-- 数字入稿前先进 `results/tables/`，再由 `tools/collect_numbers.py` 收进 `numbers.yaml`。
+## Conventions
+- Read-only raw data (`HELIANG_ROOT`) (see data/README.md), outputs written to this directory's `out/`;
+- Change parameters in `config.yaml`, do not modify code;
+- Numbers must go into `results/tables/` before entering the manuscript, then be collected into `numbers.yaml` by `tools/collect_numbers.py`.

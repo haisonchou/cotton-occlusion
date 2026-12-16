@@ -17,7 +17,6 @@ python -m pip install -r requirements.txt
 The repository ships all final tables, `results/numbers.yaml`, reports, and figures. From the repository root:
 
 ```bash
-python tools/make_reports.py     # regenerate reports from the released tables
 python tools/check_reports.py    # every table is covered and reports are not older
 ```
 

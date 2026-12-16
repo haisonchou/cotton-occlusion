@@ -17,4 +17,4 @@
 
 **Limitations.** The angle data come from three plants; leaves are treated as independent draws; only five views were run; there is no real oblique validation.
 
-**Verify.** [T27](../../results/tables/T27_leaf_angle_empirical.csv). Full report: [E21](../E21-叶角经验分布.md). Extra figure: [E21 intervals](../../figures/extra/E21_leaf_angle.webp).
+**Verify.** [T27](../../results/tables/T27_leaf_angle_empirical.csv). Full report: [E21](../E21-leaf-angle-distribution.md). Extra figure: [E21 intervals](../../figures/extra/E21_leaf_angle.webp).

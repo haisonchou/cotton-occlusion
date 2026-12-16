@@ -56,9 +56,9 @@ def main():
             put(f"valid.wg.{tag}.model", wgm, "E05", "%.3f")
             put(f"valid.wg.{tag}.field", wgf, "E05", "%.3f")
             put(f"valid.wg.{tag}.ratio", wgm / wgf, "E05", "%.1f")
-        print(f"E05: {len(v)} 行 -> valid.*")
+        print(f"E05: {len(v)} rows -> valid.*")
     else:
-        print("E05: 缺表 T03_three_date_validation.csv")
+        print("E05: missing table T03_three_date_validation.csv")
 
     # --- E01 field/model spreads -------------------------------------------
     cal = os.path.join(ROOT, "experiments", "E01_field_calibration", "out",
@@ -85,9 +85,9 @@ def main():
             for col, key, fmt in spec.get(r["quantity"], []):
                 if pd.notna(r.get(col)):
                     put(key, r[col], "E01", fmt)
-        print(f"E01: {len(spec)} 行 -> calib.*.sd / iqr")
+        print(f"E01: {len(spec)} rows -> calib.*.sd / iqr")
     else:
-        print("E01: 缺表 calibration_table.csv")
+        print("E01: missing table calibration_table.csv")
 
     # --- R2: seed intervals, readout errors, joint sensitivity, camera, leaf ---
     def read_tbl(name):
@@ -351,7 +351,7 @@ def main():
     doc["meta"]["generated"] = pd.Timestamp.today().strftime("%Y-%m-%d")
     with open(YAML, "w", encoding="utf-8") as fh:
         yaml.safe_dump(doc, fh, allow_unicode=True, sort_keys=False, width=100)
-    print(f"-> {YAML}（{len(nums)} 条）")
+    print(f"-> {YAML} ({len(nums)} entries)")
 
 
 if __name__ == "__main__":

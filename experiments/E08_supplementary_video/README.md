@@ -1,53 +1,53 @@
-﻿# E08_supplementary_video
+# E08_supplementary_video
 
-**补充材料视频：积温生长 + 机位扫描**
+**Supplementary material video: growing degree day growth + camera position sweep**
 
-## 目的
+## Purpose
 
-把论文里两个"只能看静图"的过程做成动画：
+Turn the two "static-image-only" processes in the paper into animations:
 
-- **Phase A（12 s）**：一个冠层在积温钟上从 t = 250 长到 1150 °C·d（一半棉铃吐絮）。
-  左栏是渲染图，右栏是"相机实际能看到哪些开铃"；页脚实时给出 t、开铃数、T、V、OB。
-  这一段直接演示"积温驱动 + 像素占比法的偏差随物候变化"（开铃初期 OB≈0.05，到半开状态 OB=0.30）。
-- **Phase B（3 s）**：冠层停在 t = 1150，机位从正俯视 90° 连续压到 15°（顺行），
-  OB 从 0.30 走到 1.51，即正文 Fig. 4(a) 的顺行曲线。
+- **Phase A (12 s)**: A canopy grows on the growing degree day clock from t = 250 to 1150 °C·d (half of the bolls open).
+  The left panel is the rendered image, the right panel shows "which open bolls the camera can actually see"; the footer gives t, number of open bolls, T, V, OB in real time.
+  This segment directly demonstrates "growing degree day driving + the bias of the pixel-ratio method varies with phenology" (OB≈0.05 at early boll opening, OB=0.30 at half-open state).
+- **Phase B (3 s)**: The canopy stays at t = 1150, and the camera position continuously tilts from 90° straight-down to 15° (along-row),
+  with OB going from 0.30 to 1.51, i.e. the along-row curve of Fig. 4(a) in the main text.
 
-## 输入
+## Inputs
 
-- 原始数据（`HELIANG_ROOT`）（同 E01，`HELIANG_ROOT` 可覆盖），只用 E01 的田间标定参数
-- 无随机数改动，seed 固定，同机重跑逐帧一致
+- Raw data (`HELIANG_ROOT`) (same as E01, `HELIANG_ROOT` can be overridden), using only E01's field calibration parameters
+- No random number changes, seed fixed, frame-by-frame identical when rerun on the same machine
 
-## 输出
+## Outputs
 
-| 文件 | 说明 |
+| File | Description |
 |---|---|
-| `out/supp_video.gif` | 主文件，180 帧、12 fps、15 s、960×540；任何环境都能播 |
-| `out/supp_video.mp4` | 同内容 mp4v 编码，体积更小、播放更流畅（VLC/WMP 可播；浏览器不支持 mp4v） |
-| `results/assets/growth_to_halfopen_poster.webp` | 末帧（半开冠层、正俯视）静帧，可用作图注配图 |
+| `out/supp_video.gif` | Main file, 180 frames, 12 fps, 15 s, 960×540; playable in any environment |
+| `out/supp_video.mp4` | Same content, mp4v encoding, smaller size, smoother playback (playable in VLC/WMP; browsers do not support mp4v) |
+| `results/assets/growth_to_halfopen_poster.webp` | Still frame of the last frame (half-open canopy, straight-down view), usable as a figure caption illustration |
 
-## 运行
+## Run
 
 ```powershell
-python experiments\E08_supplementary_video\run.py          # 全片，约 4 分钟
-python experiments\E08_supplementary_video\run.py --test   # 只出 3 张静帧检查版式
+python experiments\E08_supplementary_video\run.py          # full video, about 4 minutes
+python experiments\E08_supplementary_video\run.py --test   # only 3 still frames to check layout
 ```
 
-面板按 840² 渲染后 2×2 盒式下采样到 420²，所以画面平滑；但页脚里每个数字都来自
-840² 的实例 ID 缓冲（与正文一样：数字在原始缓冲上算，图片只是显示时重采样）。
-840² 与正文 384² 的 OB 差异 < 0.005，两位小数一致。
+Panels are rendered at 840² and then 2×2 box-downsampled to 420², so the image is smooth; but every number in the footer comes from
+the 840² instance ID buffer (same as the main text: numbers are computed on the original buffer, the image is only resampled for display).
+The OB difference between 840² and the main text's 384² is < 0.005, consistent to two decimal places.
 
-## 论文位置
+## Paper location
 
-正文 §3.2 末尾一句引用；补充材料 PDF 的 "Supplementary video" 一节。
+One sentence cited at the end of §3.2 in the main text; the "Supplementary video" section of the supplementary material PDF.
 
-## 已知的"不像照片"之处（视频说明里必须写）
+## Known "not photo-like" aspects (must be stated in the video description)
 
-1. 器官尺寸是台阶函数：叶片一出现就是最终大小，开铃半径从 17.5 mm 跳到 37 mm，
-   所以画面是"逐帧生长"而不是连续形变。
-2. 模型没有风、没有叶片运动、没有自然衰老；器官不出现/铃不换期时，画面完全静止。
-3. 机位相对"当前冠层高度的 55%、距离 1.6 m"，与正文一致，所以生长过程中取景会随株高轻微变化。
+1. Organ sizes are step functions: leaves appear at their final size immediately, and the open-boll radius jumps from 17.5 mm to 37 mm,
+   so the image is "frame-by-frame growth" rather than continuous deformation.
+2. The model has no wind, no leaf motion, no natural senescence; when no organs appear / no bolls change stage, the image is completely static.
+3. The camera position is relative to "55% of the current canopy height, distance 1.6 m", consistent with the main text, so the framing changes slightly with plant height during growth.
 
-## 约定
+## Conventions
 
-- 只读 原始数据（`HELIANG_ROOT`）；输出写本目录 `out/` 与 `results/assets/`；
-- 视频不含任何作者/单位信息（双盲可用）。
+- Read-only raw data (`HELIANG_ROOT`); outputs written to this directory's `out/` and `results/assets/`;
+- The video contains no author/institution information (usable for double-blind review).

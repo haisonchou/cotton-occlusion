@@ -1,19 +1,19 @@
 # E16_boll_distribution
 
-**开裂/闭合铃沿冠层高度的分布与可见性（B10）**
+**Distribution and visibility of open/closed bolls along canopy height (B10)**
 
-## 目的
-给出 20%、50%、80% 开铃状态下开裂/闭合铃的垂直分布，以及正俯视和 45° 顺行下的可见计数，
-用于讨论 oracle 计数接近无偏的前提。
+## Purpose
+Provide the vertical distribution of open/closed bolls at 20%, 50%, and 80% open-boll states, as well as visible counts under top-down view and 45° along-row view,
+to support the discussion of the premise that oracle counts are nearly unbiased.
 
-## 输入
-- E01 参数集（参考配置，完整冠层）
+## Inputs
+- E01 parameter set (reference configuration, full canopy)
 
-## 输出
+## Outputs
 - `out/bolls_long.csv`
 - `out/boll_distribution.csv`
 
-## 运行
+## Run
 ```powershell
 python experiments\E16_boll_distribution\run.py
 ```

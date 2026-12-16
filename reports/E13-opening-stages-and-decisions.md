@@ -1,12 +1,12 @@
-# E13 — 开铃阶段与决策换算.md
+# E13 — Opening stages and decisions
 
-## 目的
-检查 20/50/60/80% 开铃阶段的 OB，并把 40%/60% 阈值处的像素占比偏差换算成开铃百分点与阈值触发天数。
+## Purpose
+Examine OB at the 20/50/60/80% boll opening stages, and convert the pixel fraction deviation at the 40%/60% thresholds into boll opening percentage points and threshold trigger days.
 
-## 配置
-参考冠层，天底/45° 顺行/45° 横穿行，384²；阈值 40% 与 60% 对应 1100/1200 °C·d；天数由数据 Weather.csv 的逐日积温映射。
+## Setup
+Reference canopy, nadir/45° along-row/45° across-row, 384²; thresholds 40% and 60% correspond to 1100/1200 °C·d; days are mapped from the daily accumulated temperature in the data file Weather.csv.
 
-## 结果
+## Results
 | stage | tt | az | el | T_count | T | V | OB |
 |---|---|---|---|---|---|---|---|
 | 20pct | 1000.000 | 0.000 | 90.000 | 0.200 | 0.059 | 0.010 | 0.169 |
@@ -31,11 +31,11 @@
 | 60pct | 1200.000 | 2024-07-09 | 0.000 | 45.000 | 0.600 | 0.159 | -44.090 | 220.450 | 11 |
 | 60pct | 1200.000 | 2024-07-09 | 90.000 | 45.000 | 0.600 | 0.193 | -40.743 | 203.713 | 11 |
 
-## 结论
-像素占比在 40%/60% 阈值处低估 37/56 个百分点（天底），对应阈值晚到约 11/14 天；45° 沿行仍低估约 30/44 个百分点、晚到 9/11 天。20% 与 80% 阶段的 OB 也不同，说明偏差随开铃阶段变化。
+## Conclusion
+The pixel fraction underestimates by 37/56 percentage points at the 40%/60% thresholds (nadir), corresponding to the threshold arriving about 11/14 days late; at 45° along-row it still underestimates by about 30/44 percentage points and arrives 9/11 days late. OB also differs between the 20% and 80% stages, indicating that the deviation varies with the boll opening stage.
 
-## 局限
-积温参数未拟合田间开铃日期，日期换算只作模型内示意；阈值天数依赖热时间线性区段（1000–1400 °C·d）。
+## Limitations
+The accumulated temperature parameters were not fitted to field boll opening dates, so the date conversion is only illustrative within the model; the threshold days depend on the linear segment of thermal time (1000–1400 °C·d).
 
-## 复现与产物
-运行 `python experiments\E13_thermal_stages\run.py`；产物 `results/tables/T13_thermal_stages.csv`、`T14_decision_conversion.csv`。
+## Reproduction and artifacts
+Run `python experiments\E13_thermal_stages\run.py`; artifacts `results/tables/T13_thermal_stages.csv`, `T14_decision_conversion.csv`.

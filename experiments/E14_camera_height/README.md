@@ -1,18 +1,18 @@
-﻿# E14_camera_height
+# E14_camera_height
 
-**近距离透视 vs 20 m 小视场相机（B7）**
+**Close-range perspective vs 20 m narrow-field-of-view camera (B7)**
 
-## 目的
-参考冠层下比较 1.6 m / 45° 视场相机与 20 m 距离、等效视场的相机在 90/60/45/30° 仰角下的 OB。
+## Purpose
+Compare OB under the canopy between a 1.6 m / 45° field-of-view camera and a camera at 20 m distance with an equivalent field of view at 90/60/45/30° elevation angles.
 
-## 输入
-- E01 参数集
+## Inputs
+- E01 parameter set
 
-## 输出
+## Outputs
 - `out/camera_height.csv`
-- `out/camera_height_meta.txt`（远相机视场角）
+- `out/camera_height_meta.txt` (far-camera field-of-view angle)
 
-## 运行
+## Run
 ```powershell
 python experiments\E14_camera_height\run.py
 ```

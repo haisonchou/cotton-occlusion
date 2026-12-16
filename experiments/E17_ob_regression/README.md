@@ -1,21 +1,21 @@
 # E17_ob_regression
 
-**OB 与冠层参数回归（C1）**
+**Regression of OB on canopy parameters (C1)**
 
-## 目的
-用 E11 的 60 个联合抽样样本回归 OB 与叶长、节间长、叶倾角、果枝倾角、打顶与 LAI，
-检验“依赖参数的校正”在模型内是否可行。
+## Purpose
+Use the 60 joint sampling samples from E11 to regress OB on leaf length, internode length, leaf inclination angle, fruiting branch inclination angle, topping, and LAI,
+to test whether "parameter-dependent correction" is feasible within the model.
 
-## 输入
-- E11 的 `joint_samples.csv` 与 `joint_ob.csv`
-- E01 参数集
+## Inputs
+- E11's `joint_samples.csv` and `joint_ob.csv`
+- E01 parameter set
 
-## 输出
+## Outputs
 - `out/regression_data.csv`
 - `out/regression_summary.csv`
 - `out/regression_coefficients_45.csv`
 
-## 运行
+## Run
 ```powershell
 python experiments\E17_ob_regression\run.py
 ```

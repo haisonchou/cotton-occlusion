@@ -1,13 +1,13 @@
-# E20 — 标定迁移与决策延迟.md
+# E20 — Calibration transfer and decision delay
 
-## 目的
-把像素占比先标定到 T_count，再在跨仰角/朝向/冠层/相机上报告残余误差；并用标定后的热时间曲线重算 40%/60% 阈值延迟。
+## Purpose
+First calibrate pixel fraction to T_count, then report residual error across elevation/azimuth/canopy/camera; and recompute 40%/60% threshold delays using the calibrated thermal time curves.
 
-## 配置
-E19 参考网格与 100 扰动样本；本实验 1000–1300 °C·d（步长 25）× 10 seeds × 两相机 × nadir/45°沿行/45°横穿；每相机在每个锚点拟合 T_count=a+bV（主锚点 nadir，副锚点 45°沿行）。
+## Setup
+E19 reference grid and 100 perturbed samples; this experiment 1000–1300 °C·d (step 25) × 10 seeds × two cameras × nadir/45° along-row/45° cross-row; per camera at each anchor fit T_count=a+bV (primary anchor nadir, secondary anchor 45° along-row).
 
-## 结果
-标定拟合：
+## Results
+Calibration fits:
 
 | intercept | slope | r2 | rmse | n | x_min | x_max | camera | anchor | az | el |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -16,7 +16,7 @@ E19 参考网格与 100 扰动样本；本实验 1000–1300 °C·d（步长 25�
 | 0.160 | 19.947 | 0.726 | 0.139 | 210 | 0.000 | 0.051 | far | nadir | 0.000 | 90.000 |
 | -0.002 | 4.583 | 0.972 | 0.045 | 210 | 0.000 | 0.196 | far | along45 | 0.000 | 45.000 |
 
-半开参考网格的 own-camera 迁移误差（az=0，百分点）：
+Own-camera transfer error on the half-open reference grid (az=0, percentage points):
 
 | el | close | far |
 |---|---|---|
@@ -27,7 +27,7 @@ E19 参考网格与 100 扰动样本；本实验 1000–1300 °C·d（步长 25�
 | 75.000 | 6.462 | 15.445 |
 | 90.000 | 2.271 | -16.005 |
 
-扰动冠层的迁移误差（T40）：
+Transfer error on perturbed canopy (T40):
 
 | data_camera | az | el | n | err_mean_pp | err_sd_pp | err_lo_pp | err_hi_pp | true_mean | pred_mean | scope | anchor | calib_camera |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -44,7 +44,7 @@ E19 参考网格与 100 扰动样本；本实验 1000–1300 °C·d（步长 25�
 | far | 0.000 | 90.000 | 100 | 97.314 | 155.776 | 66.782 | 127.847 | 0.558 | 1.531 | own | nadir | far |
 | far | 90.000 | 45.000 | 100 | 348.578 | 91.824 | 330.581 | 366.575 | 0.558 | 4.044 | own | nadir | far |
 
-40%/60% 阈值延迟（T26）：
+40%/60% threshold delays (T26):
 
 | camera | az | el | threshold | n | days_mean | days_sd | days_min | days_max | tt_shift_mean |
 |---|---|---|---|---|---|---|---|---|---|
@@ -61,11 +61,11 @@ E19 参考网格与 100 扰动样本；本实验 1000–1300 °C·d（步长 25�
 | far | 90.000 | 45.000 | 0.400 | 10 | -6.000 | 0.000 | -6 | -6 | -122.923 |
 | far | 90.000 | 45.000 | 0.600 | 10 | -12.000 | 0.000 | -12 | -12 | -219.164 |
 
-## 结论
-在nadir 标定的系数只在天底附近有效；跨仰角/朝向迁移后误差显著增大，跨相机迁移同样失败；决策延迟天数应按标定后的读数重算，不能再用面积份额直接减 T_count。
+## Conclusion
+The coefficients calibrated at nadir are only valid near nadir; after transfer across elevation/azimuth the error increases significantly, and cross-camera transfer likewise fails; decision delay days should be recomputed from the calibrated readings and can no longer be obtained by directly subtracting T_count from the area fraction.
 
-## 局限
-标定是参考冠层上的经验线性拟合；T_count 由模型阶段决定；没有真实斜视影像；阈值日期仍依赖未拟合田间物候的热时间参数。
+## Limitations
+The calibration is an empirical linear fit on the reference canopy; T_count is determined by the model stage; there are no real oblique-view images; threshold dates still depend on thermal time parameters of unfitted field phenology.
 
-## 复现与产物
-先运行 E19，再运行 `python experiments\E20_calibration_transfer\run.py`，再 `python tools\make_r5_tables.py`；表 `T39_calibration_fit.csv`、`T25_calibration_transfer.csv`、`T40_calibration_joint.csv`、`T26_decision_delays.csv`。
+## Reproduction and artifacts
+First run E19, then run `python experiments\E20_calibration_transfer\run.py`, then `python tools\make_r5_tables.py`; tables `T39_calibration_fit.csv`, `T25_calibration_transfer.csv`, `T40_calibration_joint.csv`, `T26_decision_delays.csv`.

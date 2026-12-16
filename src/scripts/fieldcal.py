@@ -1,4 +1,4 @@
-﻿r"""Field calibration against the Changji (昌吉) 2024 dataset, and the corrected sweep.
+﻿r"""Field calibration against the Changji 2024 dataset, and the corrected sweep.
 
 Step 1  read the field measurements (yield quadrats, agronomy, morphology)
 Step 2  derive the parameter set from them (no free hand-tuning except where the

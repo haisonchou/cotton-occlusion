@@ -1,20 +1,20 @@
 # E13_thermal_stages
 
-**开铃阶段 20/50/60/80% 与决策层换算（B5/B6）**
+**Boll-opening stages 20/50/60/80% and decision-layer conversion (B5/B6)**
 
-## 目的
-在参考冠层上给出 20%、50%、60%、80% 开铃状态下的 OB（天底 / 45° 顺行 / 45° 横穿行），
-并把 40%、60% 阈值处的像素占比偏差换算成开铃百分点与阈值触发天数。
+## Purpose
+On the reference canopy, provide OB (nadir / 45° along-row / 45° across-row) at 20%, 50%, 60%, and 80% boll-opening states,
+and convert the pixel proportion deviation at the 40% and 60% thresholds into boll-opening percentage points and threshold-trigger days.
 
-## 输入
-- E01 参数集、原始天气（用于积温—日期）
-- 参考配置：打顶 15、18.5 株/m²、完整冠层
+## Inputs
+- E01 parameter set, raw weather (used for accumulated temperature–date)
+- Reference configuration: topping 15, 18.5 plants/m², full canopy
 
-## 输出
+## Outputs
 - `out/thermal_stages.csv`
 - `out/decision_conversion.csv`
 
-## 运行
+## Run
 ```powershell
 python experiments\E13_thermal_stages\run.py
 ```

@@ -1,30 +1,30 @@
-﻿# E07_visual_assets
+# E07_visual_assets
 
-**三维可视化素材（面向 ICME 的多媒体属性）**
+**3D visual assets (multimedia attributes for ICME)**
 
-## 目的
-每次渲染都同时保存图像，而不只是 CSV。论文的论点本身就是视觉性的：
-相机看得到什么、看不到什么。
+## Purpose
+Every render saves both images and CSV, not just CSV. The paper's argument is itself visual:
+what the camera can see and what it cannot see.
 
-## 输出
-| 文件 | 内容 |
+## Outputs
+| File | Content |
 |---|---|
-| `results/figures/fig01_teaser.webp` | 三机位 × 两行（上：渲染；下：可见开铃掩码 + OB） |
-| `results/figures/fig02_site_locator.webp` | 新疆区位示意图（Fig. 2，Natural Earth 边界） |
-| `results/figures/fig02_sweep3.webp` | 参考冠层 90°/60°/15° 三俯仰紧凑版（Fig. 3） |
-| `results/assets/defoliation_sequence.webp` | 脱叶 0/0.3/0.6/0.9 的正俯视序列 |
-| `results/assets/organ_id_map.webp` | 器官实例 ID 图（可见性标签的来源） |
-| `results/assets/orbit_nadir.gif` | 绕冠层 24 帧环拍（补充材料/演示用） |
-| `results/assets/teaser_*_rgb.webp` / `_vis.webp` | 单张高分辨率面板 |
+| `results/figures/fig01_teaser.webp` | Three camera positions × two rows (top: render; bottom: visible open-bell mask + OB) |
+| `results/figures/fig02_site_locator.webp` | Xinjiang location map (Fig. 2, Natural Earth boundaries) |
+| `results/figures/fig02_sweep3.webp` | Compact version of the reference canopy at 90°/60°/15° three pitch angles (Fig. 3) |
+| `results/assets/defoliation_sequence.webp` | Top-down sequence of defoliation 0/0.3/0.6/0.9 |
+| `results/assets/organ_id_map.webp` | Organ instance ID map (source of visibility labels) |
+| `results/assets/orbit_nadir.gif` | 24-frame orbit around the canopy (for supplementary material/demo) |
+| `results/assets/teaser_*_rgb.webp` / `_vis.webp` | Individual high-resolution panels |
 
-## 运行
+## Run
 ```powershell
 python experiments\E07_visual_assets\run.py
 python experiments\E07_visual_assets\make_fig_sweep3.py
 python experiments\E07_visual_assets\make_site_locator.py
 ```
 
-## 说明
-- 渲染用 512²，深度缓冲做 Lambert 伪光照（`depth_shading`），比纯色块更像三维；
-- 相机几何与 E03 完全一致（距离 1.6 m、45° 视场），所以图上的 OB 与表格里的数一致；
-- 参数取实测拓扑（E01 的 `topology="field"`）。
+## Notes
+- Rendering uses 512², with the depth buffer for Lambert pseudo-lighting (`depth_shading`), which looks more 3D than flat color blocks;
+- The camera geometry is exactly the same as in E03 (distance 1.6 m, 45° field of view), so the OB in the figures matches the numbers in the tables;
+- Parameters use the measured topology (E01's `topology="field"`).

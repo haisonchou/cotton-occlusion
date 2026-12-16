@@ -14,4 +14,4 @@
 
 **Limitations.** Only leaf length is varied; boll number/size/position, leaf number, and segmentation rules are fixed; single seed; no raw images released.
 
-**Verify.** [T31](../../results/tables/T31_leaf_area_match.csv), [T44](../../results/tables/T44_leaf_area_match_fit.csv). Full report: [E24](../E24-叶面积匹配.md). Extra figure: [E24 leaf area](../../figures/extra/E24_leaf_area.webp).
+**Verify.** [T31](../../results/tables/T31_leaf_area_match.csv), [T44](../../results/tables/T44_leaf_area_match_fit.csv). Full report: [E24](../E24-leaf-area-matching.md). Extra figure: [E24 leaf area](../../figures/extra/E24_leaf_area.webp).

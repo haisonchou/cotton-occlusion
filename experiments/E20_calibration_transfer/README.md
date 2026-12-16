@@ -1,27 +1,27 @@
 # E20_calibration_transfer
 
-**像素占比到 T_count 的标定、跨几何/跨相机迁移与决策延迟（R5-E2）**
+**Calibration from pixel fraction to T_count, cross-geometry/cross-camera transfer, and decision delays (R5-E2)**
 
-## 目的
-审稿 W2/3.9-2/3.10-2/Q2/Q3：把面积份额直接与计数份额相减的百分点误差，换成“在参考几何标定后迁移”的残余误差；同时重算 40%/60% 阈值延迟天数。
+## Purpose
+Reviewer W2/3.9-2/3.10-2/Q2/Q3: replace the percentage-point error from directly subtracting count share from area share with the residual error of "calibrating on a reference geometry and then transferring"; also recompute the 40%/60% threshold delay days.
 
-## 输入
-- E19 的 `camera_curves_raw.csv`（half-open 网格）与 `camera_joint_raw.csv`（100 扰动样本）。
-- 本实验自己渲染 1000–1300 °C·d（步长 25）、10 seeds、两相机、nadir/45°沿行/45°横穿的致密阶段曲线。
+## Inputs
+- E19's `camera_curves_raw.csv` (half-open grid) and `camera_joint_raw.csv` (100 perturbation samples).
+- Dense-stage curves rendered by this experiment itself for 1000–1300 °C·d (step 25), 10 seeds, two cameras, nadir/45° along-row/45° cross-row.
 
-## 方法
-- 每个相机在每个锚点（主：nadir；副：45° 沿行）拟合 $T_{count} = a + bV$。
-- 迁移：同一相机的其他仰角/朝向、100 个扰动冠层、跨相机。
-- 决策延迟：用标定后的 $\\hat T_{count}(t)$ 在致密热时间曲线上找 0.40/0.60 首次越界，再用 Weather.csv 映射日期。
+## Method
+- For each camera at each anchor (primary: nadir; secondary: 45° along-row), fit $T_{count} = a + bV$.
+- Transfer: other elevation angles/orientations of the same camera, 100 perturbed canopies, cross-camera.
+- Decision delay: use the calibrated $\\hat T_{count}(t)$ to find the first 0.40/0.60 crossings on the dense thermal-time curves, then map to dates using Weather.csv.
 
-## 输出
+## Outputs
 - `out/calibration_stage_raw.csv`
 - `out/calibration_fit.csv`
 - `out/calibration_transfer_view.csv`
 - `out/calibration_transfer_joint.csv`
-- `out/decision_delays_raw.csv`、`out/decision_delays_summary.csv`
+- `out/decision_delays_raw.csv`, `out/decision_delays_summary.csv`
 
-## 运行
+## Run
 ```powershell
 python experiments\E19_camera_model\run.py
 python experiments\E20_calibration_transfer\run.py

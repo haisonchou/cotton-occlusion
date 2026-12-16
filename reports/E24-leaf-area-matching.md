@@ -1,13 +1,13 @@
-# E24 — 叶面积匹配.md
+# E24 — Leaf-area matching
 
-## 目的
-把叶长放大以匹配真实影像的绿色份额，观察 6/30、7/30 的白色/绿色组成与天底 OB 如何变化；检验 7 月组成差是否由叶面积偏低造成。
+## Purpose
+Scale up leaf length to match the green fraction of real imagery, observe how the white/green composition and nadir OB change on 6/30 and 7/30; test whether the July composition difference is caused by underestimated leaf area.
 
-## 配置
-E05/E25 同款日期与积温；leaf_scale=1.0/1.25/1.5/1.75/2.0/2.5/3.0/4.0；close/far 相机；nadir 与 45° 沿行；384²、seed 0；图像 green 来自 E25 的 14 plot-strip 全分辨率协议。
+## Setup
+Same dates and accumulated temperature as E05/E25; leaf_scale=1.0/1.25/1.5/1.75/2.0/2.5/3.0/4.0; close/far cameras; nadir and 45° along-row; 384², seed 0; image green comes from the 14 plot-strip full-resolution protocol of E25.
 
-## 结果
-按日期/相机匹配绿色份额：
+## Results
+Matching green fraction by date/camera:
 
 | date | camera | image_green | best_leaf_scale | model_green | model_white | model_wg | image_white | image_wg | wg_ratio | OB_nadir |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -16,7 +16,7 @@ E05/E25 同款日期与积温；leaf_scale=1.0/1.25/1.5/1.75/2.0/2.5/3.0/4.0；c
 | 2024-07-30 | close | 0.327 | 1.750 | 0.321 | 0.003 | 0.009 | 0.022 | 0.062 | 0.147 | 0.091 |
 | 2024-07-30 | far | 0.327 | 2.500 | 0.351 | 0.000 | 0.001 | 0.022 | 0.062 | 0.009 | 0.010 |
 
-7/30 的全部尺度（nadir/45）：
+All scales for 7/30 (nadir/45):
 
 | camera | leaf_scale | LAI | el | model_white | model_green | model_wg | OB |
 |---|---|---|---|---|---|---|---|
@@ -53,11 +53,11 @@ E05/E25 同款日期与积温；leaf_scale=1.0/1.25/1.5/1.75/2.0/2.5/3.0/4.0；c
 | far | 4.000 | 37.085 | 90.000 | 0.000 | 0.619 | 0.000 | 0.000 |
 | far | 4.000 | 37.085 | 45.000 | 0.001 | 0.570 | 0.001 | 0.064 |
 
-## 结论
-30 July 匹配影像绿色份额需要 leaf_scale≈1.75（close）/ 2.50（far）；此时白色份额反而过低（model W/(W+G) 与影像之比 0.147 / 0.009），说明仅增加叶面积不能解释原 3.4× 的组成差；6/30 即使 leaf_scale=4 也达不到影像绿色份额（模型 0.694 vs 影像 0.880），覆盖率/叶面积构造与 boll number 高估（21%）等仍需分开处理。
+## Conclusion
+Matching the image green fraction on 30 July requires leaf_scale≈1.75 (close) / 2.50 (far); at this point the white fraction is instead too low (ratio of model W/(W+G) to image: 0.147 / 0.009), indicating that increasing leaf area alone cannot explain the original 3.4× composition difference; on 6/30 even leaf_scale=4 does not reach the image green fraction (model 0.694 vs image 0.880), and coverage/leaf-area construction and boll number overestimation (21%) etc. still need to be handled separately.
 
-## 局限
-leaf_scale 只改变叶长，不改叶数/铃数/铃位；单 seed；图像 white 分割对阈值敏感；未单独模拟 21% 铃数高估；close/far 是参数化相机模型，非真实斜视。
+## Limitations
+leaf_scale only changes leaf length, not leaf number/boll number/boll position; single seed; image white segmentation is sensitive to threshold; the 21% boll number overestimation is not simulated separately; close/far are parameterized camera models, not real oblique views.
 
-## 复现与产物
-运行 `python experiments\E24_leaf_area_match\run.py`，再 `python tools\make_r5_tables.py`；表 `T31_leaf_area_match.csv`、`T44_leaf_area_match_fit.csv`。
+## Reproduction and artifacts
+Run `python experiments\E24_leaf_area_match\run.py`, then `python tools\make_r5_tables.py`; tables `T31_leaf_area_match.csv`, `T44_leaf_area_match_fit.csv`.

@@ -1,26 +1,26 @@
-﻿# E03_bias_surface
+# E03_bias_surface
 
-**偏差曲面（密度 × 脱叶 × 打顶 × 机位）**
+**Bias surface (density × defoliation × topping × camera position)**
 
-## 目的
-在田间标定的冠层上扫描脱叶进程与相机俯仰，得到 OB 曲面；分辨率必须 ≥512 px。
+## Purpose
+Scan the defoliation progression and camera pitch on the field-calibrated canopy to obtain the OB surface; resolution must be ≥512 px.
 
-## 输入
-- E01 的参数集
+## Inputs
+- Parameter set from E01
 
-## 输出
+## Outputs
 - `out/bias_surface.csv`
 - `out/fig_bias_surface.webp`
 
-## 运行
+## Run
 ```powershell
 python experiments\E03_bias_surface\run.py
 ```
 
-## 论文位置
-§4.2 图 3
+## Paper location
+§4.2 Figure 3
 
-## 约定
-- 只读 原始数据（`HELIANG_ROOT`）（见 data/README.md），输出写本目录 `out/`；
-- 参数改 `config.yaml`，不要改代码；
-- 数字入稿前先进 `results/tables/`，再由 `tools/collect_numbers.py` 收进 `numbers.yaml`。
+## Conventions
+- Read-only raw data (`HELIANG_ROOT`) (see data/README.md), outputs written to this directory's `out/`;
+- Change parameters in `config.yaml`, do not modify code;
+- Numbers must first go into `results/tables/` before entering the manuscript, then be collected into `numbers.yaml` by `tools/collect_numbers.py`.

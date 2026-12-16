@@ -14,4 +14,4 @@
 
 **Limitations.** Only azimuth 0; no periodic boundary; 4×14 is not a full field.
 
-**Verify.** [T32](../../results/tables/T32_boundary_seeds.csv). Full report: [E18](../E18-边界效应.md).
+**Verify.** [T32](../../results/tables/T32_boundary_seeds.csv). Full report: [E18](../E18-boundary-effect.md).

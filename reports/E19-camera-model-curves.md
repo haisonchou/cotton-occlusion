@@ -1,13 +1,13 @@
-# E19 — 相机模型曲线.md
+# E19 — Camera-model curves
 
-## 目的
-比较 1.6 m/45° 近距相机与 20 m/3.8° 远相机在全部仰角/朝向下的 OB；回答 W1/Q1：45° 沿行是否仍最接近 1、最优仰角是否随相机模型变化。
+## Purpose
+Compare OB of the 1.6 m/45° close camera and the 20 m/3.8° far camera across all elevation angles/orientations; answer W1/Q1: whether 45° along-row is still closest to 1, and whether the optimal elevation angle changes with the camera model.
 
-## 配置
-参考冠层（topping 15、defoliation 0、TT 1150）、384²；10 seeds × 4 朝向 × 6 仰角 × 两相机；另 100 样本联合扰动与 20/50/60/80% 阶段。
+## Setup
+Reference canopy (topping 15, defoliation 0, TT 1150), 384²; 10 seeds × 4 orientations × 6 elevation angles × two cameras; additionally 100-sample joint perturbation and 20/50/60/80% stages.
 
-## 结果
-沿行（az=0）各仰角 OB 均值：
+## Results
+Along-row (az=0) OB means at each elevation angle:
 
 | el | close | far |
 |---|---|---|
@@ -18,7 +18,7 @@
 | 75.000 | 0.357 | 0.184 |
 | 90.000 | 0.328 | 0.067 |
 
-60° 的各朝向：
+Orientations at 60°:
 
 | az | close | far |
 |---|---|---|
@@ -27,7 +27,7 @@
 | 90.000 | 0.768 | 1.012 |
 | 135.000 | 0.706 | 0.732 |
 
-联合扰动分位数（T24）：
+Joint perturbation quantiles (T24):
 
 | camera | az | el | p05 | p25 | p50 | p75 | p95 | n |
 |---|---|---|---|---|---|---|---|---|
@@ -44,7 +44,7 @@
 | far | 0.000 | 90.000 | 0.004 | 0.033 | 0.171 | 0.709 | 1.122 | 100 |
 | far | 90.000 | 45.000 | 0.979 | 1.176 | 1.340 | 1.442 | 1.607 | 100 |
 
-开铃阶段（T38）：
+Boll-opening stages (T38):
 
 | stage | camera | az | el | n | OB_mean | OB_sd | V_mean | T_mean | T_count_mean |
 |---|---|---|---|---|---|---|---|---|---|
@@ -73,11 +73,11 @@
 | 80pct | far | 0.000 | 90.000 | 10 | 0.208 | 0.020 | 0.042 | 0.204 | 0.800 |
 | 80pct | far | 90.000 | 45.000 | 10 | 1.392 | 0.024 | 0.284 | 0.204 | 0.800 |
 
-## 结论
-沿行最接近 1 的仰角：close=45°，far=30°；远相机下 45° 不再是最近 1 的视角（far 沿行 OB：90° 0.067，45° 0.824，30° 1.099）。绝对水平和最优视角都随相机模型变化。
+## Conclusion
+Elevation angle along-row closest to 1: close=45°, far=30°; under the far camera, 45° is no longer the view closest to 1 (far along-row OB: 90° 0.067, 45° 0.824, 30° 1.099). Both the absolute level and the optimal view change with the camera model.
 
-## 局限
-两行 14 株、无周期边界；far 是同一地面覆盖的窄视场相机，不是完整宽视场无人机模型；不含真实斜视验证。
+## Limitations
+Two rows of 14 plants, no periodic boundary; far is a narrow-field-of-view camera with the same ground coverage, not a full wide-field-of-view UAV model; no real oblique-view validation.
 
-## 复现与产物
-运行 `python experiments\E19_camera_model\run.py`，再 `python tools\make_r5_tables.py`；表 `T23_camera_height_curve.csv`、`T24_camera_joint_quantiles.csv`、`T38_camera_stage_summary.csv`。
+## Reproduction and artifacts
+Run `python experiments\E19_camera_model\run.py`, then `python tools\make_r5_tables.py`; tables `T23_camera_height_curve.csv`, `T24_camera_joint_quantiles.csv`, `T38_camera_stage_summary.csv`.

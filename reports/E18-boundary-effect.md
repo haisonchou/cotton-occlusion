@@ -1,13 +1,13 @@
-# E18 — 边界效应.md
+# E18 — Boundary effect
 
-## 目的
-比较 2×7、4×7、2×14、4×14 株样地在沿行 90/60/45/30/15° 下的 OB，检验行端/样地边界效应；R5 扩展为 10 seeds 与 close/far 两相机。
+## Purpose
+Compare OB of 2×7, 4×7, 2×14, 4×14 plant plots along rows at 90/60/45/30/15°, to test row-end/plot boundary effects; R5 is extended to 10 seeds and close/far two cameras.
 
-## 配置
-参考密度、打顶 15、完整冠层；384²；原表 seed 0；扩展表 seeds 0–9、两相机、azimuth 0。
+## Setup
+Reference density, topping 15, full canopy; 384²; original table seed 0; extended table seeds 0–9, two cameras, azimuth 0.
 
-## 结果
-原 seed0 close 表：
+## Results
+Original seed0 close table:
 
 | n_rows | n_per_row | 15.0 | 30.0 | 45.0 | 60.0 | 90.0 |
 |---|---|---|---|---|---|---|
@@ -16,7 +16,7 @@
 | 4.000 | 7.000 | 1.554 | 1.334 | 0.949 | 0.485 | 0.240 |
 | 4.000 | 14.000 | 1.500 | 1.199 | 0.826 | 0.509 | 0.348 |
 
-10-seed close 均值：
+10-seed close means:
 
 | n_rows | n_per_row | 15.0 | 30.0 | 45.0 | 60.0 | 90.0 |
 |---|---|---|---|---|---|---|
@@ -25,7 +25,7 @@
 | 4.000 | 7.000 | 1.528 | 1.323 | 0.958 | 0.597 | 0.326 |
 | 4.000 | 14.000 | 1.553 | 1.242 | 0.814 | 0.492 | 0.332 |
 
-10-seed 20 m 均值：
+10-seed 20 m means:
 
 | n_rows | n_per_row | 15.0 | 30.0 | 45.0 | 60.0 | 90.0 |
 |---|---|---|---|---|---|---|
@@ -34,11 +34,11 @@
 | 4.000 | 7.000 | 1.222 | 1.084 | 0.809 | 0.500 | 0.062 |
 | 4.000 | 14.000 | 1.012 | 0.833 | 0.566 | 0.335 | 0.050 |
 
-## 结论
-10 seeds 下布局对 nadir OB 的影响很小（close 0.326–0.332；20 m 0.050–0.067），俯仰排序保持不变；此前 seed 0 的 20% 差异对种子不稳健。
+## Conclusion
+Under 10 seeds, layout has little effect on nadir OB (close 0.326–0.332; 20 m 0.050–0.067), and the pitch ordering remains unchanged; the previous 20% difference for seed 0 is not robust to seed.
 
-## 局限
-未实现周期边界；只比较参考配置；4×14 样地不能代表完整大田；扩展仅 az=0。
+## Limitations
+Periodic boundaries were not implemented; only the reference configuration was compared; the 4×14 plot cannot represent a full large field; the extension is only az=0.
 
-## 复现与产物
-运行 `python experiments\E18_boundary\run.py`；表 `T22_boundary.csv`、`T32_boundary_seeds.csv`。
+## Reproduction and artifacts
+Run `python experiments\E18_boundary\run.py`; tables `T22_boundary.csv`, `T32_boundary_seeds.csv`.

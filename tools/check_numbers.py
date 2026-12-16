@@ -60,19 +60,19 @@ def main():
                 for key in USE_RE.findall(line):
                     used.add(key)
                     if key not in nums:
-                        problems.append(f"{rel}:{lineno} 未知键 {key}")
+                        problems.append(f"{rel}:{lineno} unknown key {key}")
                         continue
                     st = nums[key].get("status")
                     if st != "final":
-                        problems.append(f"{rel}:{lineno} 键 {key} 状态为 {st}，不能入稿")
+                        problems.append(f"{rel}:{lineno} key {key} has status {st}; cannot be used in the manuscript")
                 if (in_tabular or "\\includegraphics" in line or "literal-ok" in raw
                         or "doi:" in line or "doi.org" in line):
                     continue
                 for m in DECIMAL_RE.finditer(line):
                     snippet = line.strip()[:90]
-                    problems.append(f"{rel}:{lineno} 裸小数 {m.group()}  :: {snippet}")
+                    problems.append(f"{rel}:{lineno} bare decimal {m.group()}  :: {snippet}")
 
-    # 4) 每一条 \cite 的键都必须在 refs.bib 里
+    # 4) every \cite key must be present in refs.bib
     bib_path = os.path.join(ROOT, "manuscript", "refs.bib")
     cites = set()
     for f in files:
@@ -83,20 +83,20 @@ def main():
     if os.path.exists(bib_path):
         bib_keys = set(re.findall(r"@\w+\{([^,]+),", open(bib_path, encoding="utf-8").read()))
         for k in sorted(cites - bib_keys):
-            problems.append(f"引用键 {k} 不在 refs.bib 中")
+            problems.append(f"citation key {k} is missing from refs.bib")
         for k in sorted(bib_keys - cites):
-            print(f"  提示：refs.bib 中的 {k} 未被引用")
+            print(f"  note: {k} in refs.bib is not cited")
     elif cites:
-        problems.append("manuscript/refs.bib 缺失")
+        problems.append("manuscript/refs.bib is missing")
 
     if os.path.exists(TEX) and os.path.getmtime(TEX) < os.path.getmtime(YAML):
-        problems.append("manuscript/numbers.tex 比 numbers.yaml 旧，请重跑 make_numbers_tex.py")
+        problems.append("manuscript/numbers.tex is older than numbers.yaml; rerun make_numbers_tex.py")
 
-    print(f"检查 {len(files)} 个 tex 文件，引用 {len(used)} 个键")
+    print(f"checked {len(files)} tex files, {len(used)} keys")
     if not problems:
-        print("OK：手稿与数据一致")
+        print("OK: manuscript and data are consistent")
         return 0
-    print(f"\n发现 {len(problems)} 个问题：")
+    print(f"\nfound {len(problems)} problems:")
     for p in problems:
         print("  -", p)
     return 1

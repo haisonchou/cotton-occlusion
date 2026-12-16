@@ -1,6 +1,6 @@
 meta:
   generated: '2026-12-15'
-  note: D9 更正拓扑后（10 枝×1 铃）全部重跑；2026-12-13 三期积温改由数据集气象文件派生并重跑 E05； 株高改为 14 株均值（与田间 50 株均值同口径）；数值与 PDF 同源
+note: D9: topology corrected (10 branches x 1 boll), all rerun; 2026-12-13: three dates derived from dataset weather, E05 rerun; plant height uses the 14-plant mean (same definition as the field 50-plant mean); values and PDF share the same source
 numbers:
   calib.height.model:
     value: 0.7271
@@ -8,7 +8,7 @@ numbers:
     fmt: '%.2f'
     status: final
     source: E01
-    note: 14 株株高的均值（田间 0.79 为 50 株均值）
+note: Mean of 14 plant heights (field 0.79 is the 50-plant mean)
   calib.height.field:
     value: 0.7934
     unit: m
@@ -75,14 +75,14 @@ numbers:
     fmt: '%d'
     status: final
     source: E01
-    note: GDD10（base 10 °C）自 2024-04-20 至 2024-09-25，由数据集 Weather.csv 累加
+note: GDD10 (base 10 C) from 2024-04-20 to 2024-09-25, accumulated from Weather.csv
   calib.tt_mid:
     value: 1150
     unit: degC d
     fmt: '%d'
     status: final
     source: E01
-    note: 模型中 50% 棉铃吐絮的冠层状态（用于偏差曲面），不对应具体历期
+note: Canopy state with 50% open bolls (for the bias surface), not a specific calendar date
   valid.white.0630.model:
     value: 0.0023
     unit: ''
@@ -347,21 +347,21 @@ numbers:
     fmt: '%.2f'
     status: deprecated
     source: E03
-    note: 旧拓扑（每三节一果枝），已被 ob.nadir.intact=0.30 取代
+note: Old topology (one fruiting branch every three nodes); superseded by ob.nadir.intact=0.30
   ob.nadir.t15.defol06:
     value: 0.71
     unit: ''
     fmt: '%.2f'
     status: deprecated
     source: E03
-    note: 旧拓扑，未入稿
+note: Old topology; not used in the paper
   ob.nadir.t15.defol09:
     value: 0.8
     unit: ''
     fmt: '%.2f'
     status: deprecated
     source: E03
-    note: 旧拓扑，未入稿；见 ob.nadir.defol9=0.55
+note: Old topology; not used in the paper; see ob.nadir.defol9=0.55
   calib.branches.model:
     value: 10.0
     unit: per plant

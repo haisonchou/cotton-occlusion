@@ -2,7 +2,7 @@
 
 # What the Camera Cannot See
 
-### How Acquisition Geometry and Canopy Management Bias Image-Based Cotton Boll-Openness Estimation
+### A Simulation Study of Camera- and Canopy-Dependent Bias in Cotton Boll-Openness Estimation
 
 **ICME 2027 submission**
 

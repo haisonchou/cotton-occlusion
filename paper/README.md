@@ -9,5 +9,5 @@ The LaTeX source is kept out of this anonymous mirror to avoid identity leakage.
 
 SHA256:
 
-- `main.pdf`: `2e376c8f676b2c6f4a5cea23281f63aa543585d3d52727691b31bb9805b40eb6`
+- `main.pdf`: `72598cc7a8f588d681d0ea8203e18c63801443e25d52be0b9f5d5c9682aecfb9`
 - `supplementary.pdf`: `1d4973aa6f93889d029ebed5822382427e38e779cb50786e5f1528c2fb627ccd`

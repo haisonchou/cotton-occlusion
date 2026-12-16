@@ -43,6 +43,10 @@
 
 *Main result panels: (a) close/far camera curves, (b) harvest-aid defoliation, (c) residual after a nadir calibration, (d) modelled versus image composition.*
 
+![One frame, three readouts](figures/paper/readout_masks.webp)
+
+*One frame, three readouts (supplement Fig. 1; [E04 report](reports/E04-readout-comparison.md)): (a) visible white pixels only; (b) every visible boll counts once, with open bolls in orange; (c) a detector discards bolls with visible fraction below 20% or unoccluded projected area below 80 px², keeping 17 of 140 bolls. For this 60° along-row frame the three readouts are 0.54, 0.98, and 1.29; at nadir they are 0.30, 1.07, and 1.33.*
+
 ![Same canopy at three camera elevations](figures/paper/fig01_teaser.webp)
 
 *Visibility changes with camera elevation and heading: RGB (top) and the open bolls the camera can actually see (bottom).*

@@ -4,7 +4,7 @@
 
 ### Scene Boundaries and Viewpoint Bias in Cotton Boll-Openness Estimation
 
-**ICME 2027 submission** · **Latest revision: 17 December 2026 (R7)**
+**ICME 2027 submission** · **Latest revision: 18 December 2026 (R8)**
 
 [Paper PDF](paper/main.pdf) · [Supplementary PDF](paper/supplementary.pdf) · [Figures](figures/) · [Videos](videos/)
 [Experiments](experiments/) · [Reports](reports/) · [Reviewer guide](docs/reviewer_guide.md) · [Reproduce](docs/reproduce.md) · [Data & licences](docs/data_availability.md)
@@ -17,13 +17,13 @@
 
 *The **same central 2×2 target**, viewed by the **same 20 m / 15° camera**, but with different plot lengths. At 2×14 the frame includes the row ends; at 2×80 the rows continue beyond it. The full-frame readout drops from **OB 0.997 to 0.128**. Images: one half-open seed-0 render; OB labels are 10-seed means.*
 
-> **A boll counts as open only if the camera can see it.** We build a structural cotton canopy calibrated to field measurements, render it with close-range and 20 m narrow-FOV camera models, and measure how the same ground truth turns into different openness readings. The bias is not a single calibration constant: it depends on the target, the frame, the camera, and the decomposition between projection and occlusion.
+> **A cotton boll can be open yet invisible to the camera.** We build a structural cotton canopy calibrated to field measurements, render it with close-range and 20 m narrow-FOV camera models, and measure how the same ground truth turns into different openness readings. The bias is not a single calibration constant: it depends on the target, the frame, the camera, and the decomposition between projection and occlusion.
 
 ## Headline results
 
 1. **Scene boundary can masquerade as a “best elevation.”** With a locked central 2×2 target, the close camera is closest to unity at 30° (**OB 0.942**), while the 20 m camera stays **0.109–0.214** at 15–30° for 14–80 plants per row. Same-seed paired 15°−30° contrasts change sign across sizes (**+0.261** at 8 plants, **−0.047** at 20, **−0.053** at 28), so no far-camera elevation is usable. The full-frame 20 m readout at 15° is **0.997 at 2×14** but **0.128 at 2×80**: the 20 m / 3.8° frame spans about **5.1 m** along the row, so it includes the row ends at 2×14 but lies inside the rows at 2×80.
 
-2. **Calibration is scene-specific, and “bounded” is not “transferable.”** On 720 held-out 2×7 views (30 base canopies), a per-camera nadir fit for $T_{\text{count}}$ has **18.6 pp MAE** (6.1% of predictions outside [0, 1]); clipping gives 17.9 pp and geometry conditioning reaches **11.1 pp**. Geometry is **−3.14 pp** better than V-only (95% CI −3.79 to −2.40); a target-view reference (16 parameters) is only 0.06 pp lower but needs target-view labels. E32 repeats the calibration on the same 150 base canopies with a 2×80 expansion: a 2×7-trained geometry model degrades to **18.5 pp**, and its advantage disappears (**+0.03 pp**, 95% CI −0.56 to 0.69). Retraining on 2×80 recovers a relative gain (**−2.60 pp**, CI −3.17 to −2.04) but still leaves **15.5 pp MAE**. The fixed 2×2 target is locked in 450/450 checkpoint pairs; full-frame $T$/$T_{\text{count}}$ includes all 160 plants (including off-frame), while $V$ counts only visible pixels. All fitted models except the linear baseline are clipped to [0, 1] before scoring; unclipped geometry has 23/720 out-of-range values and 11.63 pp MAE versus 11.13 pp after clipping (T82).
+2. **Calibration is scene-specific, and “bounded” is not “transferable.”** On 720 held-out 2×7 views (30 base canopies), a per-camera nadir fit for $T_{\text{count}}$ has **18.6 pp MAE** (6.1% of predictions outside [0, 1]); clipping gives 17.9 pp and geometry conditioning reaches **11.1 pp**. Geometry is **−3.14 pp** better than V-only (95% CI −3.79 to −2.40); a target-view reference (16 parameters) is only 0.06 pp lower but needs target-view labels. E32 repeats the calibration on the same 150 base canopies with a 2×80 expansion: a 2×7-trained geometry model degrades to **18.5 pp**, and its advantage is no longer evident at 2×80 (**+0.03 pp**, 95% CI −0.56 to 0.69). The per-canopy paired difference in geometry−V-only is **+3.17 pp** larger at 2×80 than at 2×7 (95% CI +2.69 to +3.60); geometry P95 rises from 29.2 to **51.4 pp**. Retraining on 2×80 recovers a relative gain (**−2.60 pp**, CI −3.17 to −2.04) but still leaves **15.5 pp MAE**. The fixed 2×2 target is locked in 450/450 checkpoint pairs; scene-level $T_{\text{count}}$ includes all 160 plants (including off-frame), while full-frame $V$ counts only visible pixels. All fitted models except the linear baseline are clipped to [0, 1] before scoring; unclipped geometry has 23/720 out-of-range values and 11.63 pp MAE versus 11.13 pp after clipping (T82).
 
 3. **OB is a product—and the two factors can cancel.** Across 300 simulated views, both factors deviate by more than 5% from one in opposite directions in **225 / 300** views. At close 45° and 50% open, **OB = 0.958** while $P/T = 1.267$ and $V/P = 0.756$. Isolated bolls give $V/P = 1$ but OB = 0.979 solely from pixel-versus-nominal area discretisation. An OB near one is not a certificate of accuracy.
 
@@ -33,7 +33,7 @@
 
 **How the numbers are made.** The canopy parameters are constrained by a 22-treatment / 66-quadrat field campaign, 50-plant architecture surveys, and a per-node morphology survey. Every rendered pixel carries an organ ID, so visible white area and nominal white area are measured directly—not estimated by segmentation. The simulation uses 10 seeds and a resolution-convergence check. The complete setting, tables and limitations are in the [paper](paper/main.pdf) and the [supplementary material](paper/supplementary.pdf).
 
-> **Revision note.** The R7 revision adds a per-canopy label audit for E28/E31 (the 20/50/80% stage names are nominal; actual $T_{\text{count}}$ varies by topping), a scene/target/denominator audit, the E33 geometry feature ablation, the E32 scene-controlled calibration transfer (2×7 → 2×80), and unclipped-vs-clipped model diagnostics. The R6 locked-target scene-boundary study, bounded calibration, projection/occlusion decomposition and two-image test remain the foundation. The 20/50/80% labels are actual $T_{\text{count}}$ labels, not a fixed fraction across topping; the fixed target `T_count` in E32 is identical because all plants share a checkpoint opening fraction, not because the design can validate heterogeneous labels. The `E01–E26` reports remain in [reports/](reports/) as the foundation archive; where an earlier summary differs, the current paper and supplement are authoritative.
+> **Revision note.** The R8 revision implements the third-round text/units corrections: E32's split/table caption is explicit (90/30/30; same 30 held-out test canopies), OB paired differences are dimensionless, W/(W+G) is reported as a model/image ratio, and `T_count` is named scene-level (including off-frame plants) while `V` is full-frame. It moves E32 into the main table, adds per-canopy direct paired tests (T83) and exploratory P95 tail diagnostics (T84), and adds E33+ eight-parameter `e×c` and leave-out checks (T85/T86). E34 counterfactual rendering was not executed; the combined scene/frame limitation is explicit. The R7 label/scene audit and R6/R7 studies remain the foundation. The `E01–E26` reports remain in [reports/](reports/) as the foundation archive; where an earlier summary differs, the current paper and supplement are authoritative.
 
 ## Visual tour
 
@@ -75,17 +75,17 @@ The table links the current claims to the paper, supplement, result tables and p
 |---|---|---|---|---|
 | Locked-target scene boundary; frame coverage | E27 | §4.1, Fig. 1 | §11, Tables 28–29, Fig. 5 | [T45](results/tables/T45_scene_convergence_summary.csv), [T48](results/tables/T48_scene_target_lock.csv), [T75](results/tables/T75_scene_angle_pairwise.csv), [Fig. 1](figures/paper/scene_boundary.webp) |
 | Stage-label and scene audit | E28, E31, E32 | §3.4, §4.2–§4.3 | §12, Tables 30–31 | [T68–T70](results/tables/T68_stage_labels_by_topping.csv), [T71](results/tables/T71_scene_config_audit.csv) |
-| Geometry feature ablation | E33 | §4.2, Table 1 | §13, Tables 34–35 | [T72–T74](results/tables/T72_calibration_feature_ablation.csv) |
-| Bounded calibration on unseen 2×7 canopies | E28 | §4.2, Table 1 | §13, Tables 32–33, Fig. 6 | [T49](results/tables/T49_calibration_overall.csv), [T53](results/tables/T53_calibration_bootstrap.csv), [T54](results/tables/T54_calibration_e20_transfer.csv), [T82](results/tables/T82_e28_unclipped.csv), [Fig. 6](figures/supplement/e28_calibration.webp) |
-| Scene-controlled calibration transfer (2×7→2×80) | E32 | §4.3 | §14, Tables 36–38 | [T76–T81](results/tables/T76_e32_model_summary.csv) |
-| Projection × occlusion decomposition | E29 | §4.4, Fig. 2 | §15, Tables 39–40, Fig. 7 | [T56](results/tables/T56_decomposition_summary.csv), [T58](results/tables/T58_decomposition_identity.csv), [Fig. 2](figures/paper/projection_occlusion.webp) |
-| Two-image acquisition | E31 | §4.6 | §16, Table 41 | [T61](results/tables/T61_dual_view_summary.csv), [T67](results/tables/T67_dual_view_bootstrap.csv) |
+| Geometry feature ablation | E33 | §4.2 | §13, Tables 35–38 | [T72–T74](results/tables/T72_calibration_feature_ablation.csv), [T85](results/tables/T85_e33_extra_models.csv), [T86](results/tables/T86_e33_leaveout.csv) |
+| Bounded calibration on unseen 2×7 canopies | E28 | §4.2 | §13, Tables 32–34, Fig. 6 | [T49](results/tables/T49_calibration_overall.csv), [T53](results/tables/T53_calibration_bootstrap.csv), [T54](results/tables/T54_calibration_e20_transfer.csv), [T82](results/tables/T82_e28_unclipped.csv), [Fig. 6](figures/supplement/e28_calibration.webp) |
+| Scene-controlled calibration transfer (2×7→2×80) | E32 | §4.3, Table 1 | §14, Tables 39–43 | [T76–T81](results/tables/T76_e32_model_summary.csv), [T83](results/tables/T83_e32_gain_change.csv), [T84](results/tables/T84_e32_tail_summary.csv) |
+| Projection × occlusion decomposition | E29 | §4.4, Fig. 2 | §15, Tables 44–45, Fig. 7 | [T56](results/tables/T56_decomposition_summary.csv), [T58](results/tables/T58_decomposition_identity.csv), [Fig. 2](figures/paper/projection_occlusion.webp) |
+| Two-image acquisition | E31 | §4.6 | §16, Table 46 | [T61](results/tables/T61_dual_view_summary.csv), [T67](results/tables/T67_dual_view_bootstrap.csv) |
 | Real-image composition / scope | E30, E25, E26 | §4.5, Table 2 | §5–6 | [T33](results/tables/T33_uav_composition_per_image.csv), [T34](results/tables/T34_uav_composition_by_date.csv), [T41](results/tables/T41_camera_20m_check.csv) |
 
 <details>
 <summary><b>Foundation analyses (E01–E26) and older one-page reports</b></summary>
 
-The public code and report archive covers the experiments that established the canopy model, the field calibration, the readout definitions and the R5 foundation analyses. They remain useful for provenance, but the current R7 claims above take precedence.
+The public code and report archive covers the experiments that established the canopy model, the field calibration, the readout definitions and the R5 foundation analyses. They remain useful for provenance, but the current R8 claims above take precedence.
 
 | Topic | Experiments | English one-pager |
 |---|---|---|
@@ -105,20 +105,20 @@ The public code and report archive covers the experiments that established the c
 
 **No raw data required.** The paper, supplement, result tables, numbers and figures are directly readable in this repository:
 
-- `paper/main.pdf` (6 pages) · `paper/supplementary.pdf` (18 pages, 7 figures)
-- `results/tables/` — final result tables, including the R6/R7 tables T45–T82
-- `results/numbers.yaml` — number → value map with experiment, table and status (1112 entries in the current map)
+- `paper/main.pdf` (6 pages) · `paper/supplementary.pdf` (20 pages, 7 figures)
+- `results/tables/` — final result tables, including the R6/R7/R8 tables T45–T86
+- `results/numbers.yaml` — number → value map with experiment, table and status (1294 entries in the current map)
 - `figures/` — main, supplementary and foundation figures
 - `reports/` — full reports and English one-pagers; `experiments/` — E01–E26 code and small outputs
 
-**Full simulation.** The public code snapshot covers E01–E26 and requires a local copy of the Changji dataset (`DATA_ROOT`); see [docs/reproduce.md](docs/reproduce.md) for commands and runtimes. The additional R6/R7 experiments (E27–E33) are reported in the paper and supplement, and their result tables and numeric entries are included here.
+**Full simulation.** The public code snapshot covers E01–E26 and requires a local copy of the Changji dataset (`DATA_ROOT`); see [docs/reproduce.md](docs/reproduce.md) for commands and runtimes. The additional R6/R7/R8 experiments (E27–E33) are reported in the paper and supplement, and their result tables and numeric entries are included here.
 
 ## Scope, data and limitations
 
 - **Synthetic canopies, not an oblique field campaign.** The data are 22 treatments × 3 quadrats (66 destructive quadrat samples), 50-plant architecture surveys, and one per-node survey. Raw field data and UAV images are not redistributed.
 - **Two camera models only:** 1.6 m / 45° and 20 m / ~3.8°; the R6 locked-target grid spans 2×8 to 2×80 plants (and 2, 4, 6 rows), with the 2×7 plot retained as the field reference.
 - **Real images:** 20 nadir orthomosaics, 14 plot strips for composition. No oblique images, raw overlapping frames, intrinsics/poses, or open-boll ground truth. MARS is cited but not analysed; MMCBE was not used.
-- **No universal calibration or detector.** Calibration target is $T_{\text{count}}$; on the 2×7 reference geometry conditioning still has 11.1 pp MAE, and E32 shows that this gain does not transfer to 2×80 without retraining (retrained error remains 15.5 pp). The detector proxy is hypothetical. A second image gives no reliable general gain (E31). Fitted models other than the linear baseline are clipped to [0, 1] before scoring; raw-vs-clipped diagnostics are in T82.
+- **No universal calibration or detector.** Calibration target is $T_{\text{count}}$; on the 2×7 reference geometry conditioning still has 11.1 pp MAE, and E32 shows that this advantage is no longer evident at 2×80 without retraining (retrained error remains 15.5 pp). The per-canopy paired difference in geometry−V-only is +3.17 pp (CI 2.69–3.60) at 2×80 relative to 2×7; E34 did not separate outer occlusion from frame/plant-set change, so the degradation is a combined scene-extension effect. The detector proxy is hypothetical. A second image gives no reliable general gain (E31). Fitted models other than the linear baseline are clipped to [0, 1] before scoring; raw-vs-clipped diagnostics are in T82.
 - **Model limits:** no wind, leaf motion, natural senescence, or pest damage; leaf/branch angle distributions come from three plants. The full list is in [Limitations](docs/limitations.md).
 - **Data:** He et al., *Scientific Data* (2026), doi:[10.1038/s41597-026-08656-4](https://doi.org/10.1038/s41597-026-08656-4); dataset files are `All rights reserved`. No raw data are redistributed. Code: [LICENSE](LICENSE).
 
@@ -126,7 +126,7 @@ The public code and report archive covers the experiments that established the c
 
 | Path | Contents |
 |---|---|
-| `paper/` | Current anonymous main paper (6 pages) and single supplementary PDF (18 pages). |
+| `paper/` | Current anonymous main paper (6 pages) and single supplementary PDF (20 pages). |
 | `figures/paper/` | Current main figures (scene boundary; projection/occlusion) and retained paper figures. |
 | `figures/supplement/` | E27–E29 supplement figures, site map and defoliation sequence. |
 | `figures/extra/` | Foundation analysis figures from E19–E25. |

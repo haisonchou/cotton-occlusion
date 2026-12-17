@@ -2,7 +2,7 @@
 
 Each experiment directory contains a `run.py`, a `README.md`, and the small result files used by the paper. Raw field/UAV data are not included; set `DATA_ROOT` to rerun. All final tables are in `results/tables/`.
 
-> **Current revision.** This public code snapshot covers E01–E26, the foundation experiments. The R6/R7 revisions add E27–E33 (locked-target scene boundary, bounded calibration, label/scene audits, E32 scene-controlled calibration transfer, E33 geometry ablation, projection/occlusion decomposition, real-data scope, two-image acquisition); those analyses are documented in the [paper](../paper/main.pdf) and [supplement](../paper/supplementary.pdf), with result tables T45–T82 in `results/tables/`.
+> **Current revision.** This public code snapshot covers E01–E26, the foundation experiments. The R6/R7/R8 revisions add E27–E33, the label/scene audits, E32 main-table transfer plus direct paired tests/tail diagnostics, and E33+ checks; those analyses are documented in the [paper](../paper/main.pdf) and [supplement](../paper/supplementary.pdf), with result tables T45–T86 in `results/tables/`.
 
 | ID | Question / content |
 |---|---|
@@ -33,7 +33,7 @@ Each experiment directory contains a `run.py`, a `README.md`, and the small resu
 | E25 | Full-resolution UAV image audit and composition recomputation |
 | E26 | 20 m orthophoto/nadir camera-model check |
 
-Foundation experiments most relevant to the current paper: **E01/E05** (calibration/data), **E18** (boundary), and **E19–E26** (camera model, calibration transfer, uncertainty, readout and real-image composition). The current R7 claims are E27–E33, documented in the paper/supplement. The reviewer guide maps both layers.
+Foundation experiments most relevant to the current paper: **E01/E05** (calibration/data), **E18** (boundary), and **E19–E26** (camera model, calibration transfer, uncertainty, readout and real-image composition). The current R8 claims are E27–E33 plus the R8 direct/tail diagnostics, documented in the paper/supplement. The reviewer guide maps both layers.
 
 Run one experiment (with the dataset available):
 

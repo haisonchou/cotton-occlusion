@@ -2,7 +2,7 @@
 
 This page maps the current claims to experiments, paper sections, supplementary
 tables and public files. Current figures are in [`figures/`](../figures/); the
-R6/R7 result tables are in [`results/tables/`](../results/tables/) and the
+R6/R7/R8 result tables are in [`results/tables/`](../results/tables/) and the
 numeric map is [`results/numbers.yaml`](../results/numbers.yaml).
 
 ## The 60-second story
@@ -30,12 +30,15 @@ numeric map is [`results/numbers.yaml`](../results/numbers.yaml).
    **11.13 pp** after clipping (T82).
 4. **Calibration is scene-specific (E32).** A geometry model trained on 2×7 and
    tested on 2×80 has **18.5 pp** MAE and only **+0.03 pp** (95% CI −0.56 to
-   0.69) versus V-only, so the gain disappears. Retraining on 2×80 recovers
-   **−2.60 pp** (CI −3.17 to −2.04) but leaves **15.5 pp MAE**. The fixed target
-   is locked in 450/450 checkpoint pairs. Full-frame `T`/`T_count` includes all
-   160 plants (including off-frame), while `V` counts visible pixels; the
-   unchanged target `T_count` follows from the shared opening fraction and does
-   not validate heterogeneous labels.
+   0.69) versus V-only; the advantage is no longer evident in this expansion.
+   A per-canopy paired test puts the geometry−V-only difference **+3.17 pp**
+   larger at 2×80 than at 2×7 (95% CI +2.69 to +3.60), and geometry P95 rises
+   from **29.2 to 51.4 pp**. Retraining on 2×80 recovers **−2.60 pp**
+   (CI −3.17 to −2.04) but leaves **15.5 pp MAE**. The fixed target is locked
+   in 450/450 checkpoint pairs. Scene-level `T`/`T_count` includes all 160
+   plants (including off-frame), while full-frame `V` counts visible pixels;
+   the unchanged target `T_count` follows from the shared opening fraction and
+   does not validate heterogeneous labels.
 5. **OB = projection × occlusion, and the two can cancel.** Across 300 views,
    both factors deviate by more than 5% from one in opposite directions in
    **225/300** views. At close 45° / 50% open, **OB = 0.958** with
@@ -55,11 +58,11 @@ numeric map is [`results/numbers.yaml`](../results/numbers.yaml).
 |---|---|---|---|---|
 | Locked-target scene boundary and frame coverage | E27 | §4.1, Fig. 1 | §11, Tables 28–29, Fig. 5 | [T45](../results/tables/T45_scene_convergence_summary.csv), [T48](../results/tables/T48_scene_target_lock.csv), [T75](../results/tables/T75_scene_angle_pairwise.csv), [Fig. 1](../figures/paper/scene_boundary.webp) |
 | Stage-label and scene audit | E28, E31, E32 | §3.4, §4.2–§4.3 | §12, Tables 30–31 | [T68–T70](../results/tables/T68_stage_labels_by_topping.csv), [T71](../results/tables/T71_scene_config_audit.csv) |
-| Geometry feature ablation | E33 | §4.2, Table 1 | §13, Tables 34–35 | [T72–T74](../results/tables/T72_calibration_feature_ablation.csv) |
-| Bounded calibration on 2×7 | E28 | §4.2, Table 1 | §13, Tables 32–33, Fig. 6 | [T49](../results/tables/T49_calibration_overall.csv), [T53](../results/tables/T53_calibration_bootstrap.csv), [T82](../results/tables/T82_e28_unclipped.csv), [Fig. 6](../figures/supplement/e28_calibration.webp) |
-| Scene-controlled calibration transfer | E32 | §4.3 | §14, Tables 36–38 | [T76–T81](../results/tables/T76_e32_model_summary.csv) |
-| Projection / occlusion decomposition | E29 | §4.4, Fig. 2 | §15, Tables 39–40, Fig. 7 | [T56](../results/tables/T56_decomposition_summary.csv), [T58](../results/tables/T58_decomposition_identity.csv), [Fig. 2](../figures/paper/projection_occlusion.webp) |
-| Two-image acquisition | E31 | §4.6 | §16, Table 41 | [T61](../results/tables/T61_dual_view_summary.csv), [T67](../results/tables/T67_dual_view_bootstrap.csv) |
+| Geometry feature ablation | E33 | §4.2 | §13, Tables 35–38 | [T72–T74](../results/tables/T72_calibration_feature_ablation.csv), [T85](../results/tables/T85_e33_extra_models.csv), [T86](../results/tables/T86_e33_leaveout.csv) |
+| Bounded calibration on 2×7 | E28 | §4.2 | §13, Tables 32–34, Fig. 6 | [T49](../results/tables/T49_calibration_overall.csv), [T53](../results/tables/T53_calibration_bootstrap.csv), [T82](../results/tables/T82_e28_unclipped.csv), [Fig. 6](../figures/supplement/e28_calibration.webp) |
+| Scene-controlled calibration transfer | E32 | §4.3, Table 1 | §14, Tables 39–43 | [T76–T81](../results/tables/T76_e32_model_summary.csv), [T83](../results/tables/T83_e32_gain_change.csv), [T84](../results/tables/T84_e32_tail_summary.csv) |
+| Projection / occlusion decomposition | E29 | §4.4, Fig. 2 | §15, Tables 44–45, Fig. 7 | [T56](../results/tables/T56_decomposition_summary.csv), [T58](../results/tables/T58_decomposition_identity.csv), [Fig. 2](../figures/paper/projection_occlusion.webp) |
+| Two-image acquisition | E31 | §4.6 | §16, Table 46 | [T61](../results/tables/T61_dual_view_summary.csv), [T67](../results/tables/T67_dual_view_bootstrap.csv) |
 | Real-image composition and scope | E30, E25, E26 | §4.5, Table 2 | §5–6 | [T33](../results/tables/T33_uav_composition_per_image.csv), [T34](../results/tables/T34_uav_composition_by_date.csv), [T41](../results/tables/T41_camera_20m_check.csv) |
 
 ## Other checks in the supplement
@@ -71,8 +74,9 @@ numeric map is [`results/numbers.yaml`](../results/numbers.yaml).
   count-plant set.
 - **Statistical checks:** 10-seed intervals, paired angle contrasts, label-free
   rendering checks, resolution convergence, leaf-transparency control, the basis
-  for the analytic oracle-count bias, and the E28 clipping diagnostics (T82) are
-  in the 18-page supplement.
+  for the analytic oracle-count bias, the E28 clipping diagnostics (T82), E32
+  direct paired tests (T83), P95 tail diagnostics (T84), and E33+ checks
+  (T85/T86) are in the 20-page supplement (47 tables).
 - **Single-factor vs joint perturbations:** E02 single-factor nadir ranges are
   **0.10–0.99**; E11 joint Latin-hypercube 5–95% is **0.10–1.03**.
 - **Foundation analyses:** E01–E26 code and one-pagers remain in
@@ -85,12 +89,12 @@ numeric map is [`results/numbers.yaml`](../results/numbers.yaml).
 
 1. The main paper: [paper/main.pdf](../paper/main.pdf) (6 pages).
 2. The single supplementary PDF: [paper/supplementary.pdf](../paper/supplementary.pdf)
-   (18 pages, 7 figures).
+   (20 pages, 7 figures, 47 tables).
 3. The two main figures: [scene boundary](../figures/paper/scene_boundary.webp)
    and [projection–occlusion plane](../figures/paper/projection_occlusion.webp).
 4. This page; for any number, open [`results/numbers.yaml`](../results/numbers.yaml)
-   and follow its experiment/table key. New R7 keys include `e32.*`, `e33.*` and
-   `e28.unclipped.*`; the R6 keys `e27.*`–`e31.*` are retained.
+   and follow its experiment/table key. New R8 keys include `e32.direct.*`,
+   `e32.tail.*`, `e33.extra.*` and `e33.leaveout.*`; the R6/R7 keys are retained.
 5. If you need code-level provenance, start with [reproduce.md](reproduce.md) and
    the [experiment index](../experiments/README.md).
 
@@ -99,9 +103,10 @@ numeric map is [`results/numbers.yaml`](../results/numbers.yaml).
 - No real oblique validation, no trained detector, and no universal calibration
   or cross-scene deployment rule.
 - The locked 2×2 target is a diagnostic, not a deployed camera readout;
-  full-frame readouts depend on frame coverage and row ends. E32's full-frame
+  full-frame readouts depend on frame coverage and row ends. E32's scene-level
   labels include off-frame plants, coupling scene scale with frame coverage.
 - E34 (occluder-type attribution) was not executed; E29/E32 report projection /
-  occlusion and scene-transfer readouts only.
+  occlusion and scene-transfer readouts only. E32 degradation is a combined
+  scene-extension effect, not an isolated occlusion attribution.
 - The simulation covers one site/season and two camera models; leaf and branch
   inclination are informed by three plants. See [limitations.md](limitations.md).

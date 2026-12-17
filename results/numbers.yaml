@@ -1,6 +1,7 @@
 meta:
-  generated: '2026-12-17'
-  note: R7 revision: label/scene audit, E32/E33, paired angle diagnostics and T82 unclipped diagnostics added; values and PDFs share the same source; R6/R7 entries E27-E33 are included.
+  generated: '2026-12-18'
+  note: 'R8 revision: E32 main-table transfer, direct paired-change tests, P95 tail diagnostics, E33+
+    ec/leave-out checks and corrected text/registers; values and PDFs share the same source; 1294 entries.'
 numbers:
   calib.height.model:
     value: 0.7271
@@ -5663,4 +5664,914 @@ numbers:
     value: 11.0659
     fmt: '%.2f'
     source: E28
+    status: final
+  e32.direct.geometry_advantage_change.mean:
+    value: 3.1706
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.direct.geometry_advantage_change.lo:
+    value: 2.6864
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.direct.geometry_advantage_change.hi:
+    value: 3.6
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.direct.geometry_advantage_change.n:
+    value: 30.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.direct.geometry_cross_scale_degradation.mean:
+    value: 7.3259
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.direct.geometry_cross_scale_degradation.lo:
+    value: 6.1153
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.direct.geometry_cross_scale_degradation.hi:
+    value: 8.4015
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.direct.geometry_cross_scale_degradation.n:
+    value: 30.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.direct.geometry_retrain_recovery.mean:
+    value: -2.9048
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.direct.geometry_retrain_recovery.lo:
+    value: -3.6747
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.direct.geometry_retrain_recovery.hi:
+    value: -2.0877
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.direct.geometry_retrain_recovery.n:
+    value: 30.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.tail.overall.all.n:
+    value: 720.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.tail.overall.all.mae:
+    value: 18.4509
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.overall.all.p95:
+    value: 51.3868
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.overall.all.bias:
+    value: -11.583
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera.close.n:
+    value: 360.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.tail.camera.close.mae:
+    value: 13.202
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera.close.p95:
+    value: 37.5679
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera.close.bias:
+    value: -3.6423
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera.far.n:
+    value: 360.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.tail.camera.far.mae:
+    value: 23.6998
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera.far.p95:
+    value: 57.2696
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera.far.bias:
+    value: -19.5237
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.elevation.el15.n:
+    value: 180.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.tail.elevation.el15.mae:
+    value: 20.6067
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.elevation.el15.p95:
+    value: 57.3049
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.elevation.el15.bias:
+    value: -14.2767
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.elevation.el30.n:
+    value: 180.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.tail.elevation.el30.mae:
+    value: 18.3873
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.elevation.el30.p95:
+    value: 52.1402
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.elevation.el30.bias:
+    value: -14.9248
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.elevation.el45.n:
+    value: 180.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.tail.elevation.el45.mae:
+    value: 18.0487
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.elevation.el45.p95:
+    value: 51.3658
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.elevation.el45.bias:
+    value: -15.1332
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.elevation.el90.n:
+    value: 180.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.tail.elevation.el90.mae:
+    value: 16.761
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.elevation.el90.p95:
+    value: 35.0035
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.elevation.el90.bias:
+    value: -1.9973
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.stage.20pct.n:
+    value: 240.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.tail.stage.20pct.mae:
+    value: 10.0754
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.stage.20pct.p95:
+    value: 23.4417
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.stage.20pct.bias:
+    value: 4.8936
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.stage.50pct.n:
+    value: 240.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.tail.stage.50pct.mae:
+    value: 16.4873
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.stage.50pct.p95:
+    value: 39.0703
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.stage.50pct.bias:
+    value: -12.2619
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.stage.80pct.n:
+    value: 240.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.tail.stage.80pct.mae:
+    value: 28.79
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.stage.80pct.p95:
+    value: 62.3533
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.stage.80pct.bias:
+    value: -27.3807
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.topping.t12.n:
+    value: 240.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.tail.topping.t12.mae:
+    value: 19.3376
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.topping.t12.p95:
+    value: 58.1965
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.topping.t12.bias:
+    value: -14.3884
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.topping.t15.n:
+    value: 240.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.tail.topping.t15.mae:
+    value: 19.2591
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.topping.t15.p95:
+    value: 54.2845
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.topping.t15.bias:
+    value: -11.8999
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.topping.t18.n:
+    value: 240.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.tail.topping.t18.mae:
+    value: 16.7561
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.topping.t18.p95:
+    value: 46.0677
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.topping.t18.bias:
+    value: -8.4607
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.close_15.n:
+    value: 90.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.close_15.mae:
+    value: 10.5912
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.close_15.p95:
+    value: 23.0269
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.close_15.bias:
+    value: 2.0687
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.close_30.n:
+    value: 90.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.close_30.mae:
+    value: 11.9082
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.close_30.p95:
+    value: 36.0045
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.close_30.bias:
+    value: -5.0296
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.close_45.n:
+    value: 90.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.close_45.mae:
+    value: 14.6522
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.close_45.p95:
+    value: 43.0137
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.close_45.bias:
+    value: -10.8841
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.close_90.n:
+    value: 90.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.close_90.mae:
+    value: 15.6566
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.close_90.p95:
+    value: 31.5822
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.close_90.bias:
+    value: -0.7243
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.far_15.n:
+    value: 90.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.far_15.mae:
+    value: 30.6222
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.far_15.p95:
+    value: 65.6431
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.far_15.bias:
+    value: -30.6222
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.far_30.n:
+    value: 90.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.far_30.mae:
+    value: 24.8665
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.far_30.p95:
+    value: 59.4201
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.far_30.bias:
+    value: -24.82
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.far_45.n:
+    value: 90.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.far_45.mae:
+    value: 21.4452
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.far_45.p95:
+    value: 51.7392
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.far_45.bias:
+    value: -19.3823
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.far_90.n:
+    value: 90.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.far_90.mae:
+    value: 17.8655
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.far_90.p95:
+    value: 36.4412
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.tail.camera_elevation.far_90.bias:
+    value: -3.2704
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e33.extra.geometry_D_7param.nparams:
+    value: 7.0
+    fmt: '%d'
+    source: E33
+    status: final
+  e33.extra.geometry_D_7param.val_mae:
+    value: 12.2868
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.extra.geometry_D_7param.val_bias:
+    value: -0.3573
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.extra.geometry_D_7param.val_p95:
+    value: 30.9447
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.extra.geometry_D_7param.test_mae:
+    value: 11.125
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.extra.geometry_D_7param.test_bias:
+    value: -1.5279
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.extra.geometry_D_7param.test_p95:
+    value: 29.205
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.extra.geometry_ec_8param.nparams:
+    value: 8.0
+    fmt: '%d'
+    source: E33
+    status: final
+  e33.extra.geometry_ec_8param.val_mae:
+    value: 12.2707
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.extra.geometry_ec_8param.val_bias:
+    value: -0.3611
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.extra.geometry_ec_8param.val_p95:
+    value: 30.8955
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.extra.geometry_ec_8param.test_mae:
+    value: 11.1115
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.extra.geometry_ec_8param.test_bias:
+    value: -1.5317
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.extra.geometry_ec_8param.test_p95:
+    value: 29.3244
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.close.el90.geometry.n:
+    value: 90.0
+    fmt: '%d'
+    source: E33
+    status: final
+  e33.leaveout.single.close.el90.geometry.mae:
+    value: 15.3777
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.close.el90.geometry.p95:
+    value: 29.1458
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.close.el90.V_only.n:
+    value: 90.0
+    fmt: '%d'
+    source: E33
+    status: final
+  e33.leaveout.single.close.el90.V_only.mae:
+    value: 18.4245
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.close.el90.V_only.p95:
+    value: 45.8088
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.close.el45.geometry.n:
+    value: 90.0
+    fmt: '%d'
+    source: E33
+    status: final
+  e33.leaveout.single.close.el45.geometry.mae:
+    value: 10.3243
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.close.el45.geometry.p95:
+    value: 30.7916
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.close.el45.V_only.n:
+    value: 90.0
+    fmt: '%d'
+    source: E33
+    status: final
+  e33.leaveout.single.close.el45.V_only.mae:
+    value: 11.7357
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.close.el45.V_only.p95:
+    value: 25.337
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.close.el30.geometry.n:
+    value: 90.0
+    fmt: '%d'
+    source: E33
+    status: final
+  e33.leaveout.single.close.el30.geometry.mae:
+    value: 8.4788
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.close.el30.geometry.p95:
+    value: 22.6702
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.close.el30.V_only.n:
+    value: 90.0
+    fmt: '%d'
+    source: E33
+    status: final
+  e33.leaveout.single.close.el30.V_only.mae:
+    value: 13.0607
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.close.el30.V_only.p95:
+    value: 24.4422
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.close.el15.geometry.n:
+    value: 90.0
+    fmt: '%d'
+    source: E33
+    status: final
+  e33.leaveout.single.close.el15.geometry.mae:
+    value: 7.4536
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.close.el15.geometry.p95:
+    value: 18.2032
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.close.el15.V_only.n:
+    value: 90.0
+    fmt: '%d'
+    source: E33
+    status: final
+  e33.leaveout.single.close.el15.V_only.mae:
+    value: 15.6812
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.close.el15.V_only.p95:
+    value: 24.7916
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.far.el90.geometry.n:
+    value: 90.0
+    fmt: '%d'
+    source: E33
+    status: final
+  e33.leaveout.single.far.el90.geometry.mae:
+    value: 16.9355
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.far.el90.geometry.p95:
+    value: 33.3094
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.far.el90.V_only.n:
+    value: 90.0
+    fmt: '%d'
+    source: E33
+    status: final
+  e33.leaveout.single.far.el90.V_only.mae:
+    value: 21.7228
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.far.el90.V_only.p95:
+    value: 51.2212
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.far.el45.geometry.n:
+    value: 90.0
+    fmt: '%d'
+    source: E33
+    status: final
+  e33.leaveout.single.far.el45.geometry.mae:
+    value: 11.5181
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.far.el45.geometry.p95:
+    value: 29.273
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.far.el45.V_only.n:
+    value: 90.0
+    fmt: '%d'
+    source: E33
+    status: final
+  e33.leaveout.single.far.el45.V_only.mae:
+    value: 13.0353
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.far.el45.V_only.p95:
+    value: 30.1658
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.far.el30.geometry.n:
+    value: 90.0
+    fmt: '%d'
+    source: E33
+    status: final
+  e33.leaveout.single.far.el30.geometry.mae:
+    value: 9.8131
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.far.el30.geometry.p95:
+    value: 26.4607
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.far.el30.V_only.n:
+    value: 90.0
+    fmt: '%d'
+    source: E33
+    status: final
+  e33.leaveout.single.far.el30.V_only.mae:
+    value: 12.3982
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.far.el30.V_only.p95:
+    value: 22.7784
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.far.el15.geometry.n:
+    value: 90.0
+    fmt: '%d'
+    source: E33
+    status: final
+  e33.leaveout.single.far.el15.geometry.mae:
+    value: 9.1108
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.far.el15.geometry.p95:
+    value: 23.2146
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.far.el15.V_only.n:
+    value: 90.0
+    fmt: '%d'
+    source: E33
+    status: final
+  e33.leaveout.single.far.el15.V_only.mae:
+    value: 13.058
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.single.far.el15.V_only.p95:
+    value: 23.3324
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.both.both.el90.geometry.n:
+    value: 180.0
+    fmt: '%d'
+    source: E33
+    status: final
+  e33.leaveout.both.both.el90.geometry.mae:
+    value: 16.1305
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.both.both.el90.geometry.p95:
+    value: 31.1315
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.both.both.el90.V_only.n:
+    value: 180.0
+    fmt: '%d'
+    source: E33
+    status: final
+  e33.leaveout.both.both.el90.V_only.mae:
+    value: 22.5522
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.both.both.el90.V_only.p95:
+    value: 54.3004
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.both.both.el45.geometry.n:
+    value: 180.0
+    fmt: '%d'
+    source: E33
+    status: final
+  e33.leaveout.both.both.el45.geometry.mae:
+    value: 10.9133
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.both.both.el45.geometry.p95:
+    value: 30.2234
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.both.both.el45.V_only.n:
+    value: 180.0
+    fmt: '%d'
+    source: E33
+    status: final
+  e33.leaveout.both.both.el45.V_only.mae:
+    value: 12.5899
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.both.both.el45.V_only.p95:
+    value: 28.1784
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.both.both.el30.geometry.n:
+    value: 180.0
+    fmt: '%d'
+    source: E33
+    status: final
+  e33.leaveout.both.both.el30.geometry.mae:
+    value: 9.1716
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.both.both.el30.geometry.p95:
+    value: 25.0236
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.both.both.el30.V_only.n:
+    value: 180.0
+    fmt: '%d'
+    source: E33
+    status: final
+  e33.leaveout.both.both.el30.V_only.mae:
+    value: 13.0352
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.both.both.el30.V_only.p95:
+    value: 24.886
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.both.both.el15.geometry.n:
+    value: 180.0
+    fmt: '%d'
+    source: E33
+    status: final
+  e33.leaveout.both.both.el15.geometry.mae:
+    value: 8.2732
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.both.both.el15.geometry.p95:
+    value: 21.6508
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.both.both.el15.V_only.n:
+    value: 180.0
+    fmt: '%d'
+    source: E33
+    status: final
+  e33.leaveout.both.both.el15.V_only.mae:
+    value: 14.9338
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.both.both.el15.V_only.p95:
+    value: 25.7397
+    fmt: '%.2f'
+    source: E33
     status: final

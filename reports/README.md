@@ -2,7 +2,7 @@
 
 The repository contains one six-part report per experiment. The reviewer-facing **English one-pagers** are in [reports/en/](en/); the full reports are in this directory and contain the complete settings, numbers, limitations, and reproduction commands.
 
-> **Current revision.** The R7 revision (label/scene audits, E32 scene-controlled calibration transfer and E33 geometry ablation) is documented in the [main paper](../paper/main.pdf), the [supplement](../paper/supplementary.pdf), the R6/R7 result tables and the [reviewer guide](../docs/reviewer_guide.md). The reports below are the E01–E26 foundation archive; where an earlier summary differs, the current paper and supplement are authoritative. The R6/R7 experiments E27–E33 are represented by result tables and numeric entries in this public snapshot, not by full public reports.
+> **Current revision.** The R8 revision (corrected text/units, E32 main-table transfer, direct paired tests and P95 tail diagnostics, E33+ checks; E34 deferred) is documented in the [main paper](../paper/main.pdf), the [supplement](../paper/supplementary.pdf), the R6/R7/R8 result tables and the [reviewer guide](../docs/reviewer_guide.md). The reports below are the E01–E26 foundation archive; where an earlier summary differs, the current paper and supplement are authoritative. The R6/R7/R8 analyses E27–E33 and new diagnostics are represented by result tables and numeric entries in this public snapshot, not by full public reports.
 
 ## English one-pagers (foundation analyses)
 

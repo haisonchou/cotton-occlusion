@@ -1,0 +1,9 @@
+test_size,model,model_a,model_b,mean_diff_pp,lo_pp,hi_pp,n_base_canopies
+small,trunc_nadir,small-trained trunc_nadir,large-trained trunc_nadir,0.290823676062322,0.14563512634082043,0.4245886075092973,30
+small,multiview,small-trained multiview,large-trained multiview,-2.0116484483934314,-2.4108461813117903,-1.5811636062961143,30
+small,geometry,small-trained geometry,large-trained geometry,-4.894373533817328,-6.083868337052596,-3.51936550980576,30
+small,sameview,small-trained sameview,large-trained sameview,-4.634910851895063,-5.755089783705702,-3.386305907457991,30
+large,trunc_nadir,small-trained trunc_nadir,large-trained trunc_nadir,0.2367795344079946,0.11619961065406173,0.3517338195007452,30
+large,multiview,small-trained multiview,large-trained multiview,0.2658513436205415,-0.2645503816225238,0.7703319118630512,30
+large,geometry,small-trained geometry,large-trained geometry,2.9048297870766433,2.0876789870346375,3.6747005385498483,30
+large,sameview,small-trained sameview,large-trained sameview,3.503598440251752,2.646888792753849,4.266330386031659,30

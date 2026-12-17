@@ -1,6 +1,8 @@
 # Limitations and scope
 
-This page lists what the paper does **not** establish, and where the caveats are documented. It reflects the current revision (R6: E27–E31).
+This page lists what the paper does **not** establish, and where the caveats are
+documented. It reflects the current revision (R7: label/scene audits, E32 and E33;
+the R6 scene-boundary and calibration studies remain valid within their scope).
 
 ## Simulation, not oblique field validation
 
@@ -11,7 +13,7 @@ This page lists what the paper does **not** establish, and where the caveats are
 
 ## Model structure
 
-- One plant topology (`field`) and one row geometry (two rows, field-calibrated 2×7 reference) underpin the main results. E27 varies the wider grid (2×8 to 2×80 plants and 2/4/6 rows) while keeping the central 2×2 target fixed.
+- One plant topology (`field`) and one row geometry (two rows, field-calibrated 2×7 reference) underpin the main results. E27 varies the wider grid (2×8 to 2×80 plants and 2/4/6 rows) while keeping the central 2×2 target fixed. E32 varies only 2×7 to 2×80 (not intermediate sizes); its full-frame labels include all 160 plants, including off-frame plants, so scene scale and frame coverage are coupled.
 - Boll number, boll size and axil position are fixed as functions of the structural parameters. The model predicts about 10 bolls per plant versus a harvest-quadrat mean of 8.3 (about 21% high); this is not varied in E24.
 - Leaf and branch inclinations are sampled from a distribution measured on only three plants (n = 29 leaf / n = 33 branch observations). E21 reports the resulting intervals; the small sample remains a limitation.
 - The canopy has no wind, leaf motion, natural senescence, or pest/disease damage; organs appear at final size and bolls switch stage as a step function.
@@ -20,11 +22,14 @@ This page lists what the paper does **not** establish, and where the caveats are
 ## Readouts, targets and calibration
 
 - The pixel-share readout is `OB = V/T`, where `V` is the visible white share and `T` is the true white area share. It is a ratio, not an open-boll count.
-- The calibration target is `T_count` (open bolls over all bolls), not `OB`. The geometry-conditioned model still has about 11.1 pp MAE on unseen canopies; boundedness alone is not sufficient.
-- The earlier E20 nadir calibration applied to unseen canopies has extreme residual error (170.8 pp unbounded, 34.8 pp after truncation). Raw calibration residuals from the older 2×7 analysis are not the R6 test metric.
+- The calibration target is `T_count` (open bolls over all bolls), not `OB`. On the 2×7 reference, geometry conditioning reaches an MAE of about 11.1 pp but does not transfer to 2×80 without retraining; retraining on 2×80 still leaves 15.5 pp MAE. The stage names 20/50/80% are nominal; actual `T_count` varies by topping (0.286/0.714/1.000 at topping 12, 0.200/0.500/0.800 at 15, 0.182/0.455/0.727 at 18).
+- All fitted models other than the linear baseline are clipped to [0, 1] before scoring; the main table's out-of-range column is therefore after clipping. Raw geometry OLS has 23/720 out-of-range predictions and 11.63 pp MAE, versus 11.13 pp after clipping (T82).
+- E32's unchanged target `T_count` across scene sizes follows from all plants sharing the checkpoint opening fraction; it cannot validate heterogeneous canopy labels. It is a mechanism diagnostic, not a deployment label check.
+- The earlier E20 nadir calibration applied to unseen canopies has extreme residual error (170.8 pp unbounded, 34.8 pp after truncation). Raw calibration residuals from the older 2×7 analysis are not the current test metric.
 - The oracle count is not uniformly unbiased (nadir bias +2.1 / −2.1 / −9.8 pp at 20 / 50 / 80% open). The detector proxy is a hypothetical threshold model, not a trained detector.
 - E29 decomposes `OB` into projection and occlusion factors. A value near one can be cancellation between the factors, not evidence of an accurate readout.
 - E31 found no reliable two-view gain; a second image is not a general solution under the tested design.
+- E34 (occluder-type attribution for occluded open bolls) was not executed; E29 and E32 report projection/occlusion and scene-transfer readouts, not organ-class or outer-plant attribution.
 
 ## Real-image composition
 

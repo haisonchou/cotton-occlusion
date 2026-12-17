@@ -4,8 +4,8 @@ All figures are self-rendered or self-drawn. No raw UAV image is redistributed. 
 
 ## Current paper figures (`figures/paper/`)
 
-- `scene_boundary.webp` — **main Fig. 1** (R6): 2×14 / 2×80 far-camera views and visible open bolls, with locked-target and full-frame OB curves.
-- `projection_occlusion.webp` — **main Fig. 2** (R6): 300-view projection–occlusion plane, colored by OB.
+- `scene_boundary.webp` — **main Fig. 1**: 2×14 / 2×80 far-camera views and visible open bolls, with locked-target and full-frame OB curves.
+- `projection_occlusion.webp` — **main Fig. 2**: 300-view projection–occlusion plane, colored by OB.
 - `fig01_teaser.webp` — supplementary visibility teaser: the same canopy at nadir, 60° along rows and 60° across rows.
 - `readout_masks.webp` — supplementary readout illustration from E04 (visible white area / visible boll count / detector threshold).
 - `render_nadir.webp`, `render_oblique.webp` — retained render assets.

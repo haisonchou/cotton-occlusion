@@ -1,4 +1,4 @@
-﻿# Data availability, provenance, and licences
+# Data availability, provenance, and licences
 
 ## Field / UAV data
 
@@ -12,7 +12,7 @@ The field campaign is the Changji cotton dataset:
   - `Agronomic/Morphological.csv`: internode length, leaf/branch inclination (3 plants).
   - `Weather/Weather.csv`: daily temperature for thermal time.
   - `Visible&MultiSpecPhotos/`: visible UAV images on 30 June, 30 July and 30 September 2024.
-- The MARS multi-camera cotton dataset is cited but **not analysed** in this version. MMCBE was considered (biomass tables only) and **not used** for the main results.
+- The MARS multi-camera cotton dataset is cited but **not analysed**: it has six synchronized cameras, but no open-boll ground truth in the required form. MMCBE was considered (biomass tables only) and **not used** for the main results. The R6 revision (E27–E31) adds no new raw field or UAV data; E30 documents the real-data scope used here. The E27–E31 simulations are generated from the field-calibrated canopy model and the camera configurations described in the paper.
 
 To rerun the image audit or full simulator, point `DATA_ROOT` at a local copy of the dataset; see [reproduce.md](reproduce.md). The public repository does not contain the images or their paths.
 
@@ -31,13 +31,13 @@ To rerun the image audit or full simulator, point `DATA_ROOT` at a local copy of
 - Code in this repository: MIT licence (see [LICENSE](../LICENSE)).
 - Derived tables, self-rendered figures, and videos: released for research use; cite the paper and the field dataset above.
 - No raw field or UAV data are redistributed. If you need the raw data, obtain it from the original dataset and follow its licence.
-- During double-blind review, this repository is mirrored through `anonymous.4open.science`; author identities and final citation details will be added after acceptance.
+- During double-blind review, this repository is presented anonymously; author identities and final citation details will be added after acceptance.
 
 ## What is in `results/`
 
-- `results/tables/T*.csv`: final tables, one table per experiment output.
-- `results/numbers.yaml`: canonical number → value mapping with source experiment, source table, and status.
-- `reports/`: six-part reports for every experiment; `reports/en/` contains short English summaries for the reviewer-facing claims.
+- `results/tables/T*.csv`: final tables, one table per experiment output; the current snapshot includes the R6 tables T45–T67.
+- `results/numbers.yaml`: canonical number → value mapping with source experiment, source table, and status; R6 keys `e27.*`–`e31.*` are included.
+- `reports/`: full reports for E01–E26; `reports/en/` contains short English summaries. The current R6 claims are documented in the paper, supplement and result tables listed above.
 
 ## How to cite (after publication)
 

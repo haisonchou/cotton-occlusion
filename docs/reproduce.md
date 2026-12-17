@@ -14,15 +14,30 @@ python -m pip install -r requirements.txt
 
 ## What is in the repository
 
-The final tables, `results/numbers.yaml`, English reports, figures, and videos are included, so readers can inspect every claim without rerunning the simulator. The camera-model hero and full result panels can be regenerated with the experiment scripts and the Changji dataset:
+The current paper, supplement, result tables, numbers and figures are included so readers can inspect every claim without rerunning the simulator:
 
-```bash
-# only if the Changji dataset is available locally
-$env:DATA_ROOT = "path/to/CSAMD-Database-v1.6"
-python experiments/E07_visual_assets/make_public_hero.py
+- `paper/main.pdf` (6 pages) and `paper/supplementary.pdf` (15 pages, 7 figures)
+- `results/tables/` — final tables, including the R6 tables T45–T67
+- `results/numbers.yaml` — number → value map with experiment, table and status; R6 keys `e27.*`–`e31.*` are included
+- `figures/paper/` (main figures), `figures/supplement/` (R6 supplement figures), `figures/extra/` (foundation analyses), `figures/archive/` (superseded images)
+
+The public simulation code snapshot covers **E01–E26**, the foundation experiments: field calibration, camera-model curves, readout comparisons, image composition and uncertainty analyses. The additional R6 experiments **E27–E31** are reported in the paper and supplement; their result tables and numeric entries are included here. The experiment/report archive is therefore the foundation provenance, not a complete standalone R6 simulator package.
+
+## Inspect without raw data
+
+Open the paper and supplement, then use:
+
+```text
+figures/paper/           main Fig. 1–2
+figures/supplement/      supplementary visual gallery
+results/tables/          final CSV tables (T03–T67)
+results/numbers.yaml     numeric map
+reports/en/              English one-pagers for E01–E26
 ```
 
-## Full simulation pipeline
+For the current claim-to-evidence map, use [reviewer_guide.md](reviewer_guide.md). For any number, search `results/numbers.yaml` for its key, follow its `source`/`table`, and open the corresponding CSV.
+
+## Full simulation (E01–E26)
 
 Set the data root first. On Windows PowerShell:
 
@@ -46,9 +61,9 @@ python experiments/E22_recall_oracle/run.py
 python experiments/E25_uav_composition/run.py
 ```
 
-Each `experiments/E*/README.md` gives the inputs, parameters, outputs, and paper section. The approximate CPU cost of the largest runs on the development machine was:
+Each `experiments/E*/README.md` gives the inputs, parameters, outputs and paper section. Approximate CPU costs of the largest foundation runs on the development machine:
 
-| experiment | content | approximate cost |
+| Experiment | Content | Approximate cost |
 |---|---|---|
 | E19 | 10 seeds × 4 headings × 6 elevations × 2 cameras | ~25 min |
 | E20 | calibration fits/transfers, 800–1300 thermal-time grid | several minutes |
@@ -60,17 +75,11 @@ Each `experiments/E*/README.md` gives the inputs, parameters, outputs, and paper
 
 ## Number provenance
 
-The public repository includes `results/tables/T*.csv` and `results/numbers.yaml`. Every value in `numbers.yaml` records its source experiment, table, and status. The internal build/check scripts are not part of this review snapshot; the released tables and the English reports are sufficient to inspect the numbers.
+`results/numbers.yaml` records value, experiment, table and status. For R6, the new entries refer to E27–E31; the corresponding CSV exports are under `results/tables/`. Where a number in the current paper is not present in the public code snapshot, the supplement and the table export are the point of verification.
 
 ## What is not included
 
-- Raw UAV images, `CottonYield.csv`, agronomic tables, and weather files (licence/redistribution restrictions).
+- Raw UAV images, `CottonYield.csv`, agronomic tables and weather files (licence/redistribution restrictions).
 - The LaTeX source of the anonymous paper (kept out of the anonymous mirror to avoid identity leakage). The compiled PDFs are in `paper/`.
 - Intermediate rendering buffers and per-seed rasters (large, regenerable).
-
-## Checks before relying on a number
-
-1. Open `results/numbers.yaml` and find the key.
-2. Follow its `source` and `table` fields to `results/tables/T*.csv`.
-3. Open the report named in the table's `reports/` entry.
-4. For a claim, use the [reviewer guide](reviewer_guide.md).
+- A standalone runnable R6 simulator package (E27–E31); the current public code snapshot covers E01–E26. See the paper and supplement for the R6 analysis details and result tables.

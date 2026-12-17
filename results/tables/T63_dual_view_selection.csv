@@ -1,0 +1,4 @@
+kind,pair,val_mae_pp,val_p95_pp
+best_pair_val_mae,close_15+far_15,8.992316754062982,23.278457676134487
+robust_pair_val_p95,close_30+close_15,9.193922295938691,20.935120683227897
+best_single_val_mae,close_15,8.627357869909591,22.316130278367158

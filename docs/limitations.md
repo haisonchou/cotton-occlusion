@@ -1,34 +1,38 @@
 # Limitations and scope
 
-This page lists what the paper does **not** establish, and where the caveats are documented.
+This page lists what the paper does **not** establish, and where the caveats are documented. It reflects the current revision (R6: E27–E31).
 
 ## Simulation, not oblique field validation
 
-- The main results are from a structural cotton canopy (`src/cotton/model.py`) rendered with two camera models: a 1.6 m / 45° close camera and a 20 m / ~3.8° narrow-FOV camera. This is not a real oblique UAV campaign.
-- The local UAV images are 20 m nadir products only; they are used for a composition/provenance audit, not to validate the elevation dependence.
-- The MARS multi-camera cotton dataset is cited but not analysed in this version. MMCBE was not used for the main results. See [data_availability.md](data_availability.md).
+- The results come from a structural cotton canopy (`src/cotton/model.py`) rendered with two camera models: a 1.6 m / 45° close camera and a 20 m / ~3.8° narrow-FOV camera. There is no real oblique UAV campaign.
+- The R6 locked-target experiment varies plot size and frame coverage; the **central 2×2 target** is a diagnostic, not a deployable camera readout. It shows how much of the readout is a property of the observation geometry rather than of the field.
+- The real UAV images are 20 m nadir orthomosaics only. They support a composition/provenance audit, not the elevation or frame-coverage results.
+- The MARS multi-camera cotton dataset is cited but not analysed; it has no open-boll ground truth in the form needed here. MMCBE was not used. See [data_availability.md](data_availability.md).
 
 ## Model structure
 
-- One plant topology (`field`), one row geometry (2 rows × 7 plants), and one main plot layout are used for the main results. E18 varies the plot layout and finds a small effect, but no periodic boundary is implemented.
-- Boll number, boll size, and axil position are fixed as functions of the structural parameters. The model predicts ~10 bolls/plant versus a harvest-quadrat mean of 8.3 (about 21% high); this is not varied in E24.
-- Leaf angle and branch inclination are sampled from a distribution measured on only three plants (n=29 leaf / n=33 branch observations). E21 shows the resulting intervals; the small sample remains a limitation.
+- One plant topology (`field`) and one row geometry (two rows, field-calibrated 2×7 reference) underpin the main results. E27 varies the wider grid (2×8 to 2×80 plants and 2/4/6 rows) while keeping the central 2×2 target fixed.
+- Boll number, boll size and axil position are fixed as functions of the structural parameters. The model predicts about 10 bolls per plant versus a harvest-quadrat mean of 8.3 (about 21% high); this is not varied in E24.
+- Leaf and branch inclinations are sampled from a distribution measured on only three plants (n = 29 leaf / n = 33 branch observations). E21 reports the resulting intervals; the small sample remains a limitation.
 - The canopy has no wind, leaf motion, natural senescence, or pest/disease damage; organs appear at final size and bolls switch stage as a step function.
-- A fixed thermal-time clock and fixed cultivar parameters are used; no field-level calibration transfer across sites or seasons is claimed.
+- A fixed thermal-time clock and fixed cultivar parameters are used; no field-level transfer across sites or seasons is claimed.
 
-## Readouts and metrics
+## Readouts, targets and calibration
 
 - The pixel-share readout is `OB = V/T`, where `V` is the visible white share and `T` is the true white area share. It is a ratio, not an open-boll count.
-- The oracle count is not uniformly unbiased: at 20/50/80% open, its nadir bias is +2.1/−2.1/−9.8 pp (10 seeds). The detector proxy is a hypothetical threshold model, not a trained detector.
-- Only `T_count` is used as the count target in the revised analysis; other count definitions were examined but not made the main target.
-- The image audit uses a fixed HSV rule set and a full-resolution tiled protocol; sensitivity to thresholds is reported in T35/T37, but different sensors, illumination, or calibrations could change the composition.
+- The calibration target is `T_count` (open bolls over all bolls), not `OB`. The geometry-conditioned model still has about 11.1 pp MAE on unseen canopies; boundedness alone is not sufficient.
+- The earlier E20 nadir calibration applied to unseen canopies has extreme residual error (170.8 pp unbounded, 34.8 pp after truncation). Raw calibration residuals from the older 2×7 analysis are not the R6 test metric.
+- The oracle count is not uniformly unbiased (nadir bias +2.1 / −2.1 / −9.8 pp at 20 / 50 / 80% open). The detector proxy is a hypothetical threshold model, not a trained detector.
+- E29 decomposes `OB` into projection and occlusion factors. A value near one can be cancellation between the factors, not evidence of an accurate readout.
+- E31 found no reliable two-view gain; a second image is not a general solution under the tested design.
 
 ## Real-image composition
 
-- The 30 September defoliation level in the simulator was chosen so that the model reaches the image green fraction; it is not an independent validation of that date.
-- At 30 July, the model/image W/(W+G) ratio is about 3.4×; increasing leaf length to match green share overshoots and pushes the ratio below the image. This does not identify a single cause; boll number, white-class definition, and coverage all contribute.
-- Only four plot-strip images exist for 30 September; the sample size is small.
+- The image audit uses a fixed RGB/HSV rule set and a full-resolution tiled protocol. The 30 September defoliation level in the simulator was chosen so that the model reaches the image green fraction; it is not an independent validation of that date.
+- At 30 July the model/image `W/(W+G)` ratio is about 3.4×; increasing leaf length to match green share overshoots and pushes the ratio below the image. This does not identify a single cause; boll number, white-class definition and coverage all contribute.
+- Only four plot-strip images exist for 30 September; the sample size is small. There are no raw overlapping frames, intrinsics or camera poses in the public dataset, so no real oblique view can be reconstructed.
+- CSAMD-derived files are `All rights reserved`; this repository redistributes only derived statistics, self-rendered figures and videos. It does not redistribute raw UAV or field files.
 
 ## What would strengthen the evidence
 
-Real oblique UAV imagery with a calibrated detector, a trained open/closed boll segmenter, and multi-site data remain future work. These are listed as backlog items, not claims of this paper.
+Real oblique UAV imagery with a calibrated detector, a trained open/closed-boll segmenter, multi-site/multi-season data, and a wider set of canopy architectures remain future work. These are backlog items, not claims of the paper.

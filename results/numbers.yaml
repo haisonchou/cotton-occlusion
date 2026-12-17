@@ -1,6 +1,7 @@
 meta:
-  generated: '2026-12-15'
-note: D9: topology corrected (10 branches x 1 boll), all rerun; 2026-12-13: three dates derived from dataset weather, E05 rerun; plant height uses the 14-plant mean (same definition as the field 50-plant mean); values and PDF share the same source
+  generated: '2026-12-17'
+  note: 'R6 revision: values and PDFs share the same source; English notes from the public snapshot are preserved.
+    New E27-E31 entries are included.'
 numbers:
   calib.height.model:
     value: 0.7271
@@ -8,7 +9,7 @@ numbers:
     fmt: '%.2f'
     status: final
     source: E01
-note: Mean of 14 plant heights (field 0.79 is the 50-plant mean)
+    note: Mean of 14 plant heights (field 0.79 is the 50-plant mean)
   calib.height.field:
     value: 0.7934
     unit: m
@@ -75,14 +76,14 @@ note: Mean of 14 plant heights (field 0.79 is the 50-plant mean)
     fmt: '%d'
     status: final
     source: E01
-note: GDD10 (base 10 C) from 2024-04-20 to 2024-09-25, accumulated from Weather.csv
+    note: GDD10 (base 10 C) from 2024-04-20 to 2024-09-25, accumulated from Weather.csv
   calib.tt_mid:
     value: 1150
     unit: degC d
     fmt: '%d'
     status: final
     source: E01
-note: Canopy state with 50% open bolls (for the bias surface), not a specific calendar date
+    note: Canopy state with 50% open bolls (for the bias surface), not a specific calendar date
   valid.white.0630.model:
     value: 0.0023
     unit: ''
@@ -347,21 +348,21 @@ note: Canopy state with 50% open bolls (for the bias surface), not a specific ca
     fmt: '%.2f'
     status: deprecated
     source: E03
-note: Old topology (one fruiting branch every three nodes); superseded by ob.nadir.intact=0.30
+    note: Old topology (one fruiting branch every three nodes); superseded by ob.nadir.intact=0.30
   ob.nadir.t15.defol06:
     value: 0.71
     unit: ''
     fmt: '%.2f'
     status: deprecated
     source: E03
-note: Old topology; not used in the paper
+    note: Old topology; not used in the paper
   ob.nadir.t15.defol09:
     value: 0.8
     unit: ''
     fmt: '%.2f'
     status: deprecated
     source: E03
-note: Old topology; not used in the paper; see ob.nadir.defol9=0.55
+    note: Old topology; not used in the paper; see ob.nadir.defol9=0.55
   calib.branches.model:
     value: 10.0
     unit: per plant
@@ -1683,4 +1684,2019 @@ note: Old topology; not used in the paper; see ob.nadir.defol9=0.55
     value: 0.0104
     fmt: '%.2f'
     source: E24
+    status: final
+  e27.target.close.nadir.n8:
+    value: 0.3655
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.el45.n8:
+    value: 0.6538
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.el30.n8:
+    value: 0.9645
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.el15.n8:
+    value: 1.3463
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.nadir.n14:
+    value: 0.3655
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.el45.n14:
+    value: 0.6522
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.el30.n14:
+    value: 0.9418
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.el15.n14:
+    value: 1.3632
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.nadir.n20:
+    value: 0.3655
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.el45.n20:
+    value: 0.6522
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.el30.n20:
+    value: 0.9418
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.el15.n20:
+    value: 1.3635
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.nadir.n80:
+    value: 0.3655
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.el45.n80:
+    value: 0.6522
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.el30.n80:
+    value: 0.9418
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.el15.n80:
+    value: 1.3635
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.nadir.n14:
+    value: 0.3373
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.el45.n14:
+    value: 0.7918
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.el30.n14:
+    value: 1.2124
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.el15.n14:
+    value: 1.5311
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.nadir.n20:
+    value: 0.3959
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.el45.n20:
+    value: 0.677
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.el30.n20:
+    value: 1.2818
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.el15.n20:
+    value: 1.5505
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.nadir.n80:
+    value: 0.3948
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.el45.n80:
+    value: 0.6741
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.el30.n80:
+    value: 1.1772
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.el15.n80:
+    value: 1.7145
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.nadir.n8:
+    value: 0.0416
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.el45.n8:
+    value: 0.1085
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.el30.n8:
+    value: 0.2751
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.el15.n8:
+    value: 0.5363
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.nadir.n14:
+    value: 0.0416
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.el45.n14:
+    value: 0.1068
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.el30.n14:
+    value: 0.1641
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.el15.n14:
+    value: 0.2145
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.nadir.n20:
+    value: 0.0416
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.el45.n20:
+    value: 0.1068
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.el30.n20:
+    value: 0.1622
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.el15.n20:
+    value: 0.1154
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.nadir.n80:
+    value: 0.0416
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.el45.n80:
+    value: 0.1068
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.el30.n80:
+    value: 0.1622
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.el15.n80:
+    value: 0.1103
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.nadir.n14:
+    value: 0.0519
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.el45.n14:
+    value: 0.5578
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.el30.n14:
+    value: 0.8185
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.el15.n14:
+    value: 0.9974
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.nadir.n20:
+    value: 0.0429
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.el45.n20:
+    value: 0.4734
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.el30.n20:
+    value: 0.6965
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.el15.n20:
+    value: 0.8815
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.nadir.n80:
+    value: 0.0428
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.el45.n80:
+    value: 0.1047
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.el30.n80:
+    value: 0.1667
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.el15.n80:
+    value: 0.1283
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.best.close.target.n8:
+    value: 30.0
+    fmt: '%.0f'
+    source: E27
+    status: final
+  e27.best.close.target.n14:
+    value: 30.0
+    fmt: '%.0f'
+    source: E27
+    status: final
+  e27.best.close.target.n20:
+    value: 30.0
+    fmt: '%.0f'
+    source: E27
+    status: final
+  e27.best.close.target.n80:
+    value: 30.0
+    fmt: '%.0f'
+    source: E27
+    status: final
+  e27.best.close.full.n8:
+    value: 45.0
+    fmt: '%.0f'
+    source: E27
+    status: final
+  e27.best.close.full.n14:
+    value: 45.0
+    fmt: '%.0f'
+    source: E27
+    status: final
+  e27.best.close.full.n20:
+    value: 30.0
+    fmt: '%.0f'
+    source: E27
+    status: final
+  e27.best.close.full.n80:
+    value: 30.0
+    fmt: '%.0f'
+    source: E27
+    status: final
+  e27.best.far.target.n8:
+    value: 15.0
+    fmt: '%.0f'
+    source: E27
+    status: final
+  e27.best.far.target.n14:
+    value: 15.0
+    fmt: '%.0f'
+    source: E27
+    status: final
+  e27.best.far.target.n20:
+    value: 30.0
+    fmt: '%.0f'
+    source: E27
+    status: final
+  e27.best.far.target.n80:
+    value: 30.0
+    fmt: '%.0f'
+    source: E27
+    status: final
+  e27.best.far.full.n8:
+    value: 30.0
+    fmt: '%.0f'
+    source: E27
+    status: final
+  e27.best.far.full.n14:
+    value: 15.0
+    fmt: '%.0f'
+    source: E27
+    status: final
+  e27.best.far.full.n20:
+    value: 15.0
+    fmt: '%.0f'
+    source: E27
+    status: final
+  e27.best.far.full.n80:
+    value: 30.0
+    fmt: '%.0f'
+    source: E27
+    status: final
+  e27.lock.n:
+    value: 210.0
+    fmt: '%.0f'
+    source: E27
+    status: final
+  e27.lock.frac:
+    value: 1.0
+    fmt: '%.2f'
+    source: E27
+    status: final
+  e28.mae.geometry:
+    value: 11.125
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.bias.geometry:
+    value: -1.5279
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.p95.geometry:
+    value: 29.205
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.outrange.geometry:
+    value: 0.0
+    fmt: '%.2f'
+    source: E28
+    status: final
+  e28.mae.iso_nadir:
+    value: 21.1423
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.bias.iso_nadir:
+    value: 15.8129
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.p95.iso_nadir:
+    value: 44.3925
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.outrange.iso_nadir:
+    value: 0.0
+    fmt: '%.2f'
+    source: E28
+    status: final
+  e28.mae.linear_nadir:
+    value: 18.5625
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.bias.linear_nadir:
+    value: 11.0885
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.p95.linear_nadir:
+    value: 32.9732
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.outrange.linear_nadir:
+    value: 0.0611
+    fmt: '%.2f'
+    source: E28
+    status: final
+  e28.mae.logit_nadir:
+    value: 23.728
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.bias.logit_nadir:
+    value: 19.9259
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.p95.logit_nadir:
+    value: 46.218
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.outrange.logit_nadir:
+    value: 0.0
+    fmt: '%.2f'
+    source: E28
+    status: final
+  e28.mae.multiview:
+    value: 14.2615
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.bias.multiview:
+    value: -1.1341
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.p95.multiview:
+    value: 37.9959
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.outrange.multiview:
+    value: 0.0
+    fmt: '%.2f'
+    source: E28
+    status: final
+  e28.mae.sameview:
+    value: 11.0659
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.bias.sameview:
+    value: -1.5302
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.p95.sameview:
+    value: 28.904
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.outrange.sameview:
+    value: 0.0
+    fmt: '%.2f'
+    source: E28
+    status: final
+  e28.mae.trunc_nadir:
+    value: 17.9093
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.bias.trunc_nadir:
+    value: 10.4353
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.p95.trunc_nadir:
+    value: 32.9068
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.outrange.trunc_nadir:
+    value: 0.0
+    fmt: '%.2f'
+    source: E28
+    status: final
+  e28.threshold.geometry.early:
+    value: 0.0667
+    fmt: '%.2f'
+    source: E28
+    status: final
+  e28.threshold.geometry.late:
+    value: 0.1292
+    fmt: '%.2f'
+    source: E28
+    status: final
+  e28.threshold.iso_nadir.early:
+    value: 0.2514
+    fmt: '%.2f'
+    source: E28
+    status: final
+  e28.threshold.iso_nadir.late:
+    value: 0.025
+    fmt: '%.2f'
+    source: E28
+    status: final
+  e28.threshold.linear_nadir.early:
+    value: 0.3069
+    fmt: '%.2f'
+    source: E28
+    status: final
+  e28.threshold.linear_nadir.late:
+    value: 0.0694
+    fmt: '%.2f'
+    source: E28
+    status: final
+  e28.threshold.logit_nadir.early:
+    value: 0.2528
+    fmt: '%.2f'
+    source: E28
+    status: final
+  e28.threshold.logit_nadir.late:
+    value: 0.0361
+    fmt: '%.2f'
+    source: E28
+    status: final
+  e28.threshold.multiview.early:
+    value: 0.0653
+    fmt: '%.2f'
+    source: E28
+    status: final
+  e28.threshold.multiview.late:
+    value: 0.1444
+    fmt: '%.2f'
+    source: E28
+    status: final
+  e28.threshold.sameview.early:
+    value: 0.0639
+    fmt: '%.2f'
+    source: E28
+    status: final
+  e28.threshold.sameview.late:
+    value: 0.1333
+    fmt: '%.2f'
+    source: E28
+    status: final
+  e28.threshold.trunc_nadir.early:
+    value: 0.3069
+    fmt: '%.2f'
+    source: E28
+    status: final
+  e28.threshold.trunc_nadir.late:
+    value: 0.0694
+    fmt: '%.2f'
+    source: E28
+    status: final
+  e28.boot.geometry.lo:
+    value: -8.6321
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.boot.geometry.hi:
+    value: -4.8551
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.boot.geometry.diff:
+    value: -6.7764
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.boot.iso_nadir.lo:
+    value: 1.421
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.boot.iso_nadir.hi:
+    value: 5.066
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.boot.iso_nadir.diff:
+    value: 3.2755
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.boot.linear_nadir.lo:
+    value: -0.8016
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.boot.linear_nadir.hi:
+    value: 2.1134
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.boot.linear_nadir.diff:
+    value: 0.673
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.boot.logit_nadir.lo:
+    value: 3.533
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.boot.logit_nadir.hi:
+    value: 8.1091
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.boot.logit_nadir.diff:
+    value: 5.8373
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.boot.multiview.lo:
+    value: -5.3248
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.boot.multiview.hi:
+    value: -1.8521
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.boot.multiview.diff:
+    value: -3.598
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.boot.sameview.lo:
+    value: -8.684
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.boot.sameview.hi:
+    value: -4.7306
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.boot.sameview.diff:
+    value: -6.7777
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.e20.e20_iso.mae:
+    value: 25.0448
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.e20.e20_iso.bias:
+    value: 17.4579
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.e20.e20_iso.p95:
+    value: 60.0
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.e20.e20_iso.outrange:
+    value: 0.0
+    fmt: '%.2f'
+    source: E28
+    status: final
+  e28.e20.e20_linear.mae:
+    value: 170.8245
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.e20.e20_linear.bias:
+    value: 167.2262
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.e20.e20_linear.p95:
+    value: 474.4668
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.e20.e20_linear.outrange:
+    value: 0.6833
+    fmt: '%.2f'
+    source: E28
+    status: final
+  e28.e20.e20_logit.mae:
+    value: 36.8543
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.e20.e20_logit.bias:
+    value: 29.8933
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.e20.e20_logit.p95:
+    value: 78.6756
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.e20.e20_logit.outrange:
+    value: 0.0
+    fmt: '%.2f'
+    source: E28
+    status: final
+  e28.e20.e20_trunc.mae:
+    value: 34.7948
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.e20.e20_trunc.bias:
+    value: 31.1964
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.e20.e20_trunc.p95:
+    value: 80.0
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.e20.e20_trunc.outrange:
+    value: 0.0
+    fmt: '%.2f'
+    source: E28
+    status: final
+  e28.split.cross_camera.crosscam_nadir:
+    value: 17.8829
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.split.leave_one_management.lom_geometry:
+    value: 11.6291
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.split.leave_one_management.lom_nadir:
+    value: 17.9301
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.split.leave_one_view.lov_geometry:
+    value: 11.1265
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.split.leave_one_view.lov_vonly:
+    value: 14.8896
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e29.opposite.frac:
+    value: 0.8233
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.bothdev.frac:
+    value: 0.8767
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.close45.50.OB:
+    value: 0.9583
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.close45.50.proj:
+    value: 1.2671
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.close45.50.occ:
+    value: 0.7563
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.identity.max:
+    value: 2.220446049250313e-16
+    fmt: '%.2e'
+    source: E29
+    status: final
+  e29.noocc.occ:
+    value: 1.0
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.noocc.OB:
+    value: 0.9785
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.oracle.maxdiff:
+    value: 0.0
+    fmt: '%.2e'
+    source: E29
+    status: final
+  e31.single.close_90.mae:
+    value: 15.5678
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.single.close_90.p95:
+    value: 32.28
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.single.close_90.late:
+    value: 0.45
+    fmt: '%.2f'
+    source: E31
+    status: final
+  e31.single.close_45.mae:
+    value: 10.2227
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.single.close_45.p95:
+    value: 30.0736
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.single.close_45.late:
+    value: 0.325
+    fmt: '%.2f'
+    source: E31
+    status: final
+  e31.single.close_30.mae:
+    value: 8.4038
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.single.close_30.p95:
+    value: 23.1215
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.single.close_30.late:
+    value: 0.125
+    fmt: '%.2f'
+    source: E31
+    status: final
+  e31.single.close_15.mae:
+    value: 7.4165
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.single.close_15.p95:
+    value: 18.592
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.single.close_15.late:
+    value: 0.075
+    fmt: '%.2f'
+    source: E31
+    status: final
+  e31.single.far_90.mae:
+    value: 17.1599
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.single.far_90.p95:
+    value: 34.1795
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.single.far_90.late:
+    value: 0.65
+    fmt: '%.2f'
+    source: E31
+    status: final
+  e31.single.far_45.mae:
+    value: 11.4532
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.single.far_45.p95:
+    value: 28.9989
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.single.far_45.late:
+    value: 0.375
+    fmt: '%.2f'
+    source: E31
+    status: final
+  e31.single.far_30.mae:
+    value: 9.7429
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.single.far_30.p95:
+    value: 26.7325
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.single.far_30.late:
+    value: 0.2
+    fmt: '%.2f'
+    source: E31
+    status: final
+  e31.single.far_15.mae:
+    value: 9.0332
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.single.far_15.p95:
+    value: 23.8704
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.single.far_15.late:
+    value: 0.125
+    fmt: '%.2f'
+    source: E31
+    status: final
+  e31.random.mae:
+    value: 10.59
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.random.p95:
+    value: 26.6063
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.random.late:
+    value: 0.2696
+    fmt: '%.2f'
+    source: E31
+    status: final
+  e31.pair.close_15_far_15.mae:
+    value: 8.1047
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.pair.close_15_far_15.p95:
+    value: 20.7622
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.pair.close_15_far_15.late:
+    value: 0.125
+    fmt: '%.2f'
+    source: E31
+    status: final
+  e31.joint.close_15_far_15.mae:
+    value: 6.9655
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.joint.close_15_far_15.p95:
+    value: 18.8849
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.joint.close_15_far_15.late:
+    value: 0.075
+    fmt: '%.2f'
+    source: E31
+    status: final
+  e31.pair.close_30_close_15.mae:
+    value: 7.7437
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.pair.close_30_close_15.p95:
+    value: 21.1125
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.pair.close_30_close_15.late:
+    value: 0.1
+    fmt: '%.2f'
+    source: E31
+    status: final
+  e31.joint.close_30_close_15.mae:
+    value: 7.6323
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.joint.close_30_close_15.p95:
+    value: 20.5845
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.joint.close_30_close_15.late:
+    value: 0.1
+    fmt: '%.2f'
+    source: E31
+    status: final
+  e31.pair.close_90_far_45.mae:
+    value: 13.4023
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.pair.close_90_far_45.p95:
+    value: 32.0337
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.pair.close_90_far_45.late:
+    value: 0.4
+    fmt: '%.2f'
+    source: E31
+    status: final
+  e31.joint.close_90_far_45.mae:
+    value: 10.3265
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.joint.close_90_far_45.p95:
+    value: 29.0893
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.joint.close_90_far_45.late:
+    value: 0.275
+    fmt: '%.2f'
+    source: E31
+    status: final
+  e31.gain.joint_over_best_single:
+    value: 0.451
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e29.opposite_both.frac:
+    value: 0.75
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e28.view.geometry.mae.close.el15:
+    value: 7.4165
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.view.geometry.bias.close.el15:
+    value: -0.1152
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.view.geometry.mae.close.el30:
+    value: 8.4038
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.view.geometry.bias.close.el30:
+    value: -0.2868
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.view.geometry.mae.close.el45:
+    value: 10.2227
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.view.geometry.bias.close.el45:
+    value: -4.0309
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.view.geometry.mae.close.nadir:
+    value: 15.5678
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.view.geometry.bias.close.nadir:
+    value: -1.6149
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.view.geometry.mae.far.el15:
+    value: 9.0332
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.view.geometry.bias.far.el15:
+    value: -0.3687
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.view.geometry.mae.far.el30:
+    value: 9.7429
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.view.geometry.bias.far.el30:
+    value: -0.8192
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.view.geometry.mae.far.el45:
+    value: 11.4532
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.view.geometry.bias.far.el45:
+    value: -2.7893
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.view.geometry.mae.far.nadir:
+    value: 17.1599
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.view.geometry.bias.far.nadir:
+    value: -2.1983
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e31.best_joint.diff:
+    value: -0.4716
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.best_joint.diff_lo:
+    value: -2.9586
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e31.best_joint.diff_hi:
+    value: 1.7756
+    fmt: '%.1f'
+    source: E31
+    status: final
+  e27.full.close.nadir.n8:
+    value: 0.3422
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.el45.n8:
+    value: 0.9179
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.el30.n8:
+    value: 1.3007
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.el15.n8:
+    value: 1.5438
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.nadir.n8:
+    value: 0.0591
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.el45.n8:
+    value: 0.7826
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.el30.n8:
+    value: 1.0487
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.el15.n8:
+    value: 1.1887
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e29.50.close.15.OB:
+    value: 1.5437
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.close.15.proj:
+    value: 1.3682
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.close.15.occ:
+    value: 1.1282
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.close.15.near_one:
+    value: 0.0
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.50.close.15.opposite:
+    value: 0.0
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.50.close.30.OB:
+    value: 1.3423
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.close.30.proj:
+    value: 1.3338
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.close.30.occ:
+    value: 1.0062
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.close.30.near_one:
+    value: 0.0
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.50.close.30.opposite:
+    value: 0.4
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.50.close.45.OB:
+    value: 0.9583
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.close.45.proj:
+    value: 1.2671
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.close.45.occ:
+    value: 0.7563
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.close.45.near_one:
+    value: 0.8
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.50.close.45.opposite:
+    value: 1.0
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.50.close.60.OB:
+    value: 0.6035
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.close.60.proj:
+    value: 1.1252
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.close.60.occ:
+    value: 0.5364
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.close.60.near_one:
+    value: 0.0
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.50.close.60.opposite:
+    value: 1.0
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.50.close.90.OB:
+    value: 0.3279
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.close.90.proj:
+    value: 0.9987
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.close.90.occ:
+    value: 0.3283
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.close.90.near_one:
+    value: 0.0
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.50.close.90.opposite:
+    value: 0.4
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.50.far.15.OB:
+    value: 1.2192
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.far.15.proj:
+    value: 1.3285
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.far.15.occ:
+    value: 0.9177
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.far.15.near_one:
+    value: 0.0
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.50.far.15.opposite:
+    value: 1.0
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.50.far.30.OB:
+    value: 1.0991
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.far.30.proj:
+    value: 1.3656
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.far.30.occ:
+    value: 0.8047
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.far.30.near_one:
+    value: 0.5
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.50.far.30.opposite:
+    value: 1.0
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.50.far.45.OB:
+    value: 0.8236
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.far.45.proj:
+    value: 1.3518
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.far.45.occ:
+    value: 0.6092
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.far.45.near_one:
+    value: 0.1
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.50.far.45.opposite:
+    value: 1.0
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.50.far.60.OB:
+    value: 0.5047
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.far.60.proj:
+    value: 1.2066
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.far.60.occ:
+    value: 0.4184
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.far.60.near_one:
+    value: 0.0
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.50.far.60.opposite:
+    value: 1.0
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.50.far.90.OB:
+    value: 0.0669
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.far.90.proj:
+    value: 1.1171
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.far.90.occ:
+    value: 0.0599
+    fmt: '%.3f'
+    source: E29
+    status: final
+  e29.50.far.90.near_one:
+    value: 0.0
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.50.far.90.opposite:
+    value: 1.0
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.oracle.20pct.el45.actual:
+    value: 4.691
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.oracle.20pct.el45.scenario:
+    value: 4.691
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.oracle.20pct.el45.meanrates:
+    value: 4.6596
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.oracle.20pct.el90.actual:
+    value: 2.1235
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.oracle.20pct.el90.scenario:
+    value: 2.1235
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.oracle.20pct.el90.meanrates:
+    value: 2.0096
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.oracle.50pct.el45.actual:
+    value: 0.4527
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.oracle.50pct.el45.scenario:
+    value: 0.4527
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.oracle.50pct.el45.meanrates:
+    value: 0.4399
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.oracle.50pct.el90.actual:
+    value: -2.0705
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.oracle.50pct.el90.scenario:
+    value: -2.0705
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.oracle.50pct.el90.meanrates:
+    value: -2.2105
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.oracle.80pct.el45.actual:
+    value: -7.7428
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.oracle.80pct.el45.scenario:
+    value: -7.7428
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.oracle.80pct.el45.meanrates:
+    value: -7.7545
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.oracle.80pct.el90.actual:
+    value: -9.791
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.oracle.80pct.el90.scenario:
+    value: -9.791
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e29.oracle.80pct.el90.meanrates:
+    value: -9.7837
+    fmt: '%.2f'
+    source: E29
+    status: final
+  e28.outrange_pct.geometry:
+    value: 0.0
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.outrange_pct.iso_nadir:
+    value: 0.0
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.outrange_pct.linear_nadir:
+    value: 6.1111
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.outrange_pct.logit_nadir:
+    value: 0.0
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.outrange_pct.multiview:
+    value: 0.0
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.outrange_pct.sameview:
+    value: 0.0
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.outrange_pct.trunc_nadir:
+    value: 0.0
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.threshold.geometry.early_pct:
+    value: 6.6667
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.threshold.geometry.late_pct:
+    value: 12.9167
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.threshold.iso_nadir.early_pct:
+    value: 25.1389
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.threshold.iso_nadir.late_pct:
+    value: 2.5
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.threshold.linear_nadir.early_pct:
+    value: 30.6944
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.threshold.linear_nadir.late_pct:
+    value: 6.9444
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.threshold.logit_nadir.early_pct:
+    value: 25.2778
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.threshold.logit_nadir.late_pct:
+    value: 3.6111
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.threshold.multiview.early_pct:
+    value: 6.5278
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.threshold.multiview.late_pct:
+    value: 14.4444
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.threshold.sameview.early_pct:
+    value: 6.3889
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.threshold.sameview.late_pct:
+    value: 13.3333
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.threshold.trunc_nadir.early_pct:
+    value: 30.6944
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.threshold.trunc_nadir.late_pct:
+    value: 6.9444
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.e20.e20_iso.outrange_pct:
+    value: 0.0
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.e20.e20_linear.outrange_pct:
+    value: 68.3333
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.e20.e20_logit.outrange_pct:
+    value: 0.0
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e28.e20.e20_trunc.outrange_pct:
+    value: 0.0
+    fmt: '%.1f'
+    source: E28
+    status: final
+  e29.opposite.pct:
+    value: 82.3333
+    fmt: '%.1f'
+    source: E29
+    status: final
+  e29.bothdev.pct:
+    value: 87.6667
+    fmt: '%.1f'
+    source: E29
+    status: final
+  e29.opposite_both.pct:
+    value: 75.0
+    fmt: '%.1f'
+    source: E29
+    status: final
+  e18.far2x7.el15:
+    value: 1.2192
+    fmt: '%.3f'
+    source: E18
+    status: final
+  e18.far2x7.el30:
+    value: 1.0991
+    fmt: '%.3f'
+    source: E18
+    status: final
+  e18.far2x14.el15:
+    value: 0.9928
+    fmt: '%.3f'
+    source: E18
+    status: final
+  e27.target.close.el15.n8.lo:
+    value: 1.2294
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.el15.n8.hi:
+    value: 1.4631
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.el15.n8.lo:
+    value: 1.5231
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.el15.n8.hi:
+    value: 1.5645
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.el30.n8.lo:
+    value: 0.8597
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.el30.n8.hi:
+    value: 1.0694
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.el30.n8.lo:
+    value: 1.2696
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.el30.n8.hi:
+    value: 1.3319
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.el15.n14.lo:
+    value: 1.2526
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.el15.n14.hi:
+    value: 1.4737
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.el15.n14.lo:
+    value: 1.5003
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.el15.n14.hi:
+    value: 1.562
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.el30.n14.lo:
+    value: 0.8381
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.el30.n14.hi:
+    value: 1.0455
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.el30.n14.lo:
+    value: 1.1833
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.el30.n14.hi:
+    value: 1.2416
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.el15.n20.lo:
+    value: 1.2531
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.el15.n20.hi:
+    value: 1.474
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.el15.n20.lo:
+    value: 1.5177
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.el15.n20.hi:
+    value: 1.5833
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.el30.n20.lo:
+    value: 0.8381
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.el30.n20.hi:
+    value: 1.0455
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.el30.n20.lo:
+    value: 1.2555
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.el30.n20.hi:
+    value: 1.3081
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.el15.n80.lo:
+    value: 1.2531
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.el15.n80.hi:
+    value: 1.474
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.el15.n80.lo:
+    value: 1.6869
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.el15.n80.hi:
+    value: 1.7421
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.el30.n80.lo:
+    value: 0.8381
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.close.el30.n80.hi:
+    value: 1.0455
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.el30.n80.lo:
+    value: 1.1566
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.close.el30.n80.hi:
+    value: 1.1978
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.el15.n8.lo:
+    value: 0.425
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.el15.n8.hi:
+    value: 0.6476
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.el15.n8.lo:
+    value: 1.1686
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.el15.n8.hi:
+    value: 1.2088
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.el30.n8.lo:
+    value: 0.2171
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.el30.n8.hi:
+    value: 0.333
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.el30.n8.lo:
+    value: 1.0275
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.el30.n8.hi:
+    value: 1.0699
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.el15.n14.lo:
+    value: 0.1434
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.el15.n14.hi:
+    value: 0.2856
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.el15.n14.lo:
+    value: 0.9757
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.el15.n14.hi:
+    value: 1.019
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.el30.n14.lo:
+    value: 0.1142
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.el30.n14.hi:
+    value: 0.214
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.el30.n14.lo:
+    value: 0.7925
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.el30.n14.hi:
+    value: 0.8445
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.el15.n20.lo:
+    value: 0.0535
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.el15.n20.hi:
+    value: 0.1774
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.el15.n20.lo:
+    value: 0.8563
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.el15.n20.hi:
+    value: 0.9067
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.el30.n20.lo:
+    value: 0.1138
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.el30.n20.hi:
+    value: 0.2105
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.el30.n20.lo:
+    value: 0.6754
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.el30.n20.hi:
+    value: 0.7177
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.el15.n80.lo:
+    value: 0.049
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.el15.n80.hi:
+    value: 0.1717
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.el15.n80.lo:
+    value: 0.1186
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.el15.n80.hi:
+    value: 0.1379
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.el30.n80.lo:
+    value: 0.1139
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.target.far.el30.n80.hi:
+    value: 0.2105
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.el30.n80.lo:
+    value: 0.161
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.full.far.el30.n80.hi:
+    value: 0.1724
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.far.target.low:
+    value: 0.1088
+    fmt: '%.3f'
+    source: E27
+    status: final
+  e27.far.target.high:
+    value: 0.2145
+    fmt: '%.3f'
+    source: E27
     status: final

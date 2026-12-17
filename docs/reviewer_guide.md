@@ -1,36 +1,41 @@
-﻿# Reviewer guide
+# Reviewer guide
 
-This page maps each main claim to an experiment, a report, a table, and a figure. All numbers are generated from `results/numbers.yaml` / `results/tables/`.
+This page maps the current claims to experiments, paper sections, supplementary tables and public files. All current figures are in [`figures/`](../figures/); the R6 result tables are in [`results/tables/`](../results/tables/) and the numeric map is [`results/numbers.yaml`](../results/numbers.yaml).
 
 ## The 60-second story
 
-1. **The camera model changes both the magnitude and the best elevation.** The same structural canopy is rendered with a close-range 1.6 m / 45° camera and a 20 m / 3.8° narrow-FOV camera. Along rows, the elevation closest to unity is 45° for the close camera but 30° for the 20 m camera.
-2. **A nadir calibration does not transfer.** Fitting `T_count = a + bV` at nadir leaves residual errors of tens to hundreds of percentage points at oblique elevations.
-3. **Counting is not a free lunch.** Oracle counts are not uniformly unbiased, and detector recall alone does not determine the error: only a small subset of threshold settings meets a ±10 pp tolerance.
-4. **Real images expose a composition mismatch.** The real UAV image audit shows that, at 30 July, the model/image W/(W+G) ratio is about 3.4×. Increasing leaf length to match green share overshoots and pushes the ratio below the image.
-5. **Uncertainty is not small where it matters.** Empirical leaf/branch-angle resampling gives wide 5–95% intervals near the "best" views.
+1. **Scene boundary matters.** With a central 2×2 target locked across plot sizes, the close camera is closest to unity at 30° (**OB 0.942**). The 20 m camera stays **0.109–0.215** at 15–30° over 14–80 plants per row; its 15°/30° seed intervals overlap, so no far-camera elevation is usable. The earlier near-unity far value was a **frame-coverage effect**: the full-frame 15° readout is **0.997 at 2×14** and **0.128 at 2×80**.
+2. **Bounded calibration is not transferable by itself.** On 720 unseen test views, a per-camera nadir fit for $T_{\text{count}}$ has **18.6 pp MAE**; clipping gives **17.9 pp**, geometry conditioning **11.1 pp**. An earlier nadir calibration applied to the same test views has **170.8 pp** unbounded and **34.8 pp** after truncation.
+3. **OB = projection × occlusion, and the two can cancel.** Across 300 views, both factors deviate by more than 5% from one in opposite directions in **225/300** views. At close 45° / 50% open, **OB = 0.958** with $P/T = 1.267$ and $V/P = 0.756$; isolated bolls give $V/P = 1$ but OB = 0.979 from pixel-versus-area discretisation.
+4. **A second image is not a general fix.** On 90 test scenes the best single-view MAE is **7.4 pp**, the best joint two-view estimate is **7.0 pp**, and the difference is **−0.5 pp** (95% CI [−3.0, 1.8], including zero).
+5. **Real images support composition only.** There are 20 visible nadir orthomosaics, with 14 plot strips used for composition; no oblique imagery, raw overlap frames, intrinsics/poses or open-boll ground truth. MARS is cited but not analysed.
 
 ## Claim → evidence
 
-| Claim | Experiment | English summary | Full report | Tables / figures |
+| Claim | Experiment | Paper | Supplement | Data / figure |
 |---|---|---|---|---|
-| Camera height changes OB and the optimal elevation | E19 | [E19](../reports/en/E19_camera_model.md) | [E19 full](../reports/E19-camera-model-curves.md) | [T23](../results/tables/T23_camera_height_curve.csv), [T24](../results/tables/T24_camera_joint_quantiles.csv), [T38](../results/tables/T38_camera_stage_summary.csv), [extra figure](../figures/extra/E19_camera_curves.webp) |
-| Nadir calibration transfer | E20 | [E20](../reports/en/E20_calibration_transfer.md) | [E20 full](../reports/E20-calibration-transfer-delay.md) | [T25](../results/tables/T25_calibration_transfer.csv), [T26](../results/tables/T26_decision_delays.csv), [T39](../results/tables/T39_calibration_fit.csv), [T40](../results/tables/T40_calibration_joint.csv), [extra figure](../figures/extra/E20_calibration_transfer.webp) |
-| Detector recall and oracle bias | E22 | [E22](../reports/en/E22_detector_oracle.md) | [E22 full](../reports/E22-detector-recall-oracle.md) | [T28](../results/tables/T28_detector_recall_summary.csv), [T29](../results/tables/T29_oracle_decomposition_summary.csv), [T43](../results/tables/T43_required_recall.csv), [extra figure](../figures/extra/E22_oracle.webp) |
-| Real image audit and composition | E25/E26 | [E25/E26](../reports/en/E25_real_image_audit.md) | [E25 full](../reports/E25-real-image-composition.md), [E26 full](../reports/E26-20m-orthophoto-check.md) | [T33](../results/tables/T33_uav_composition_per_image.csv)–[T37](../results/tables/T37_uav_resolution_sensitivity.csv), [T41](../results/tables/T41_camera_20m_check.csv), [extra figure](../figures/extra/E25_real_composition.webp) |
-| Leaf-angle uncertainty | E21 | [E21](../reports/en/E21_leaf_angle.md) | [E21 full](../reports/E21-leaf-angle-distribution.md) | [T27](../results/tables/T27_leaf_angle_empirical.csv), [extra figure](../figures/extra/E21_leaf_angle.webp) |
-| Parameterized correction across views/cameras | E23 | [E23](../reports/en/E23_regression.md) | [E23 full](../reports/E23-regression-transfer.md) | [T30](../results/tables/T30_regression_transfer.csv), [T42](../results/tables/T42_regression_fit_by_view.csv) |
-| Leaf area cannot explain the 3.4× July gap | E24 | [E24](../reports/en/E24_leaf_area.md) | [E24 full](../reports/E24-leaf-area-matching.md) | [T31](../results/tables/T31_leaf_area_match.csv), [T44](../results/tables/T44_leaf_area_match_fit.csv), [extra figure](../figures/extra/E24_leaf_area.webp) |
-| Plot-boundary / layout effect | E18 | [E18](../reports/en/E18_boundary.md) | [E18 full](../reports/E18-boundary-effect.md) | [T32](../results/tables/T32_boundary_seeds.csv) |
-| Field calibration and data provenance | E01/E05 | [E01/E05](../reports/en/E01_field_calibration.md) | [E01 full](../reports/E01-field-calibration.md), [E05 full](../reports/E05-three-date-validation.md) | [T03](../results/tables/T03_three_date_validation.csv), [data notes](data_availability.md) |
+| Locked-target scene boundary and frame coverage | E27 | §4.1, Fig. 1 | §11, Table 27, Fig. 5 | [T45](../results/tables/T45_scene_convergence_summary.csv), [T48](../results/tables/T48_scene_target_lock.csv), [Fig. 1](../figures/paper/scene_boundary.webp), [full grid](../figures/supplement/e27_full.webp) |
+| Bounded cross-view calibration | E28 | §4.2, Table 1 | §12, Tables 28–29, Fig. 6 | [T49](../results/tables/T49_calibration_overall.csv), [T53](../results/tables/T53_calibration_bootstrap.csv), [T54](../results/tables/T54_calibration_e20_transfer.csv), [Fig. 6](../figures/supplement/e28_calibration.webp) |
+| Projection / occlusion decomposition | E29 | §4.3, Fig. 2 | §13, Tables 30–31, Fig. 7 | [T56](../results/tables/T56_decomposition_summary.csv), [T58](../results/tables/T58_decomposition_identity.csv), [Fig. 2](../figures/paper/projection_occlusion.webp), [profiles](../figures/supplement/e29_profiles.webp) |
+| Two-image acquisition | E31 | §4.5 | §14, Table 32 | [T61](../results/tables/T61_dual_view_summary.csv), [T67](../results/tables/T67_dual_view_bootstrap.csv) |
+| Real-image composition and scope | E30, E25, E26 | §4.4, Table 2 | §5–6 | [T33](../results/tables/T33_uav_composition_per_image.csv), [T34](../results/tables/T34_uav_composition_by_date.csv), [T41](../results/tables/T41_camera_20m_check.csv) |
+
+## Other checks in the supplement
+
+- **Single-factor vs joint perturbations:** E02 single-factor nadir ranges are **0.10–0.99**; E11 joint Latin-hypercube 5–95% is **0.10–1.03**. These are different designs, not interchangeable.
+- **Statistical and structural checks:** 10-seed intervals, label-free rendering checks, resolution convergence, leaf-transparency control, and the basis for the analytic oracle-count bias are in the 15-page supplement.
+- **Foundation analyses:** E01–E26 code and one-pagers remain in [`experiments/`](../experiments/) and [`reports/`](../reports/). They established the canopy, field calibration, readout definitions and camera-model curves; where an earlier summary differs from R6, the current paper and supplement are authoritative.
 
 ## What to read first if you have 5 minutes
 
-1. The paper PDF: [paper/main.pdf](../paper/main.pdf) (6 pages).
-2. The single supplementary PDF: [paper/supplementary.pdf](../paper/supplementary.pdf) (9 pages).
-3. This page and the main result panels in [figures/](../figures/).
-4. For any number: open `results/numbers.yaml` and search for the key; each entry records the source experiment and table.
+1. The main paper: [paper/main.pdf](../paper/main.pdf) (6 pages).
+2. The single supplementary PDF: [paper/supplementary.pdf](../paper/supplementary.pdf) (15 pages, 7 figures).
+3. The two main figures: [scene boundary](../figures/paper/scene_boundary.webp) and [projection–occlusion plane](../figures/paper/projection_occlusion.webp).
+4. This page; for any number, open [`results/numbers.yaml`](../results/numbers.yaml) and follow its experiment/table key. New R6 keys (`e27.*`, `e28.*`, `e29.*`, `e30.*`, `e31.*`) are included.
+5. If you need code-level provenance, start with [reproduce.md](reproduce.md) and the [experiment index](../experiments/README.md).
 
-## Important limitations
+## What this paper does not claim
 
-The simulation is not a real oblique field validation. MARS is cited but not analysed; MMCBE was not used. The model has a fixed boll count, fixed boll size and axil position, and only three plants inform the leaf/branch-angle distributions. These issues are listed in [limitations.md](limitations.md) and in the paper's Discussion.
+- No real oblique validation, no trained detector, and no universal calibration.
+- The locked 2×2 target is a diagnostic, not a deployed camera readout; full-frame readouts depend on frame coverage and row ends.
+- The simulation covers one site/season and two camera models; leaf and branch inclination are informed by three plants. See [limitations.md](limitations.md).

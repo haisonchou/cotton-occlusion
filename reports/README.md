@@ -2,7 +2,9 @@
 
 The repository contains one six-part report per experiment. The reviewer-facing **English one-pagers** are in [reports/en/](en/); the full reports are in this directory and contain the complete settings, numbers, limitations, and reproduction commands.
 
-## English one-pagers (start here)
+> **Current revision.** The R6 revision (E27–E31) is documented in the [main paper](../paper/main.pdf), the [supplement](../paper/supplementary.pdf), the R6 result tables and the [reviewer guide](../docs/reviewer_guide.md). The reports below are the E01–E26 foundation archive; where an earlier summary differs, the current paper and supplement are authoritative.
+
+## English one-pagers (foundation analyses)
 
 | Experiment | Question | File |
 |---|---|---|

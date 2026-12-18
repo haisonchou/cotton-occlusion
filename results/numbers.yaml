@@ -84,79 +84,79 @@ numbers:
     source: E01
     note: 模型中 50% 棉铃吐絮的冠层状态（用于偏差曲面），不对应具体历期
   valid.white.0630.model:
-    value: 0.0023
+    value: 0.0023125543
     unit: ''
     fmt: '%.3f'
     status: final
     source: E05
   valid.white.0630.field:
-    value: 0.0049
+    value: 0.0048979936
     unit: ''
     fmt: '%.3f'
     status: final
     source: E05
   valid.white.0730.model:
-    value: 0.0428
+    value: 0.042839898
     unit: ''
     fmt: '%.3f'
     status: final
     source: E05
   valid.white.0730.field:
-    value: 0.0218
+    value: 0.021751185
     unit: ''
     fmt: '%.3f'
     status: final
     source: E05
   valid.white.0930.model:
-    value: 0.129
+    value: 0.1290418837
     unit: ''
     fmt: '%.3f'
     status: final
     source: E05
   valid.white.0930.field:
-    value: 0.2176
+    value: 0.2175542743
     unit: ''
     fmt: '%.3f'
     status: final
     source: E05
   valid.green.0630.model:
-    value: 0.1996
+    value: 0.1996392144
     unit: ''
     fmt: '%.3f'
     status: final
     source: E05
   valid.green.0630.field:
-    value: 0.88
+    value: 0.8800426992
     unit: ''
     fmt: '%.3f'
     status: final
     source: E05
   valid.green.0730.model:
-    value: 0.1618
+    value: 0.1618448893
     unit: ''
     fmt: '%.3f'
     status: final
     source: E05
   valid.green.0730.field:
-    value: 0.3272
+    value: 0.3272228316
     unit: ''
     fmt: '%.3f'
     status: final
     source: E05
   valid.green.0930.model:
-    value: 0.0325
+    value: 0.0325046115
     unit: ''
     fmt: '%.3f'
     status: final
     source: E05
   valid.green.0930.field:
-    value: 0.0052
+    value: 0.0052306896
     unit: ''
     fmt: '%.3f'
     status: final
     source: E05
   valid.wg.0930.model:
-    value: 0.7988
+    value: 0.7987909827
     unit: ''
     fmt: '%.3f'
     status: final
@@ -465,52 +465,52 @@ numbers:
     source: E02
     note: branch angle -15 deg, topping 12, nadir
   valid.wg.0630.model:
-    value: 0.0115
+    value: 0.0114510225
     fmt: '%.3f'
     source: E05
     status: final
   valid.wg.0630.field:
-    value: 0.0055
+    value: 0.005534827
     fmt: '%.3f'
     source: E05
     status: final
   valid.wg.0630.ratio:
-    value: 2.0689
+    value: 2.0689034247
     fmt: '%.1f'
     source: E05
     status: final
   valid.wg.0730.model:
-    value: 0.2093
+    value: 0.2092969319
     fmt: '%.3f'
     source: E05
     status: final
   valid.wg.0730.field:
-    value: 0.0623
+    value: 0.0623289529
     fmt: '%.3f'
     source: E05
     status: final
   valid.wg.0730.ratio:
-    value: 3.3579
+    value: 3.3579407673
     fmt: '%.1f'
     source: E05
     status: final
   valid.wg.0930.field:
-    value: 0.9765
+    value: 0.9765213525
     fmt: '%.3f'
     source: E05
     status: final
   valid.wg.0930.ratio:
-    value: 0.818
+    value: 0.8179964326
     fmt: '%.1f'
     source: E05
     status: final
   calib.height.model.sd:
-    value: 0.0155
+    value: 0.0154735741
     fmt: '%.2f'
     source: E01
     status: final
   calib.height.field.sd:
-    value: 0.0704
+    value: 0.0704101686
     fmt: '%.2f'
     source: E01
     status: final
@@ -520,7 +520,7 @@ numbers:
     source: E01
     status: final
   calib.bolls.field.sd:
-    value: 2.7658
+    value: 2.76579927
     fmt: '%.1f'
     source: E01
     status: final
@@ -530,17 +530,17 @@ numbers:
     source: E01
     status: final
   calib.branches.field.sd:
-    value: 3.017
+    value: 3.0170265129
     fmt: '%.1f'
     source: E01
     status: final
   calib.internode.field.sd:
-    value: 2.1696
+    value: 2.1695886327
     fmt: '%.1f'
     source: E01
     status: final
   calib.leaf_angle.field.sd:
-    value: 19.5828
+    value: 19.5828410804
     fmt: '%.1f'
     source: E01
     status: final
@@ -550,7 +550,7 @@ numbers:
     source: E01
     status: final
   calib.branch_angle.field.sd:
-    value: 12.4207
+    value: 12.4206923513
     fmt: '%.1f'
     source: E01
     status: final
@@ -560,7 +560,7 @@ numbers:
     source: E01
     status: final
   calib.density.field.sd:
-    value: 5.7238
+    value: 5.7237960323
     fmt: '%.1f'
     source: E01
     status: final
@@ -570,397 +570,397 @@ numbers:
     source: E01
     status: final
   calib.open_field.sd:
-    value: 0.0514
+    value: 0.0513538979
     fmt: '%.2f'
     source: E01
     status: final
   ob.seed.nadir:
-    value: 0.3279
+    value: 0.3279481532
     fmt: '%.2f'
     source: E10
     status: final
   ob.seed.nadir.lo:
-    value: 0.3111
+    value: 0.3111334318
     fmt: '%.2f'
     source: E10
     status: final
   ob.seed.nadir.hi:
-    value: 0.3448
+    value: 0.3447628746
     fmt: '%.2f'
     source: E10
     status: final
   ob.seed.nadir.bollrestricted:
-    value: 1.0525
+    value: 1.052451238
     fmt: '%.2f'
     source: E10
     status: final
   ob.seed.nadir.bollrestricted.lo:
-    value: 1.0341
+    value: 1.0340564733
     fmt: '%.2f'
     source: E10
     status: final
   ob.seed.nadir.bollrestricted.hi:
-    value: 1.0708
+    value: 1.0708460026
     fmt: '%.2f'
     source: E10
     status: final
   ob.seed.nadir.count:
-    value: 0.9586
+    value: 0.9585904563
     fmt: '%.2f'
     source: E10
     status: final
   ob.seed.nadir.count.lo:
-    value: 0.9094
+    value: 0.9094127779
     fmt: '%.2f'
     source: E10
     status: final
   ob.seed.nadir.count.hi:
-    value: 1.0078
+    value: 1.0077681347
     fmt: '%.2f'
     source: E10
     status: final
   ob.seed.nadir.det:
-    value: 1.7881
+    value: 1.7880808081
     fmt: '%.2f'
     source: E10
     status: final
   ob.seed.nadir.det.lo:
-    value: 1.6428
+    value: 1.6427616584
     fmt: '%.2f'
     source: E10
     status: final
   ob.seed.nadir.det.hi:
-    value: 1.9334
+    value: 1.9333999578
     fmt: '%.2f'
     source: E10
     status: final
   ob.seed.el45:
-    value: 0.9583
+    value: 0.9582660151
     fmt: '%.2f'
     source: E10
     status: final
   ob.seed.el45.lo:
-    value: 0.9263
+    value: 0.9262806805
     fmt: '%.2f'
     source: E10
     status: final
   ob.seed.el45.hi:
-    value: 0.9903
+    value: 0.9902513496
     fmt: '%.2f'
     source: E10
     status: final
   ob.seed.el15:
-    value: 1.5437
+    value: 1.5437197939
     fmt: '%.2f'
     source: E10
     status: final
   ob.seed.el15.lo:
-    value: 1.5121
+    value: 1.512068901
     fmt: '%.2f'
     source: E10
     status: final
   ob.seed.el15.hi:
-    value: 1.5754
+    value: 1.5753706868
     fmt: '%.2f'
     source: E10
     status: final
   ob.seed.el60.az0:
-    value: 0.6035
+    value: 0.6034977439
     fmt: '%.2f'
     source: E10
     status: final
   ob.seed.el60.az45:
-    value: 0.7186
+    value: 0.7186163427
     fmt: '%.2f'
     source: E10
     status: final
   ob.seed.el60.az90:
-    value: 0.7682
+    value: 0.7681538461
     fmt: '%.2f'
     source: E10
     status: final
   ob.seed.el60.az135:
-    value: 0.706
+    value: 0.7059552266
     fmt: '%.2f'
     source: E10
     status: final
   ob.seed.ratio.across_over_along.60:
-    value: 1.2728
+    value: 1.2728363177
     fmt: '%.1f'
     source: E10
     status: final
   ob.seed.el60.az0.lo:
-    value: 0.5782
+    value: 0.5782115242
     fmt: '%.2f'
     source: E10
     status: final
   ob.seed.el60.az0.hi:
-    value: 0.6288
+    value: 0.6287839636
     fmt: '%.2f'
     source: E10
     status: final
   readout.err.area.nadir:
-    value: -45.5781
+    value: -45.5780568712
     fmt: '%.1f'
     source: E10
     status: final
   readout.err.area.nadir.lo:
-    value: -45.8051
+    value: -45.8050640264
     fmt: '%.1f'
     source: E10
     status: final
   readout.err.area.nadir.hi:
-    value: -45.351
+    value: -45.3510497159
     fmt: '%.1f'
     source: E10
     status: final
   readout.err.count.nadir:
-    value: -2.0705
+    value: -2.0704771846
     fmt: '%.1f'
     source: E10
     status: final
   readout.err.count.nadir.lo:
-    value: -4.5294
+    value: -4.5293611045
     fmt: '%.1f'
     source: E10
     status: final
   readout.err.count.nadir.hi:
-    value: 0.3884
+    value: 0.3884067353
     fmt: '%.1f'
     source: E10
     status: final
   readout.err.det.nadir:
-    value: 39.404
+    value: 39.404040404
     fmt: '%.1f'
     source: E10
     status: final
   readout.err.det.nadir.lo:
-    value: 32.1381
+    value: 32.1380829189
     fmt: '%.1f'
     source: E10
     status: final
   readout.err.det.nadir.hi:
-    value: 46.67
+    value: 46.6699978892
     fmt: '%.1f'
     source: E10
     status: final
   readout.err.area.el60:
-    value: -41.8635
+    value: -41.8635365092
     fmt: '%.1f'
     source: E10
     status: final
   readout.err.area.el60.lo:
-    value: -42.1928
+    value: -42.192846668
     fmt: '%.1f'
     source: E10
     status: final
   readout.err.area.el60.hi:
-    value: -41.5342
+    value: -41.5342263504
     fmt: '%.1f'
     source: E10
     status: final
   readout.err.count.el60:
-    value: -2.0504
+    value: -2.0504280614
     fmt: '%.1f'
     source: E10
     status: final
   readout.err.count.el60.lo:
-    value: -3.4276
+    value: -3.427647711
     fmt: '%.1f'
     source: E10
     status: final
   readout.err.count.el60.hi:
-    value: -0.6732
+    value: -0.6732084118
     fmt: '%.1f'
     source: E10
     status: final
   readout.err.det.el60:
-    value: 13.0884
+    value: 13.0884433555
     fmt: '%.1f'
     source: E10
     status: final
   readout.err.det.el60.lo:
-    value: 9.3157
+    value: 9.3156934404
     fmt: '%.1f'
     source: E10
     status: final
   readout.err.det.el60.hi:
-    value: 16.8612
+    value: 16.8611932705
     fmt: '%.1f'
     source: E10
     status: final
   readout.err.area.el45:
-    value: -37.0801
+    value: -37.08009966
     fmt: '%.1f'
     source: E10
     status: final
   readout.err.area.el45.lo:
-    value: -37.4925
+    value: -37.4924555961
     fmt: '%.1f'
     source: E10
     status: final
   readout.err.area.el45.hi:
-    value: -36.6677
+    value: -36.667743724
     fmt: '%.1f'
     source: E10
     status: final
   readout.err.count.el45:
-    value: 0.4527
+    value: 0.4526805837
     fmt: '%.1f'
     source: E10
     status: final
   readout.err.count.el45.lo:
-    value: -0.6464
+    value: -0.6463729758
     fmt: '%.1f'
     source: E10
     status: final
   readout.err.count.el45.hi:
-    value: 1.5517
+    value: 1.5517341433
     fmt: '%.1f'
     source: E10
     status: final
   readout.err.det.el45:
-    value: 7.728
+    value: 7.7279802127
     fmt: '%.1f'
     source: E10
     status: final
   readout.err.det.el45.lo:
-    value: 6.2645
+    value: 6.2644805399
     fmt: '%.1f'
     source: E10
     status: final
   readout.err.det.el45.hi:
-    value: 9.1915
+    value: 9.1914798855
     fmt: '%.1f'
     source: E10
     status: final
   sens.joint.nadir.p05:
-    value: 0.1019
+    value: 0.1019205011
     fmt: '%.2f'
     source: E11
     status: final
   sens.joint.nadir.p50:
-    value: 0.4879
+    value: 0.4879076304
     fmt: '%.2f'
     source: E11
     status: final
   sens.joint.nadir.p95:
-    value: 1.031
+    value: 1.0310221109
     fmt: '%.2f'
     source: E11
     status: final
   sens.joint.el60.p05:
-    value: 0.2543
+    value: 0.2542644588
     fmt: '%.2f'
     source: E11
     status: final
   sens.joint.el60.p50:
-    value: 0.6534
+    value: 0.6534363091
     fmt: '%.2f'
     source: E11
     status: final
   sens.joint.el60.p95:
-    value: 1.0403
+    value: 1.0402850044
     fmt: '%.2f'
     source: E11
     status: final
   sens.joint.el45.p05:
-    value: 0.6284
+    value: 0.6284351721
     fmt: '%.2f'
     source: E11
     status: final
   sens.joint.el45.p50:
-    value: 0.9498
+    value: 0.9497929805
     fmt: '%.2f'
     source: E11
     status: final
   sens.joint.el45.p95:
-    value: 1.2085
+    value: 1.2085300934
     fmt: '%.2f'
     source: E11
     status: final
   sens.joint.el30.p05:
-    value: 1.1315
+    value: 1.1315254647
     fmt: '%.2f'
     source: E11
     status: final
   sens.joint.el30.p50:
-    value: 1.3169
+    value: 1.3168527739
     fmt: '%.2f'
     source: E11
     status: final
   sens.joint.el30.p95:
-    value: 1.421
+    value: 1.4210421892
     fmt: '%.2f'
     source: E11
     status: final
   sens.joint.across45.p05:
-    value: 0.9174
+    value: 0.9174274737
     fmt: '%.2f'
     source: E11
     status: final
   sens.joint.across45.p50:
-    value: 1.2267
+    value: 1.226731796
     fmt: '%.2f'
     source: E11
     status: final
   sens.joint.across45.p95:
-    value: 1.5147
+    value: 1.5147123706
     fmt: '%.2f'
     source: E11
     status: final
   camera.nadir.close:
-    value: 0.3279
+    value: 0.3279481532
     fmt: '%.2f'
     source: E19
     status: final
   camera.nadir.far:
-    value: 0.0669
+    value: 0.0669337956
     fmt: '%.2f'
     source: E19
     status: final
   camera.el45.close:
-    value: 0.9583
+    value: 0.9582660151
     fmt: '%.2f'
     source: E19
     status: final
   camera.el45.far:
-    value: 0.8236
+    value: 0.8235641389
     fmt: '%.2f'
     source: E19
     status: final
   leaf.transp.nadir:
-    value: 2.4073
+    value: 2.4073225657
     fmt: '%.2f'
     source: E15
     status: final
   leaf.transp.el45:
-    value: 2.5194
+    value: 2.5193833494
     fmt: '%.2f'
     source: E15
     status: final
   stage.nadir.20:
-    value: 0.1689
+    value: 0.1688503289
     fmt: '%.2f'
     source: E13
     status: final
   stage.el45.20:
-    value: 0.6894
+    value: 0.6893649768
     fmt: '%.2f'
     source: E13
     status: final
   stage.nadir.80:
-    value: 0.3882
+    value: 0.3881706536
     fmt: '%.2f'
     source: E13
     status: final
   stage.el45.80:
-    value: 1.1091
+    value: 1.1090628078
     fmt: '%.2f'
     source: E13
     status: final
   decision.40.nadir.err_pp:
-    value: -37.058
+    value: -37.0580448739
     fmt: '%.1f'
     source: E13
     status: final
@@ -970,7 +970,7 @@ numbers:
     source: E13
     status: final
   decision.40.el45.err_pp:
-    value: -30.2789
+    value: -30.2788815837
     fmt: '%.1f'
     source: E13
     status: final
@@ -980,7 +980,7 @@ numbers:
     source: E13
     status: final
   decision.60.nadir.err_pp:
-    value: -55.5895
+    value: -55.5894994379
     fmt: '%.1f'
     source: E13
     status: final
@@ -990,7 +990,7 @@ numbers:
     source: E13
     status: final
   decision.60.el45.err_pp:
-    value: -44.0899
+    value: -44.0899280576
     fmt: '%.1f'
     source: E13
     status: final
@@ -1000,7 +1000,7 @@ numbers:
     source: E13
     status: final
   det.thresh.nadir.min:
-    value: 13.6364
+    value: 13.6363636364
     fmt: '%.1f'
     source: E09
     status: final
@@ -1010,142 +1010,142 @@ numbers:
     source: E09
     status: final
   density_topping.intact.min:
-    value: 0.8876
+    value: 0.8876344372
     fmt: '%.2f'
     source: E12
     status: final
   density_topping.intact.max:
-    value: 1.0599
+    value: 1.0598678925
     fmt: '%.2f'
     source: E12
     status: final
   density_topping.all.min:
-    value: 0.7794
+    value: 0.7794217561
     fmt: '%.2f'
     source: E12
     status: final
   density_topping.all.max:
-    value: 1.0599
+    value: 1.0598678925
     fmt: '%.2f'
     source: E12
     status: final
   regression.r2.nadir:
-    value: 0.7575
+    value: 0.7574870478
     fmt: '%.2f'
     source: E17
     status: final
   regression.rmse.nadir:
-    value: 0.156
+    value: 0.1559776026
     fmt: '%.2f'
     source: E17
     status: final
   regression.r2.el45:
-    value: 0.8557
+    value: 0.855747355
     fmt: '%.2f'
     source: E17
     status: final
   regression.rmse.el45:
-    value: 0.0759
+    value: 0.0758622889
     fmt: '%.2f'
     source: E17
     status: final
   regression.r2.el30:
-    value: 0.7872
+    value: 0.787244758
     fmt: '%.2f'
     source: E17
     status: final
   regression.rmse.el30:
-    value: 0.0495
+    value: 0.0495073734
     fmt: '%.2f'
     source: E17
     status: final
   regression.r2.across45:
-    value: 0.8839
+    value: 0.8839143821
     fmt: '%.2f'
     source: E17
     status: final
   regression.rmse.across45:
-    value: 0.0749
+    value: 0.0749133471
     fmt: '%.2f'
     source: E17
     status: final
   boundary.nadir.min:
-    value: 0.2404
+    value: 0.2404242288
     fmt: '%.2f'
     source: E18
     status: final
   boundary.nadir.max:
-    value: 0.3477
+    value: 0.3476661174
     fmt: '%.2f'
     source: E18
     status: final
   boundary.el30.min:
-    value: 1.1991
+    value: 1.1991128297
     fmt: '%.2f'
     source: E18
     status: final
   boundary.el30.max:
-    value: 1.3336
+    value: 1.333581587
     fmt: '%.2f'
     source: E18
     status: final
   boundary.el15.min:
-    value: 1.5005
+    value: 1.5004727804
     fmt: '%.2f'
     source: E18
     status: final
   boundary.el15.max:
-    value: 1.5541
+    value: 1.5541329683
     fmt: '%.2f'
     source: E18
     status: final
   camera.nadir.close.lo:
-    value: 0.3111
+    value: 0.3111334318
     fmt: '%.2f'
     source: E19
     status: final
   camera.nadir.close.hi:
-    value: 0.3448
+    value: 0.3447628746
     fmt: '%.2f'
     source: E19
     status: final
   camera.el45.close.lo:
-    value: 0.9263
+    value: 0.9262806805
     fmt: '%.2f'
     source: E19
     status: final
   camera.el45.close.hi:
-    value: 0.9903
+    value: 0.9902513496
     fmt: '%.2f'
     source: E19
     status: final
   camera.el30.close:
-    value: 1.3423
+    value: 1.3422503668
     fmt: '%.2f'
     source: E19
     status: final
   camera.el30.close.lo:
-    value: 1.3082
+    value: 1.3082232311
     fmt: '%.2f'
     source: E19
     status: final
   camera.el30.close.hi:
-    value: 1.3763
+    value: 1.3762775026
     fmt: '%.2f'
     source: E19
     status: final
   camera.el15.close:
-    value: 1.5437
+    value: 1.5437197939
     fmt: '%.2f'
     source: E19
     status: final
   camera.el15.close.lo:
-    value: 1.5121
+    value: 1.512068901
     fmt: '%.2f'
     source: E19
     status: final
   camera.el15.close.hi:
-    value: 1.5754
+    value: 1.5753706868
     fmt: '%.2f'
     source: E19
     status: final
@@ -1155,52 +1155,52 @@ numbers:
     source: E19
     status: final
   camera.nadir.far.lo:
-    value: 0.0566
+    value: 0.0566061433
     fmt: '%.2f'
     source: E19
     status: final
   camera.nadir.far.hi:
-    value: 0.0773
+    value: 0.0772614478
     fmt: '%.2f'
     source: E19
     status: final
   camera.el45.far.lo:
-    value: 0.7892
+    value: 0.7891686926
     fmt: '%.2f'
     source: E19
     status: final
   camera.el45.far.hi:
-    value: 0.858
+    value: 0.8579595852
     fmt: '%.2f'
     source: E19
     status: final
   camera.el30.far:
-    value: 1.0991
+    value: 1.0990718982
     fmt: '%.2f'
     source: E19
     status: final
   camera.el30.far.lo:
-    value: 1.062
+    value: 1.0619688252
     fmt: '%.2f'
     source: E19
     status: final
   camera.el30.far.hi:
-    value: 1.1362
+    value: 1.1361749712
     fmt: '%.2f'
     source: E19
     status: final
   camera.el15.far:
-    value: 1.2192
+    value: 1.2192418238
     fmt: '%.2f'
     source: E19
     status: final
   camera.el15.far.lo:
-    value: 1.1885
+    value: 1.1885099332
     fmt: '%.2f'
     source: E19
     status: final
   camera.el15.far.hi:
-    value: 1.25
+    value: 1.2499737145
     fmt: '%.2f'
     source: E19
     status: final
@@ -1210,42 +1210,42 @@ numbers:
     source: E19
     status: final
   calib.err.close.nadir:
-    value: 2.2712
+    value: 2.2711697328
     fmt: '%.1f'
     source: E20
     status: final
   calib.err.close.el45:
-    value: 94.0439
+    value: 94.043881443
     fmt: '%.1f'
     source: E20
     status: final
   calib.err.close.el30:
-    value: 149.9783
+    value: 149.9782948034
     fmt: '%.1f'
     source: E20
     status: final
   calib.err.close.el15:
-    value: 179.3285
+    value: 179.3284892061
     fmt: '%.1f'
     source: E20
     status: final
   calib.err.far.nadir:
-    value: -16.0049
+    value: -16.0048774921
     fmt: '%.1f'
     source: E20
     status: final
   calib.err.far.el45:
-    value: 187.5334
+    value: 187.5333838327
     fmt: '%.1f'
     source: E20
     status: final
   calib.err.far.el30:
-    value: 261.6482
+    value: 261.648214622
     fmt: '%.1f'
     source: E20
     status: final
   calib.err.far.el15:
-    value: 293.9645
+    value: 293.9644592859
     fmt: '%.1f'
     source: E20
     status: final
@@ -1290,252 +1290,252 @@ numbers:
     source: E20
     status: final
   camera.el60.az0.close:
-    value: 0.6035
+    value: 0.6034977439
     fmt: '%.2f'
     source: E19
     status: final
   camera.el60.az90.close:
-    value: 0.7682
+    value: 0.7681538461
     fmt: '%.2f'
     source: E19
     status: final
   camera.el60.ratio.close:
-    value: 1.2728
+    value: 1.2728363177
     fmt: '%.1f'
     source: E19
     status: final
   camera.el60.az0.far:
-    value: 0.5047
+    value: 0.5046535391
     fmt: '%.2f'
     source: E19
     status: final
   camera.el60.az90.far:
-    value: 1.0122
+    value: 1.0122035713
     fmt: '%.2f'
     source: E19
     status: final
   camera.el60.ratio.far:
-    value: 2.0057
+    value: 2.0057395675
     fmt: '%.1f'
     source: E19
     status: final
   camjoint.close.nadir.p05:
-    value: 0.0933
+    value: 0.0932796931
     fmt: '%.2f'
     source: E19
     status: final
   camjoint.close.nadir.p50:
-    value: 0.4766
+    value: 0.4765920292
     fmt: '%.2f'
     source: E19
     status: final
   camjoint.close.nadir.p95:
-    value: 1.0635
+    value: 1.063504217
     fmt: '%.2f'
     source: E19
     status: final
   camjoint.close.el45.p05:
-    value: 0.6295
+    value: 0.629519618
     fmt: '%.2f'
     source: E19
     status: final
   camjoint.close.el45.p50:
-    value: 0.9364
+    value: 0.9363795225
     fmt: '%.2f'
     source: E19
     status: final
   camjoint.close.el45.p95:
-    value: 1.2678
+    value: 1.2677842487
     fmt: '%.2f'
     source: E19
     status: final
   camjoint.close.el30.p05:
-    value: 1.128
+    value: 1.1280366715
     fmt: '%.2f'
     source: E19
     status: final
   camjoint.close.el30.p50:
-    value: 1.3124
+    value: 1.3124058521
     fmt: '%.2f'
     source: E19
     status: final
   camjoint.close.el30.p95:
-    value: 1.453
+    value: 1.4529693979
     fmt: '%.2f'
     source: E19
     status: final
   camjoint.close.el15.p05:
-    value: 1.4065
+    value: 1.4064531537
     fmt: '%.2f'
     source: E19
     status: final
   camjoint.close.el15.p50:
-    value: 1.5008
+    value: 1.5007967089
     fmt: '%.2f'
     source: E19
     status: final
   camjoint.close.el15.p95:
-    value: 1.597
+    value: 1.5970280924
     fmt: '%.2f'
     source: E19
     status: final
   camjoint.close.across45.p05:
-    value: 0.8811
+    value: 0.8810709944
     fmt: '%.2f'
     source: E19
     status: final
   camjoint.close.across45.p50:
-    value: 1.2167
+    value: 1.2166710358
     fmt: '%.2f'
     source: E19
     status: final
   camjoint.close.across45.p95:
-    value: 1.483
+    value: 1.4830237804
     fmt: '%.2f'
     source: E19
     status: final
   camjoint.far.nadir.p05:
-    value: 0.0042
+    value: 0.0041733884
     fmt: '%.2f'
     source: E19
     status: final
   camjoint.far.nadir.p50:
-    value: 0.171
+    value: 0.1710215071
     fmt: '%.2f'
     source: E19
     status: final
   camjoint.far.nadir.p95:
-    value: 1.1221
+    value: 1.1220593493
     fmt: '%.2f'
     source: E19
     status: final
   camjoint.far.el45.p05:
-    value: 0.6153
+    value: 0.6153475967
     fmt: '%.2f'
     source: E19
     status: final
   camjoint.far.el45.p50:
-    value: 0.8427
+    value: 0.8427220865
     fmt: '%.2f'
     source: E19
     status: final
   camjoint.far.el45.p95:
-    value: 1.2368
+    value: 1.2368075861
     fmt: '%.2f'
     source: E19
     status: final
   camjoint.far.el30.p05:
-    value: 0.9153
+    value: 0.9153334102
     fmt: '%.2f'
     source: E19
     status: final
   camjoint.far.el30.p50:
-    value: 1.1095
+    value: 1.1095100674
     fmt: '%.2f'
     source: E19
     status: final
   camjoint.far.el30.p95:
-    value: 1.2982
+    value: 1.2982370633
     fmt: '%.2f'
     source: E19
     status: final
   camjoint.far.el15.p05:
-    value: 1.1778
+    value: 1.1777710762
     fmt: '%.2f'
     source: E19
     status: final
   camjoint.far.el15.p50:
-    value: 1.2754
+    value: 1.2753558477
     fmt: '%.2f'
     source: E19
     status: final
   camjoint.far.el15.p95:
-    value: 1.3635
+    value: 1.3634589453
     fmt: '%.2f'
     source: E19
     status: final
   camjoint.far.across45.p05:
-    value: 0.9785
+    value: 0.9785486731
     fmt: '%.2f'
     source: E19
     status: final
   camjoint.far.across45.p50:
-    value: 1.3395
+    value: 1.3395160101
     fmt: '%.2f'
     source: E19
     status: final
   camjoint.far.across45.p95:
-    value: 1.6071
+    value: 1.6070948356
     fmt: '%.2f'
     source: E19
     status: final
   calib.fit.close.nadir.r2:
-    value: 0.9318
+    value: 0.931817114
     fmt: '%.2f'
     source: E20
     status: final
   calib.fit.far.nadir.r2:
-    value: 0.726
+    value: 0.7260429131
     fmt: '%.2f'
     source: E20
     status: final
   camera20.white_ratio.close:
-    value: 1.9695
+    value: 1.9695431726
     fmt: '%.2f'
     source: E26
     status: final
   camera20.green_ratio.close:
-    value: 0.4946
+    value: 0.4946014572
     fmt: '%.2f'
     source: E26
     status: final
   camera20.wg_ratio.close:
-    value: 3.3579
+    value: 3.3579407673
     fmt: '%.2f'
     source: E26
     status: final
   camera20.white_ratio.far:
-    value: 1.1923
+    value: 1.1922642222
     fmt: '%.2f'
     source: E26
     status: final
   camera20.green_ratio.far:
-    value: 0.3339
+    value: 0.3339414741
     fmt: '%.2f'
     source: E26
     status: final
   camera20.wg_ratio.far:
-    value: 3.0773
+    value: 3.0772887115
     fmt: '%.2f'
     source: E26
     status: final
   oracle.bias.20.nadir:
-    value: 2.1235
+    value: 2.1235110178
     fmt: '%.1f'
     source: E22
     status: final
   oracle.bias.20.el45:
-    value: 4.691
+    value: 4.6909569009
     fmt: '%.1f'
     source: E22
     status: final
   oracle.bias.50.nadir:
-    value: -2.0705
+    value: -2.0704771846
     fmt: '%.1f'
     source: E22
     status: final
   oracle.bias.50.el45:
-    value: 0.4527
+    value: 0.4526805837
     fmt: '%.1f'
     source: E22
     status: final
   oracle.bias.80.nadir:
-    value: -9.791
+    value: -9.7910126034
     fmt: '%.1f'
     source: E22
     status: final
   oracle.bias.80.el45:
-    value: -7.7428
+    value: -7.7427632236
     fmt: '%.1f'
     source: E22
     status: final
@@ -1555,7 +1555,7 @@ numbers:
     source: E22
     status: final
   regression.transfer.max_r2:
-    value: 0.7657
+    value: 0.7656786562
     fmt: '%.2f'
     source: E23
     status: final
@@ -1570,87 +1570,87 @@ numbers:
     source: E23
     status: final
   regression.within.r2.min:
-    value: 0.4307
+    value: 0.4307175151
     fmt: '%.2f'
     source: E23
     status: final
   regression.within.r2.max:
-    value: 0.8993
+    value: 0.8992960344
     fmt: '%.2f'
     source: E23
     status: final
   sens.emp.close.el45.p05:
-    value: 0.6689
+    value: 0.6689364562
     fmt: '%.2f'
     source: E21
     status: final
   sens.emp.close.el45.p50:
-    value: 0.8564
+    value: 0.8563674228
     fmt: '%.2f'
     source: E21
     status: final
   sens.emp.close.el45.p95:
-    value: 1.1493
+    value: 1.1492924991
     fmt: '%.2f'
     source: E21
     status: final
   sens.emp.close.nadir.p05:
-    value: 0.0933
+    value: 0.0933462661
     fmt: '%.2f'
     source: E21
     status: final
   sens.emp.close.nadir.p50:
-    value: 0.364
+    value: 0.3639600731
     fmt: '%.2f'
     source: E21
     status: final
   sens.emp.close.nadir.p95:
-    value: 0.9583
+    value: 0.9582678788
     fmt: '%.2f'
     source: E21
     status: final
   sens.emp.far.el30.p05:
-    value: 0.7768
+    value: 0.7767761656
     fmt: '%.2f'
     source: E21
     status: final
   sens.emp.far.el30.p50:
-    value: 0.9407
+    value: 0.9406984703
     fmt: '%.2f'
     source: E21
     status: final
   sens.emp.far.el30.p95:
-    value: 1.144
+    value: 1.1439669532
     fmt: '%.2f'
     source: E21
     status: final
   sens.emp.far.el45.p05:
-    value: 0.6465
+    value: 0.646513459
     fmt: '%.2f'
     source: E21
     status: final
   sens.emp.far.el45.p50:
-    value: 0.812
+    value: 0.8120486295
     fmt: '%.2f'
     source: E21
     status: final
   sens.emp.far.el45.p95:
-    value: 1.1441
+    value: 1.1441252929
     fmt: '%.2f'
     source: E21
     status: final
   sens.emp.far.nadir.p05:
-    value: 0.0271
+    value: 0.0271304492
     fmt: '%.2f'
     source: E21
     status: final
   sens.emp.far.nadir.p50:
-    value: 0.2705
+    value: 0.2704954383
     fmt: '%.2f'
     source: E21
     status: final
   sens.emp.far.nadir.p95:
-    value: 1.112
+    value: 1.1120445326
     fmt: '%.2f'
     source: E21
     status: final
@@ -1660,12 +1660,12 @@ numbers:
     source: E24
     status: final
   leafmatch.close.wg_ratio:
-    value: 0.1468
+    value: 0.1468219357
     fmt: '%.2f'
     source: E24
     status: final
   leafmatch.close.ob_nadir:
-    value: 0.0913
+    value: 0.0913388025
     fmt: '%.2f'
     source: E24
     status: final
@@ -1675,292 +1675,292 @@ numbers:
     source: E24
     status: final
   leafmatch.far.wg_ratio:
-    value: 0.0087
+    value: 0.0086859651
     fmt: '%.2f'
     source: E24
     status: final
   leafmatch.far.ob_nadir:
-    value: 0.0104
+    value: 0.0103722212
     fmt: '%.2f'
     source: E24
     status: final
   e27.target.close.nadir.n8:
-    value: 0.3655
+    value: 0.3654916296
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.el45.n8:
-    value: 0.6538
+    value: 0.6537897772
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.el30.n8:
-    value: 0.9645
+    value: 0.9645170525
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.el15.n8:
-    value: 1.3463
+    value: 1.3462756687
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.nadir.n14:
-    value: 0.3655
+    value: 0.3654916296
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.el45.n14:
-    value: 0.6522
+    value: 0.6522404366
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.el30.n14:
-    value: 0.9418
+    value: 0.9418149145
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.el15.n14:
-    value: 1.3632
+    value: 1.3631762156
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.nadir.n20:
-    value: 0.3655
+    value: 0.3654916296
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.el45.n20:
-    value: 0.6522
+    value: 0.6522404366
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.el30.n20:
-    value: 0.9418
+    value: 0.9418149145
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.el15.n20:
-    value: 1.3635
+    value: 1.3635328552
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.nadir.n80:
-    value: 0.3655
+    value: 0.3654916296
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.el45.n80:
-    value: 0.6522
+    value: 0.6522404366
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.el30.n80:
-    value: 0.9418
+    value: 0.9418149145
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.el15.n80:
-    value: 1.3635
+    value: 1.3635328552
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.nadir.n14:
-    value: 0.3373
+    value: 0.3372665231
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.el45.n14:
-    value: 0.7918
+    value: 0.7918084171
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.el30.n14:
-    value: 1.2124
+    value: 1.2124212743
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.el15.n14:
-    value: 1.5311
+    value: 1.5311324275
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.nadir.n20:
-    value: 0.3959
+    value: 0.3958794494
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.el45.n20:
-    value: 0.677
+    value: 0.6770210074
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.el30.n20:
-    value: 1.2818
+    value: 1.2817966868
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.el15.n20:
-    value: 1.5505
+    value: 1.5504796716
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.nadir.n80:
-    value: 0.3948
+    value: 0.3948426611
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.el45.n80:
-    value: 0.6741
+    value: 0.6741266744
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.el30.n80:
-    value: 1.1772
+    value: 1.1771986955
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.el15.n80:
-    value: 1.7145
+    value: 1.7145005896
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.nadir.n8:
-    value: 0.0416
+    value: 0.0416338635
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.el45.n8:
-    value: 0.1085
+    value: 0.1085007878
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.el30.n8:
-    value: 0.2751
+    value: 0.2750516775
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.el15.n8:
-    value: 0.5363
+    value: 0.5362556785
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.nadir.n14:
-    value: 0.0416
+    value: 0.0416338635
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.el45.n14:
-    value: 0.1068
+    value: 0.1067858401
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.el30.n14:
-    value: 0.1641
+    value: 0.1640690298
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.el15.n14:
-    value: 0.2145
+    value: 0.2145307922
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.nadir.n20:
-    value: 0.0416
+    value: 0.0416338635
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.el45.n20:
-    value: 0.1068
+    value: 0.1067858401
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.el30.n20:
-    value: 0.1622
+    value: 0.1621513474
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.el15.n20:
-    value: 0.1154
+    value: 0.1154374153
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.nadir.n80:
-    value: 0.0416
+    value: 0.0416338635
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.el45.n80:
-    value: 0.1068
+    value: 0.1067858401
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.el30.n80:
-    value: 0.1622
+    value: 0.1621972385
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.el15.n80:
-    value: 0.1103
+    value: 0.1103487501
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.nadir.n14:
-    value: 0.0519
+    value: 0.0518995122
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.el45.n14:
-    value: 0.5578
+    value: 0.5578196869
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.el30.n14:
-    value: 0.8185
+    value: 0.818470004
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.el15.n14:
-    value: 0.9974
+    value: 0.9973775456
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.nadir.n20:
-    value: 0.0429
+    value: 0.0428649743
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.el45.n20:
-    value: 0.4734
+    value: 0.4733655721
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.el30.n20:
-    value: 0.6965
+    value: 0.6965341034
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.el15.n20:
-    value: 0.8815
+    value: 0.8815134001
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.nadir.n80:
-    value: 0.0428
+    value: 0.0428360729
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.el45.n80:
-    value: 0.1047
+    value: 0.1047087152
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.el30.n80:
-    value: 0.1667
+    value: 0.1666754384
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.el15.n80:
-    value: 0.1283
+    value: 0.1282621556
     fmt: '%.3f'
     source: E27
     status: final
@@ -2055,17 +2055,17 @@ numbers:
     source: E27
     status: final
   e28.mae.geometry:
-    value: 11.125
+    value: 11.1250059978
     fmt: '%.1f'
     source: E28
     status: final
   e28.bias.geometry:
-    value: -1.5279
+    value: -1.527900378
     fmt: '%.1f'
     source: E28
     status: final
   e28.p95.geometry:
-    value: 29.205
+    value: 29.2049577351
     fmt: '%.1f'
     source: E28
     status: final
@@ -2075,17 +2075,17 @@ numbers:
     source: E28
     status: final
   e28.mae.iso_nadir:
-    value: 21.1423
+    value: 21.142263702
     fmt: '%.1f'
     source: E28
     status: final
   e28.bias.iso_nadir:
-    value: 15.8129
+    value: 15.8128803132
     fmt: '%.1f'
     source: E28
     status: final
   e28.p95.iso_nadir:
-    value: 44.3925
+    value: 44.3924963925
     fmt: '%.1f'
     source: E28
     status: final
@@ -2095,37 +2095,37 @@ numbers:
     source: E28
     status: final
   e28.mae.linear_nadir:
-    value: 18.5625
+    value: 18.5625013608
     fmt: '%.1f'
     source: E28
     status: final
   e28.bias.linear_nadir:
-    value: 11.0885
+    value: 11.0884740927
     fmt: '%.1f'
     source: E28
     status: final
   e28.p95.linear_nadir:
-    value: 32.9732
+    value: 32.9732087657
     fmt: '%.1f'
     source: E28
     status: final
   e28.outrange.linear_nadir:
-    value: 0.0611
+    value: 0.0611111111
     fmt: '%.2f'
     source: E28
     status: final
   e28.mae.logit_nadir:
-    value: 23.728
+    value: 23.7280479965
     fmt: '%.1f'
     source: E28
     status: final
   e28.bias.logit_nadir:
-    value: 19.9259
+    value: 19.9258507488
     fmt: '%.1f'
     source: E28
     status: final
   e28.p95.logit_nadir:
-    value: 46.218
+    value: 46.2180367443
     fmt: '%.1f'
     source: E28
     status: final
@@ -2135,17 +2135,17 @@ numbers:
     source: E28
     status: final
   e28.mae.multiview:
-    value: 14.2615
+    value: 14.2614517413
     fmt: '%.1f'
     source: E28
     status: final
   e28.bias.multiview:
-    value: -1.1341
+    value: -1.1340915131
     fmt: '%.1f'
     source: E28
     status: final
   e28.p95.multiview:
-    value: 37.9959
+    value: 37.9959250745
     fmt: '%.1f'
     source: E28
     status: final
@@ -2155,17 +2155,17 @@ numbers:
     source: E28
     status: final
   e28.mae.sameview:
-    value: 11.0659
+    value: 11.0659035264
     fmt: '%.1f'
     source: E28
     status: final
   e28.bias.sameview:
-    value: -1.5302
+    value: -1.5302161954
     fmt: '%.1f'
     source: E28
     status: final
   e28.p95.sameview:
-    value: 28.904
+    value: 28.9039981785
     fmt: '%.1f'
     source: E28
     status: final
@@ -2175,17 +2175,17 @@ numbers:
     source: E28
     status: final
   e28.mae.trunc_nadir:
-    value: 17.9093
+    value: 17.9093383213
     fmt: '%.1f'
     source: E28
     status: final
   e28.bias.trunc_nadir:
-    value: 10.4353
+    value: 10.4353110531
     fmt: '%.1f'
     source: E28
     status: final
   e28.p95.trunc_nadir:
-    value: 32.9068
+    value: 32.9067580448
     fmt: '%.1f'
     source: E28
     status: final
@@ -2195,17 +2195,17 @@ numbers:
     source: E28
     status: final
   e28.threshold.geometry.early:
-    value: 0.0667
+    value: 0.0666666667
     fmt: '%.2f'
     source: E28
     status: final
   e28.threshold.geometry.late:
-    value: 0.1292
+    value: 0.1291666667
     fmt: '%.2f'
     source: E28
     status: final
   e28.threshold.iso_nadir.early:
-    value: 0.2514
+    value: 0.2513888889
     fmt: '%.2f'
     source: E28
     status: final
@@ -2215,152 +2215,152 @@ numbers:
     source: E28
     status: final
   e28.threshold.linear_nadir.early:
-    value: 0.3069
+    value: 0.3069444444
     fmt: '%.2f'
     source: E28
     status: final
   e28.threshold.linear_nadir.late:
-    value: 0.0694
+    value: 0.0694444444
     fmt: '%.2f'
     source: E28
     status: final
   e28.threshold.logit_nadir.early:
-    value: 0.2528
+    value: 0.2527777778
     fmt: '%.2f'
     source: E28
     status: final
   e28.threshold.logit_nadir.late:
-    value: 0.0361
+    value: 0.0361111111
     fmt: '%.2f'
     source: E28
     status: final
   e28.threshold.multiview.early:
-    value: 0.0653
+    value: 0.0652777778
     fmt: '%.2f'
     source: E28
     status: final
   e28.threshold.multiview.late:
-    value: 0.1444
+    value: 0.1444444444
     fmt: '%.2f'
     source: E28
     status: final
   e28.threshold.sameview.early:
-    value: 0.0639
+    value: 0.0638888889
     fmt: '%.2f'
     source: E28
     status: final
   e28.threshold.sameview.late:
-    value: 0.1333
+    value: 0.1333333333
     fmt: '%.2f'
     source: E28
     status: final
   e28.threshold.trunc_nadir.early:
-    value: 0.3069
+    value: 0.3069444444
     fmt: '%.2f'
     source: E28
     status: final
   e28.threshold.trunc_nadir.late:
-    value: 0.0694
+    value: 0.0694444444
     fmt: '%.2f'
     source: E28
     status: final
   e28.boot.geometry.lo:
-    value: -8.6321
+    value: -8.6321322721
     fmt: '%.1f'
     source: E28
     status: final
   e28.boot.geometry.hi:
-    value: -4.8551
+    value: -4.8550537742
     fmt: '%.1f'
     source: E28
     status: final
   e28.boot.geometry.diff:
-    value: -6.7764
+    value: -6.7763730725
     fmt: '%.1f'
     source: E28
     status: final
   e28.boot.iso_nadir.lo:
-    value: 1.421
+    value: 1.4209871092
     fmt: '%.1f'
     source: E28
     status: final
   e28.boot.iso_nadir.hi:
-    value: 5.066
+    value: 5.0659719412
     fmt: '%.1f'
     source: E28
     status: final
   e28.boot.iso_nadir.diff:
-    value: 3.2755
+    value: 3.2755008242
     fmt: '%.1f'
     source: E28
     status: final
   e28.boot.linear_nadir.lo:
-    value: -0.8016
+    value: -0.8016301218
     fmt: '%.1f'
     source: E28
     status: final
   e28.boot.linear_nadir.hi:
-    value: 2.1134
+    value: 2.1134336714
     fmt: '%.1f'
     source: E28
     status: final
   e28.boot.linear_nadir.diff:
-    value: 0.673
+    value: 0.6729788456
     fmt: '%.1f'
     source: E28
     status: final
   e28.boot.logit_nadir.lo:
-    value: 3.533
+    value: 3.53300647
     fmt: '%.1f'
     source: E28
     status: final
   e28.boot.logit_nadir.hi:
-    value: 8.1091
+    value: 8.1090805293
     fmt: '%.1f'
     source: E28
     status: final
   e28.boot.logit_nadir.diff:
-    value: 5.8373
+    value: 5.8373057276
     fmt: '%.1f'
     source: E28
     status: final
   e28.boot.multiview.lo:
-    value: -5.3248
+    value: -5.324780559
     fmt: '%.1f'
     source: E28
     status: final
   e28.boot.multiview.hi:
-    value: -1.8521
+    value: -1.8520922961
     fmt: '%.1f'
     source: E28
     status: final
   e28.boot.multiview.diff:
-    value: -3.598
+    value: -3.5980077176
     fmt: '%.1f'
     source: E28
     status: final
   e28.boot.sameview.lo:
-    value: -8.684
+    value: -8.6840107247
     fmt: '%.1f'
     source: E28
     status: final
   e28.boot.sameview.hi:
-    value: -4.7306
+    value: -4.7305872185
     fmt: '%.1f'
     source: E28
     status: final
   e28.boot.sameview.diff:
-    value: -6.7777
+    value: -6.7776797947
     fmt: '%.1f'
     source: E28
     status: final
   e28.e20.e20_iso.mae:
-    value: 25.0448
+    value: 25.0448457536
     fmt: '%.1f'
     source: E28
     status: final
   e28.e20.e20_iso.bias:
-    value: 17.4579
+    value: 17.457864323
     fmt: '%.1f'
     source: E28
     status: final
@@ -2375,37 +2375,37 @@ numbers:
     source: E28
     status: final
   e28.e20.e20_linear.mae:
-    value: 170.8245
+    value: 170.824482318
     fmt: '%.1f'
     source: E28
     status: final
   e28.e20.e20_linear.bias:
-    value: 167.2262
+    value: 167.226169966
     fmt: '%.1f'
     source: E28
     status: final
   e28.e20.e20_linear.p95:
-    value: 474.4668
+    value: 474.4667500179
     fmt: '%.1f'
     source: E28
     status: final
   e28.e20.e20_linear.outrange:
-    value: 0.6833
+    value: 0.6833333333
     fmt: '%.2f'
     source: E28
     status: final
   e28.e20.e20_logit.mae:
-    value: 36.8543
+    value: 36.8543440174
     fmt: '%.1f'
     source: E28
     status: final
   e28.e20.e20_logit.bias:
-    value: 29.8933
+    value: 29.8933182857
     fmt: '%.1f'
     source: E28
     status: final
   e28.e20.e20_logit.p95:
-    value: 78.6756
+    value: 78.6756035832
     fmt: '%.1f'
     source: E28
     status: final
@@ -2415,12 +2415,12 @@ numbers:
     source: E28
     status: final
   e28.e20.e20_trunc.mae:
-    value: 34.7948
+    value: 34.7947547749
     fmt: '%.1f'
     source: E28
     status: final
   e28.e20.e20_trunc.bias:
-    value: 31.1964
+    value: 31.1964424229
     fmt: '%.1f'
     source: E28
     status: final
@@ -2435,52 +2435,52 @@ numbers:
     source: E28
     status: final
   e28.split.cross_camera.crosscam_nadir:
-    value: 17.8829
+    value: 17.882916535
     fmt: '%.1f'
     source: E28
     status: final
   e28.split.leave_one_management.lom_geometry:
-    value: 11.6291
+    value: 11.629085771
     fmt: '%.1f'
     source: E28
     status: final
   e28.split.leave_one_management.lom_nadir:
-    value: 17.9301
+    value: 17.9301110462
     fmt: '%.1f'
     source: E28
     status: final
   e28.split.leave_one_view.lov_geometry:
-    value: 11.1265
+    value: 11.1264756617
     fmt: '%.1f'
     source: E28
     status: final
   e28.split.leave_one_view.lov_vonly:
-    value: 14.8896
+    value: 14.8895548676
     fmt: '%.1f'
     source: E28
     status: final
   e29.opposite.frac:
-    value: 0.8233
+    value: 0.8233333333
     fmt: '%.2f'
     source: E29
     status: final
   e29.bothdev.frac:
-    value: 0.8767
+    value: 0.8766666667
     fmt: '%.2f'
     source: E29
     status: final
   e29.close45.50.OB:
-    value: 0.9583
+    value: 0.9582660151
     fmt: '%.2f'
     source: E29
     status: final
   e29.close45.50.proj:
-    value: 1.2671
+    value: 1.2671033253
     fmt: '%.2f'
     source: E29
     status: final
   e29.close45.50.occ:
-    value: 0.7563
+    value: 0.7562680447
     fmt: '%.2f'
     source: E29
     status: final
@@ -2495,7 +2495,7 @@ numbers:
     source: E29
     status: final
   e29.noocc.OB:
-    value: 0.9785
+    value: 0.978536369
     fmt: '%.2f'
     source: E29
     status: final
@@ -2505,12 +2505,12 @@ numbers:
     source: E29
     status: final
   e31.single.close_90.mae:
-    value: 15.5678
+    value: 15.5678241528
     fmt: '%.1f'
     source: E31
     status: final
   e31.single.close_90.p95:
-    value: 32.28
+    value: 32.2800266083
     fmt: '%.1f'
     source: E31
     status: final
@@ -2520,12 +2520,12 @@ numbers:
     source: E31
     status: final
   e31.single.close_45.mae:
-    value: 10.2227
+    value: 10.2227448302
     fmt: '%.1f'
     source: E31
     status: final
   e31.single.close_45.p95:
-    value: 30.0736
+    value: 30.0735545637
     fmt: '%.1f'
     source: E31
     status: final
@@ -2535,12 +2535,12 @@ numbers:
     source: E31
     status: final
   e31.single.close_30.mae:
-    value: 8.4038
+    value: 8.4037627968
     fmt: '%.1f'
     source: E31
     status: final
   e31.single.close_30.p95:
-    value: 23.1215
+    value: 23.1215245814
     fmt: '%.1f'
     source: E31
     status: final
@@ -2550,12 +2550,12 @@ numbers:
     source: E31
     status: final
   e31.single.close_15.mae:
-    value: 7.4165
+    value: 7.4164837445
     fmt: '%.1f'
     source: E31
     status: final
   e31.single.close_15.p95:
-    value: 18.592
+    value: 18.5920035009
     fmt: '%.1f'
     source: E31
     status: final
@@ -2565,12 +2565,12 @@ numbers:
     source: E31
     status: final
   e31.single.far_90.mae:
-    value: 17.1599
+    value: 17.159899642
     fmt: '%.1f'
     source: E31
     status: final
   e31.single.far_90.p95:
-    value: 34.1795
+    value: 34.1795036115
     fmt: '%.1f'
     source: E31
     status: final
@@ -2580,12 +2580,12 @@ numbers:
     source: E31
     status: final
   e31.single.far_45.mae:
-    value: 11.4532
+    value: 11.4532086297
     fmt: '%.1f'
     source: E31
     status: final
   e31.single.far_45.p95:
-    value: 28.9989
+    value: 28.9989234095
     fmt: '%.1f'
     source: E31
     status: final
@@ -2595,12 +2595,12 @@ numbers:
     source: E31
     status: final
   e31.single.far_30.mae:
-    value: 9.7429
+    value: 9.7428988049
     fmt: '%.1f'
     source: E31
     status: final
   e31.single.far_30.p95:
-    value: 26.7325
+    value: 26.7324689833
     fmt: '%.1f'
     source: E31
     status: final
@@ -2610,12 +2610,12 @@ numbers:
     source: E31
     status: final
   e31.single.far_15.mae:
-    value: 9.0332
+    value: 9.0332253818
     fmt: '%.1f'
     source: E31
     status: final
   e31.single.far_15.p95:
-    value: 23.8704
+    value: 23.8703782049
     fmt: '%.1f'
     source: E31
     status: final
@@ -2625,27 +2625,27 @@ numbers:
     source: E31
     status: final
   e31.random.mae:
-    value: 10.59
+    value: 10.5900143906
     fmt: '%.1f'
     source: E31
     status: final
   e31.random.p95:
-    value: 26.6063
+    value: 26.6063060107
     fmt: '%.1f'
     source: E31
     status: final
   e31.random.late:
-    value: 0.2696
+    value: 0.2696428571
     fmt: '%.2f'
     source: E31
     status: final
   e31.pair.close_15_far_15.mae:
-    value: 8.1047
+    value: 8.1046951353
     fmt: '%.1f'
     source: E31
     status: final
   e31.pair.close_15_far_15.p95:
-    value: 20.7622
+    value: 20.7622171344
     fmt: '%.1f'
     source: E31
     status: final
@@ -2655,12 +2655,12 @@ numbers:
     source: E31
     status: final
   e31.joint.close_15_far_15.mae:
-    value: 6.9655
+    value: 6.9654653309
     fmt: '%.1f'
     source: E31
     status: final
   e31.joint.close_15_far_15.p95:
-    value: 18.8849
+    value: 18.8849309056
     fmt: '%.1f'
     source: E31
     status: final
@@ -2670,12 +2670,12 @@ numbers:
     source: E31
     status: final
   e31.pair.close_30_close_15.mae:
-    value: 7.7437
+    value: 7.7437442875
     fmt: '%.1f'
     source: E31
     status: final
   e31.pair.close_30_close_15.p95:
-    value: 21.1125
+    value: 21.1125048812
     fmt: '%.1f'
     source: E31
     status: final
@@ -2685,12 +2685,12 @@ numbers:
     source: E31
     status: final
   e31.joint.close_30_close_15.mae:
-    value: 7.6323
+    value: 7.6322550245
     fmt: '%.1f'
     source: E31
     status: final
   e31.joint.close_30_close_15.p95:
-    value: 20.5845
+    value: 20.5844653768
     fmt: '%.1f'
     source: E31
     status: final
@@ -2700,12 +2700,12 @@ numbers:
     source: E31
     status: final
   e31.pair.close_90_far_45.mae:
-    value: 13.4023
+    value: 13.4022827073
     fmt: '%.1f'
     source: E31
     status: final
   e31.pair.close_90_far_45.p95:
-    value: 32.0337
+    value: 32.033655871
     fmt: '%.1f'
     source: E31
     status: final
@@ -2715,12 +2715,12 @@ numbers:
     source: E31
     status: final
   e31.joint.close_90_far_45.mae:
-    value: 10.3265
+    value: 10.3265361006
     fmt: '%.1f'
     source: E31
     status: final
   e31.joint.close_90_far_45.p95:
-    value: 29.0893
+    value: 29.0893199717
     fmt: '%.1f'
     source: E31
     status: final
@@ -2730,7 +2730,7 @@ numbers:
     source: E31
     status: final
   e31.gain.joint_over_best_single:
-    value: 0.451
+    value: 0.4510184136
     fmt: '%.1f'
     source: E31
     status: final
@@ -2740,152 +2740,152 @@ numbers:
     source: E29
     status: final
   e28.view.geometry.mae.close.el15:
-    value: 7.4165
+    value: 7.4164837445
     fmt: '%.1f'
     source: E28
     status: final
   e28.view.geometry.bias.close.el15:
-    value: -0.1152
+    value: -0.1152405238
     fmt: '%.1f'
     source: E28
     status: final
   e28.view.geometry.mae.close.el30:
-    value: 8.4038
+    value: 8.4037627968
     fmt: '%.1f'
     source: E28
     status: final
   e28.view.geometry.bias.close.el30:
-    value: -0.2868
+    value: -0.2867558231
     fmt: '%.1f'
     source: E28
     status: final
   e28.view.geometry.mae.close.el45:
-    value: 10.2227
+    value: 10.2227448302
     fmt: '%.1f'
     source: E28
     status: final
   e28.view.geometry.bias.close.el45:
-    value: -4.0309
+    value: -4.0308933201
     fmt: '%.1f'
     source: E28
     status: final
   e28.view.geometry.mae.close.nadir:
-    value: 15.5678
+    value: 15.5678241528
     fmt: '%.1f'
     source: E28
     status: final
   e28.view.geometry.bias.close.nadir:
-    value: -1.6149
+    value: -1.6148635901
     fmt: '%.1f'
     source: E28
     status: final
   e28.view.geometry.mae.far.el15:
-    value: 9.0332
+    value: 9.0332253818
     fmt: '%.1f'
     source: E28
     status: final
   e28.view.geometry.bias.far.el15:
-    value: -0.3687
+    value: -0.3686515427
     fmt: '%.1f'
     source: E28
     status: final
   e28.view.geometry.mae.far.el30:
-    value: 9.7429
+    value: 9.7428988049
     fmt: '%.1f'
     source: E28
     status: final
   e28.view.geometry.bias.far.el30:
-    value: -0.8192
+    value: -0.8191635486
     fmt: '%.1f'
     source: E28
     status: final
   e28.view.geometry.mae.far.el45:
-    value: 11.4532
+    value: 11.4532086297
     fmt: '%.1f'
     source: E28
     status: final
   e28.view.geometry.bias.far.el45:
-    value: -2.7893
+    value: -2.7893322602
     fmt: '%.1f'
     source: E28
     status: final
   e28.view.geometry.mae.far.nadir:
-    value: 17.1599
+    value: 17.159899642
     fmt: '%.1f'
     source: E28
     status: final
   e28.view.geometry.bias.far.nadir:
-    value: -2.1983
+    value: -2.1983024155
     fmt: '%.1f'
     source: E28
     status: final
   e31.best_joint.diff:
-    value: -0.4716
+    value: -0.4716205567
     fmt: '%.1f'
     source: E31
     status: final
   e31.best_joint.diff_lo:
-    value: -2.9586
+    value: -2.9585576601
     fmt: '%.1f'
     source: E31
     status: final
   e31.best_joint.diff_hi:
-    value: 1.7756
+    value: 1.7755888389
     fmt: '%.1f'
     source: E31
     status: final
   e27.full.close.nadir.n8:
-    value: 0.3422
+    value: 0.3422396521
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.el45.n8:
-    value: 0.9179
+    value: 0.9179198414
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.el30.n8:
-    value: 1.3007
+    value: 1.3007372143
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.el15.n8:
-    value: 1.5438
+    value: 1.5438097867
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.nadir.n8:
-    value: 0.0591
+    value: 0.0591136992
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.el45.n8:
-    value: 0.7826
+    value: 0.782606052
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.el30.n8:
-    value: 1.0487
+    value: 1.0486821351
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.el15.n8:
-    value: 1.1887
+    value: 1.1887005257
     fmt: '%.3f'
     source: E27
     status: final
   e29.50.close.15.OB:
-    value: 1.5437
+    value: 1.5437197939
     fmt: '%.3f'
     source: E29
     status: final
   e29.50.close.15.proj:
-    value: 1.3682
+    value: 1.3681774723
     fmt: '%.3f'
     source: E29
     status: final
   e29.50.close.15.occ:
-    value: 1.1282
+    value: 1.1282061496
     fmt: '%.3f'
     source: E29
     status: final
@@ -2900,17 +2900,17 @@ numbers:
     source: E29
     status: final
   e29.50.close.30.OB:
-    value: 1.3423
+    value: 1.3422503668
     fmt: '%.3f'
     source: E29
     status: final
   e29.50.close.30.proj:
-    value: 1.3338
+    value: 1.3338237519
     fmt: '%.3f'
     source: E29
     status: final
   e29.50.close.30.occ:
-    value: 1.0062
+    value: 1.0062242045
     fmt: '%.3f'
     source: E29
     status: final
@@ -2925,17 +2925,17 @@ numbers:
     source: E29
     status: final
   e29.50.close.45.OB:
-    value: 0.9583
+    value: 0.9582660151
     fmt: '%.3f'
     source: E29
     status: final
   e29.50.close.45.proj:
-    value: 1.2671
+    value: 1.2671033253
     fmt: '%.3f'
     source: E29
     status: final
   e29.50.close.45.occ:
-    value: 0.7563
+    value: 0.7562680447
     fmt: '%.3f'
     source: E29
     status: final
@@ -2950,17 +2950,17 @@ numbers:
     source: E29
     status: final
   e29.50.close.60.OB:
-    value: 0.6035
+    value: 0.6034977439
     fmt: '%.3f'
     source: E29
     status: final
   e29.50.close.60.proj:
-    value: 1.1252
+    value: 1.1251687387
     fmt: '%.3f'
     source: E29
     status: final
   e29.50.close.60.occ:
-    value: 0.5364
+    value: 0.5364457683
     fmt: '%.3f'
     source: E29
     status: final
@@ -2975,17 +2975,17 @@ numbers:
     source: E29
     status: final
   e29.50.close.90.OB:
-    value: 0.3279
+    value: 0.3279481532
     fmt: '%.3f'
     source: E29
     status: final
   e29.50.close.90.proj:
-    value: 0.9987
+    value: 0.9987005679
     fmt: '%.3f'
     source: E29
     status: final
   e29.50.close.90.occ:
-    value: 0.3283
+    value: 0.3283479135
     fmt: '%.3f'
     source: E29
     status: final
@@ -3000,17 +3000,17 @@ numbers:
     source: E29
     status: final
   e29.50.far.15.OB:
-    value: 1.2192
+    value: 1.2192418238
     fmt: '%.3f'
     source: E29
     status: final
   e29.50.far.15.proj:
-    value: 1.3285
+    value: 1.3285286577
     fmt: '%.3f'
     source: E29
     status: final
   e29.50.far.15.occ:
-    value: 0.9177
+    value: 0.9176965606
     fmt: '%.3f'
     source: E29
     status: final
@@ -3025,17 +3025,17 @@ numbers:
     source: E29
     status: final
   e29.50.far.30.OB:
-    value: 1.0991
+    value: 1.0990718982
     fmt: '%.3f'
     source: E29
     status: final
   e29.50.far.30.proj:
-    value: 1.3656
+    value: 1.3655981491
     fmt: '%.3f'
     source: E29
     status: final
   e29.50.far.30.occ:
-    value: 0.8047
+    value: 0.8047329863
     fmt: '%.3f'
     source: E29
     status: final
@@ -3050,17 +3050,17 @@ numbers:
     source: E29
     status: final
   e29.50.far.45.OB:
-    value: 0.8236
+    value: 0.8235641389
     fmt: '%.3f'
     source: E29
     status: final
   e29.50.far.45.proj:
-    value: 1.3518
+    value: 1.3518367327
     fmt: '%.3f'
     source: E29
     status: final
   e29.50.far.45.occ:
-    value: 0.6092
+    value: 0.6092059641
     fmt: '%.3f'
     source: E29
     status: final
@@ -3075,17 +3075,17 @@ numbers:
     source: E29
     status: final
   e29.50.far.60.OB:
-    value: 0.5047
+    value: 0.5046535391
     fmt: '%.3f'
     source: E29
     status: final
   e29.50.far.60.proj:
-    value: 1.2066
+    value: 1.2065708305
     fmt: '%.3f'
     source: E29
     status: final
   e29.50.far.60.occ:
-    value: 0.4184
+    value: 0.4183790141
     fmt: '%.3f'
     source: E29
     status: final
@@ -3100,17 +3100,17 @@ numbers:
     source: E29
     status: final
   e29.50.far.90.OB:
-    value: 0.0669
+    value: 0.0669337956
     fmt: '%.3f'
     source: E29
     status: final
   e29.50.far.90.proj:
-    value: 1.1171
+    value: 1.1171363868
     fmt: '%.3f'
     source: E29
     status: final
   e29.50.far.90.occ:
-    value: 0.0599
+    value: 0.0599297401
     fmt: '%.3f'
     source: E29
     status: final
@@ -3125,92 +3125,92 @@ numbers:
     source: E29
     status: final
   e29.oracle.20pct.el45.actual:
-    value: 4.691
+    value: 4.6909569009
     fmt: '%.2f'
     source: E29
     status: final
   e29.oracle.20pct.el45.scenario:
-    value: 4.691
+    value: 4.6909569009
     fmt: '%.2f'
     source: E29
     status: final
   e29.oracle.20pct.el45.meanrates:
-    value: 4.6596
+    value: 4.6596066566
     fmt: '%.2f'
     source: E29
     status: final
   e29.oracle.20pct.el90.actual:
-    value: 2.1235
+    value: 2.1235110178
     fmt: '%.2f'
     source: E29
     status: final
   e29.oracle.20pct.el90.scenario:
-    value: 2.1235
+    value: 2.1235110178
     fmt: '%.2f'
     source: E29
     status: final
   e29.oracle.20pct.el90.meanrates:
-    value: 2.0096
+    value: 2.009569378
     fmt: '%.2f'
     source: E29
     status: final
   e29.oracle.50pct.el45.actual:
-    value: 0.4527
+    value: 0.4526805837
     fmt: '%.2f'
     source: E29
     status: final
   e29.oracle.50pct.el45.scenario:
-    value: 0.4527
+    value: 0.4526805837
     fmt: '%.2f'
     source: E29
     status: final
   e29.oracle.50pct.el45.meanrates:
-    value: 0.4399
+    value: 0.4398826979
     fmt: '%.2f'
     source: E29
     status: final
   e29.oracle.50pct.el90.actual:
-    value: -2.0705
+    value: -2.0704771846
     fmt: '%.2f'
     source: E29
     status: final
   e29.oracle.50pct.el90.scenario:
-    value: -2.0705
+    value: -2.0704771846
     fmt: '%.2f'
     source: E29
     status: final
   e29.oracle.50pct.el90.meanrates:
-    value: -2.2105
+    value: -2.2105263158
     fmt: '%.2f'
     source: E29
     status: final
   e29.oracle.80pct.el45.actual:
-    value: -7.7428
+    value: -7.7427632236
     fmt: '%.2f'
     source: E29
     status: final
   e29.oracle.80pct.el45.scenario:
-    value: -7.7428
+    value: -7.7427632236
     fmt: '%.2f'
     source: E29
     status: final
   e29.oracle.80pct.el45.meanrates:
-    value: -7.7545
+    value: -7.7545327755
     fmt: '%.2f'
     source: E29
     status: final
   e29.oracle.80pct.el90.actual:
-    value: -9.791
+    value: -9.7910126034
     fmt: '%.2f'
     source: E29
     status: final
   e29.oracle.80pct.el90.scenario:
-    value: -9.791
+    value: -9.7910126034
     fmt: '%.2f'
     source: E29
     status: final
   e29.oracle.80pct.el90.meanrates:
-    value: -9.7837
+    value: -9.7836938436
     fmt: '%.2f'
     source: E29
     status: final
@@ -3225,7 +3225,7 @@ numbers:
     source: E28
     status: final
   e28.outrange_pct.linear_nadir:
-    value: 6.1111
+    value: 6.1111111111
     fmt: '%.1f'
     source: E28
     status: final
@@ -3250,17 +3250,17 @@ numbers:
     source: E28
     status: final
   e28.threshold.geometry.early_pct:
-    value: 6.6667
+    value: 6.6666666667
     fmt: '%.1f'
     source: E28
     status: final
   e28.threshold.geometry.late_pct:
-    value: 12.9167
+    value: 12.9166666667
     fmt: '%.1f'
     source: E28
     status: final
   e28.threshold.iso_nadir.early_pct:
-    value: 25.1389
+    value: 25.1388888889
     fmt: '%.1f'
     source: E28
     status: final
@@ -3270,52 +3270,52 @@ numbers:
     source: E28
     status: final
   e28.threshold.linear_nadir.early_pct:
-    value: 30.6944
+    value: 30.6944444444
     fmt: '%.1f'
     source: E28
     status: final
   e28.threshold.linear_nadir.late_pct:
-    value: 6.9444
+    value: 6.9444444444
     fmt: '%.1f'
     source: E28
     status: final
   e28.threshold.logit_nadir.early_pct:
-    value: 25.2778
+    value: 25.2777777778
     fmt: '%.1f'
     source: E28
     status: final
   e28.threshold.logit_nadir.late_pct:
-    value: 3.6111
+    value: 3.6111111111
     fmt: '%.1f'
     source: E28
     status: final
   e28.threshold.multiview.early_pct:
-    value: 6.5278
+    value: 6.5277777778
     fmt: '%.1f'
     source: E28
     status: final
   e28.threshold.multiview.late_pct:
-    value: 14.4444
+    value: 14.4444444444
     fmt: '%.1f'
     source: E28
     status: final
   e28.threshold.sameview.early_pct:
-    value: 6.3889
+    value: 6.3888888889
     fmt: '%.1f'
     source: E28
     status: final
   e28.threshold.sameview.late_pct:
-    value: 13.3333
+    value: 13.3333333333
     fmt: '%.1f'
     source: E28
     status: final
   e28.threshold.trunc_nadir.early_pct:
-    value: 30.6944
+    value: 30.6944444444
     fmt: '%.1f'
     source: E28
     status: final
   e28.threshold.trunc_nadir.late_pct:
-    value: 6.9444
+    value: 6.9444444444
     fmt: '%.1f'
     source: E28
     status: final
@@ -3325,7 +3325,7 @@ numbers:
     source: E28
     status: final
   e28.e20.e20_linear.outrange_pct:
-    value: 68.3333
+    value: 68.3333333333
     fmt: '%.1f'
     source: E28
     status: final
@@ -3340,12 +3340,12 @@ numbers:
     source: E28
     status: final
   e29.opposite.pct:
-    value: 82.3333
+    value: 82.3333333333
     fmt: '%.1f'
     source: E29
     status: final
   e29.bothdev.pct:
-    value: 87.6667
+    value: 87.6666666667
     fmt: '%.1f'
     source: E29
     status: final
@@ -3355,357 +3355,357 @@ numbers:
     source: E29
     status: final
   e18.far2x7.el15:
-    value: 1.2192
+    value: 1.2192418238
     fmt: '%.3f'
     source: E18
     status: final
   e18.far2x7.el30:
-    value: 1.0991
+    value: 1.0990718982
     fmt: '%.3f'
     source: E18
     status: final
   e18.far2x14.el15:
-    value: 0.9928
+    value: 0.9927520954
     fmt: '%.3f'
     source: E18
     status: final
   e27.target.close.el15.n8.lo:
-    value: 1.2294
+    value: 1.2294339054
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.el15.n8.hi:
-    value: 1.4631
+    value: 1.4631174321
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.el15.n8.lo:
-    value: 1.5231
+    value: 1.523098637
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.el15.n8.hi:
-    value: 1.5645
+    value: 1.5645209364
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.el30.n8.lo:
-    value: 0.8597
+    value: 0.8596520811
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.el30.n8.hi:
-    value: 1.0694
+    value: 1.069382024
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.el30.n8.lo:
-    value: 1.2696
+    value: 1.269574578
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.el30.n8.hi:
-    value: 1.3319
+    value: 1.3318998505
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.el15.n14.lo:
-    value: 1.2526
+    value: 1.2526231542
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.el15.n14.hi:
-    value: 1.4737
+    value: 1.473729277
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.el15.n14.lo:
-    value: 1.5003
+    value: 1.5002996361
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.el15.n14.hi:
-    value: 1.562
+    value: 1.5619652189
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.el30.n14.lo:
-    value: 0.8381
+    value: 0.8381458158
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.el30.n14.hi:
-    value: 1.0455
+    value: 1.0454840131
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.el30.n14.lo:
-    value: 1.1833
+    value: 1.1832825799
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.el30.n14.hi:
-    value: 1.2416
+    value: 1.2415599687
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.el15.n20.lo:
-    value: 1.2531
+    value: 1.253065967
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.el15.n20.hi:
-    value: 1.474
+    value: 1.4739997433
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.el15.n20.lo:
-    value: 1.5177
+    value: 1.5177074463
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.el15.n20.hi:
-    value: 1.5833
+    value: 1.5832518969
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.el30.n20.lo:
-    value: 0.8381
+    value: 0.8381458158
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.el30.n20.hi:
-    value: 1.0455
+    value: 1.0454840131
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.el30.n20.lo:
-    value: 1.2555
+    value: 1.2555211075
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.el30.n20.hi:
-    value: 1.3081
+    value: 1.3080722661
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.el15.n80.lo:
-    value: 1.2531
+    value: 1.253065967
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.el15.n80.hi:
-    value: 1.474
+    value: 1.4739997433
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.el15.n80.lo:
-    value: 1.6869
+    value: 1.6868517046
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.el15.n80.hi:
-    value: 1.7421
+    value: 1.7421494746
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.el30.n80.lo:
-    value: 0.8381
+    value: 0.8381458158
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.close.el30.n80.hi:
-    value: 1.0455
+    value: 1.0454840131
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.el30.n80.lo:
-    value: 1.1566
+    value: 1.1566236025
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.close.el30.n80.hi:
-    value: 1.1978
+    value: 1.1977737884
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.el15.n8.lo:
-    value: 0.425
+    value: 0.4249598523
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.el15.n8.hi:
-    value: 0.6476
+    value: 0.6475515047
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.el15.n8.lo:
-    value: 1.1686
+    value: 1.168571045
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.el15.n8.hi:
-    value: 1.2088
+    value: 1.2088300065
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.el30.n8.lo:
-    value: 0.2171
+    value: 0.2171409346
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.el30.n8.hi:
-    value: 0.333
+    value: 0.3329624204
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.el30.n8.lo:
-    value: 1.0275
+    value: 1.027482151
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.el30.n8.hi:
-    value: 1.0699
+    value: 1.0698821193
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.el15.n14.lo:
-    value: 0.1434
+    value: 0.1434212054
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.el15.n14.hi:
-    value: 0.2856
+    value: 0.2856403789
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.el15.n14.lo:
-    value: 0.9757
+    value: 0.9757058752
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.el15.n14.hi:
-    value: 1.019
+    value: 1.0190492159
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.el30.n14.lo:
-    value: 0.1142
+    value: 0.1141761561
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.el30.n14.hi:
-    value: 0.214
+    value: 0.2139619034
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.el30.n14.lo:
-    value: 0.7925
+    value: 0.7924851821
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.el30.n14.hi:
-    value: 0.8445
+    value: 0.8444548258
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.el15.n20.lo:
-    value: 0.0535
+    value: 0.053491584
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.el15.n20.hi:
-    value: 0.1774
+    value: 0.1773832467
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.el15.n20.lo:
-    value: 0.8563
+    value: 0.8563463348
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.el15.n20.hi:
-    value: 0.9067
+    value: 0.9066804654
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.el30.n20.lo:
-    value: 0.1138
+    value: 0.1138173502
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.el30.n20.hi:
-    value: 0.2105
+    value: 0.2104853446
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.el30.n20.lo:
-    value: 0.6754
+    value: 0.6754110426
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.el30.n20.hi:
-    value: 0.7177
+    value: 0.7176571642
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.el15.n80.lo:
-    value: 0.049
+    value: 0.0489715931
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.el15.n80.hi:
-    value: 0.1717
+    value: 0.171725907
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.el15.n80.lo:
-    value: 0.1186
+    value: 0.1186332876
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.el15.n80.hi:
-    value: 0.1379
+    value: 0.1378910235
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.el30.n80.lo:
-    value: 0.1139
+    value: 0.1138519516
     fmt: '%.3f'
     source: E27
     status: final
   e27.target.far.el30.n80.hi:
-    value: 0.2105
+    value: 0.2105425254
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.el30.n80.lo:
-    value: 0.161
+    value: 0.1609642679
     fmt: '%.3f'
     source: E27
     status: final
   e27.full.far.el30.n80.hi:
-    value: 0.1724
+    value: 0.1723866088
     fmt: '%.3f'
     source: E27
     status: final
   e27.far.target.low:
-    value: 0.1088
+    value: 0.1088275553
     fmt: '%.3f'
     source: E27
     status: final
   e27.far.target.high:
-    value: 0.2145
+    value: 0.2145307922
     fmt: '%.3f'
     source: E27
     status: final
   e28.stage.t12.s20:
-    value: 0.2857
+    value: 0.2857142857
     fmt: '%.3f'
     source: E28
     status: final
   e28.stage.t12.s50:
-    value: 0.7143
+    value: 0.7142857143
     fmt: '%.3f'
     source: E28
     status: final
@@ -3730,162 +3730,162 @@ numbers:
     source: E28
     status: final
   e28.stage.t18.s20:
-    value: 0.1818
+    value: 0.1818181818
     fmt: '%.3f'
     source: E28
     status: final
   e28.stage.t18.s50:
-    value: 0.4545
+    value: 0.4545454545
     fmt: '%.3f'
     source: E28
     status: final
   e28.stage.t18.s80:
-    value: 0.7273
+    value: 0.7272727273
     fmt: '%.3f'
     source: E28
     status: final
   e27.pair.far.target.n20.mean:
-    value: -0.0467
+    value: -0.0467139321
     fmt: '%.3f'
     source: E27
     status: final
   e27.pair.far.target.n20.lo:
-    value: -0.106
+    value: -0.1060027397
     fmt: '%.3f'
     source: E27
     status: final
   e27.pair.far.target.n20.hi:
-    value: 0.0086
+    value: 0.0086488877
     fmt: '%.3f'
     source: E27
     status: final
   e27.pair.far.target.n28.mean:
-    value: -0.0534
+    value: -0.0533696831
     fmt: '%.3f'
     source: E27
     status: final
   e27.pair.far.target.n28.lo:
-    value: -0.1092
+    value: -0.1092073935
     fmt: '%.3f'
     source: E27
     status: final
   e27.pair.far.target.n28.hi:
-    value: -0.0018
+    value: -0.00181007
     fmt: '%.3f'
     source: E27
     status: final
   e27.pair.far.target.n80.mean:
-    value: -0.0518
+    value: -0.0518484884
     fmt: '%.3f'
     source: E27
     status: final
   e27.pair.far.target.n80.lo:
-    value: -0.1084
+    value: -0.1084340685
     fmt: '%.3f'
     source: E27
     status: final
   e27.pair.far.target.n80.hi:
-    value: 0.0004
+    value: 0.0004000343
     fmt: '%.3f'
     source: E27
     status: final
   e33.mae.V_only:
-    value: 14.2615
+    value: 14.2614517413
     fmt: '%.1f'
     source: E33
     status: final
   e33.val_mae.V_only:
-    value: 14.457
+    value: 14.4570371029
     fmt: '%.1f'
     source: E33
     status: final
   e33.mae.V_plus_camera:
-    value: 14.0657
+    value: 14.0657359071
     fmt: '%.1f'
     source: E33
     status: final
   e33.val_mae.V_plus_camera:
-    value: 14.3243
+    value: 14.3243191338
     fmt: '%.1f'
     source: E33
     status: final
   e33.mae.V_plus_elevation:
-    value: 11.7561
+    value: 11.7560949187
     fmt: '%.1f'
     source: E33
     status: final
   e33.val_mae.V_plus_elevation:
-    value: 12.6941
+    value: 12.6941369737
     fmt: '%.1f'
     source: E33
     status: final
   e33.mae.metadata_additive:
-    value: 11.3536
+    value: 11.3535583186
     fmt: '%.1f'
     source: E33
     status: final
   e33.val_mae.metadata_additive:
-    value: 12.4511
+    value: 12.451060765
     fmt: '%.1f'
     source: E33
     status: final
   e33.mae.continuous_interactions:
-    value: 11.125
+    value: 11.1250059978
     fmt: '%.1f'
     source: E33
     status: final
   e33.val_mae.continuous_interactions:
-    value: 12.2868
+    value: 12.2868284457
     fmt: '%.1f'
     source: E33
     status: final
   e33.mae.categorical_full:
-    value: 11.0659
+    value: 11.0659035264
     fmt: '%.1f'
     source: E33
     status: final
   e33.val_mae.categorical_full:
-    value: 12.2689
+    value: 12.2688560318
     fmt: '%.1f'
     source: E33
     status: final
   e33.mae.sameview:
-    value: 11.0659
+    value: 11.0659035264
     fmt: '%.1f'
     source: E33
     status: final
   e33.val_mae.sameview:
-    value: 12.2689
+    value: 12.2688560318
     fmt: '%.1f'
     source: E33
     status: final
   e33.geo_minus_V.diff:
-    value: -3.1364
+    value: -3.1364457435
     fmt: '%.2f'
     source: E33
     status: final
   e33.geo_minus_V.lo:
-    value: -3.7911
+    value: -3.7910960248
     fmt: '%.2f'
     source: E33
     status: final
   e33.geo_minus_V.hi:
-    value: -2.398
+    value: -2.3980258509
     fmt: '%.2f'
     source: E33
     status: final
   e33.geo_minus_sameview.diff:
-    value: 0.0591
+    value: 0.0591024715
     fmt: '%.2f'
     source: E33
     status: final
   e33.geo_minus_sameview.lo:
-    value: 0.0122
+    value: 0.0122490092
     fmt: '%.2f'
     source: E33
     status: final
   e33.geo_minus_sameview.hi:
-    value: 0.1048
+    value: 0.1048150017
     fmt: '%.2f'
     source: E33
     status: final
@@ -3905,7 +3905,7 @@ numbers:
     source: E33
     status: final
   e31.best_joint.point_diff:
-    value: -0.451
+    value: -0.4510184136
     fmt: '%.2f'
     source: E31
     status: final
@@ -3915,7 +3915,7 @@ numbers:
     source: E33
     status: final
   e33.max_pred_diff.geometry:
-    value: 0.0278
+    value: 0.027768825
     fmt: '%.3f'
     source: E33
     status: final
@@ -3925,62 +3925,62 @@ numbers:
     source: E33
     status: final
   e27.pair.far.target.n8.mean:
-    value: 0.2612
+    value: 0.2612040011
     fmt: '%.3f'
     source: E27
     status: final
   e27.pair.far.target.n8.lo:
-    value: 0.1684
+    value: 0.1684243138
     fmt: '%.3f'
     source: E27
     status: final
   e27.pair.far.target.n8.hi:
-    value: 0.3585
+    value: 0.3585236694
     fmt: '%.3f'
     source: E27
     status: final
   e27.pair.far.target.n14.mean:
-    value: 0.0505
+    value: 0.0504617624
     fmt: '%.3f'
     source: E27
     status: final
   e27.pair.far.target.n14.lo:
-    value: -0.0308
+    value: -0.0307552036
     fmt: '%.3f'
     source: E27
     status: final
   e27.pair.far.target.n14.hi:
-    value: 0.1347
+    value: 0.1347462217
     fmt: '%.3f'
     source: E27
     status: final
   e27.pair.far.target.n40.mean:
-    value: -0.0519
+    value: -0.0519140132
     fmt: '%.3f'
     source: E27
     status: final
   e27.pair.far.target.n40.lo:
-    value: -0.1084
+    value: -0.1084440765
     fmt: '%.3f'
     source: E27
     status: final
   e27.pair.far.target.n40.hi:
-    value: 0.0003
+    value: 0.0002935862
     fmt: '%.3f'
     source: E27
     status: final
   e27.pair.far.target.n56.mean:
-    value: -0.0518
+    value: -0.0518484884
     fmt: '%.3f'
     source: E27
     status: final
   e27.pair.far.target.n56.lo:
-    value: -0.1084
+    value: -0.1084340685
     fmt: '%.3f'
     source: E27
     status: final
   e27.pair.far.target.n56.hi:
-    value: 0.0004
+    value: 0.0004000343
     fmt: '%.3f'
     source: E27
     status: final
@@ -4105,1507 +4105,1507 @@ numbers:
     source: E28
     status: final
   e32.small_small.trunc_nadir.mae:
-    value: 17.9093
+    value: 17.9093383213
     fmt: '%.1f'
     source: E32
     status: final
   e32.small_small.trunc_nadir.bias:
-    value: 10.4353
+    value: 10.4353110531
     fmt: '%.1f'
     source: E32
     status: final
   e32.small_small.trunc_nadir.p95:
-    value: 32.9068
+    value: 32.9067580448
     fmt: '%.1f'
     source: E32
     status: final
   e32.small_small.multiview.mae:
-    value: 14.2615
+    value: 14.2614517413
     fmt: '%.1f'
     source: E32
     status: final
   e32.small_small.multiview.bias:
-    value: -1.1341
+    value: -1.1340915131
     fmt: '%.1f'
     source: E32
     status: final
   e32.small_small.multiview.p95:
-    value: 37.9959
+    value: 37.9959250745
     fmt: '%.1f'
     source: E32
     status: final
   e32.small_small.geometry.mae:
-    value: 11.125
+    value: 11.1250059978
     fmt: '%.1f'
     source: E32
     status: final
   e32.small_small.geometry.bias:
-    value: -1.5279
+    value: -1.527900378
     fmt: '%.1f'
     source: E32
     status: final
   e32.small_small.geometry.p95:
-    value: 29.205
+    value: 29.2049577351
     fmt: '%.1f'
     source: E32
     status: final
   e32.small_small.sameview.mae:
-    value: 11.0659
+    value: 11.0659035264
     fmt: '%.1f'
     source: E32
     status: final
   e32.small_small.sameview.bias:
-    value: -1.5302
+    value: -1.5302161954
     fmt: '%.1f'
     source: E32
     status: final
   e32.small_small.sameview.p95:
-    value: 28.904
+    value: 28.9039981785
     fmt: '%.1f'
     source: E32
     status: final
   e32.small_large.trunc_nadir.mae:
-    value: 18.0868
+    value: 18.0867573447
     fmt: '%.1f'
     source: E32
     status: final
   e32.small_large.trunc_nadir.bias:
-    value: 3.3673
+    value: 3.3673471066
     fmt: '%.1f'
     source: E32
     status: final
   e32.small_large.trunc_nadir.p95:
-    value: 37.2148
+    value: 37.214793233
     fmt: '%.1f'
     source: E32
     status: final
   e32.small_large.multiview.mae:
-    value: 18.4168
+    value: 18.4168189222
     fmt: '%.1f'
     source: E32
     status: final
   e32.small_large.multiview.bias:
-    value: -8.9468
+    value: -8.9468257141
     fmt: '%.1f'
     source: E32
     status: final
   e32.small_large.multiview.p95:
-    value: 47.1162
+    value: 47.1161718801
     fmt: '%.1f'
     source: E32
     status: final
   e32.small_large.geometry.mae:
-    value: 18.4509
+    value: 18.4509290328
     fmt: '%.1f'
     source: E32
     status: final
   e32.small_large.geometry.bias:
-    value: -11.583
+    value: -11.5830016715
     fmt: '%.1f'
     source: E32
     status: final
   e32.small_large.geometry.p95:
-    value: 51.3868
+    value: 51.3868078321
     fmt: '%.1f'
     source: E32
     status: final
   e32.small_large.sameview.mae:
-    value: 18.5544
+    value: 18.554404368
     fmt: '%.1f'
     source: E32
     status: final
   e32.small_large.sameview.bias:
-    value: -11.7181
+    value: -11.7181164772
     fmt: '%.1f'
     source: E32
     status: final
   e32.small_large.sameview.p95:
-    value: 51.5171
+    value: 51.5170750361
     fmt: '%.1f'
     source: E32
     status: final
   e32.large_small.trunc_nadir.mae:
-    value: 17.6185
+    value: 17.6185146452
     fmt: '%.1f'
     source: E32
     status: final
   e32.large_small.trunc_nadir.bias:
-    value: 9.8613
+    value: 9.8613106427
     fmt: '%.1f'
     source: E32
     status: final
   e32.large_small.trunc_nadir.p95:
-    value: 32.9763
+    value: 32.9763173053
     fmt: '%.1f'
     source: E32
     status: final
   e32.large_small.multiview.mae:
-    value: 16.2731
+    value: 16.2731001897
     fmt: '%.1f'
     source: E32
     status: final
   e32.large_small.multiview.bias:
-    value: 4.9996
+    value: 4.9995552822
     fmt: '%.1f'
     source: E32
     status: final
   e32.large_small.multiview.p95:
-    value: 31.6084
+    value: 31.6084094568
     fmt: '%.1f'
     source: E32
     status: final
   e32.large_small.geometry.mae:
-    value: 16.0194
+    value: 16.0193795317
     fmt: '%.1f'
     source: E32
     status: final
   e32.large_small.geometry.bias:
-    value: 6.9649
+    value: 6.9649135244
     fmt: '%.1f'
     source: E32
     status: final
   e32.large_small.geometry.p95:
-    value: 33.9996
+    value: 33.9996475643
     fmt: '%.1f'
     source: E32
     status: final
   e32.large_small.sameview.mae:
-    value: 15.7008
+    value: 15.7008143783
     fmt: '%.1f'
     source: E32
     status: final
   e32.large_small.sameview.bias:
-    value: 6.6859
+    value: 6.6859181503
     fmt: '%.1f'
     source: E32
     status: final
   e32.large_small.sameview.p95:
-    value: 35.4026
+    value: 35.4026483445
     fmt: '%.1f'
     source: E32
     status: final
   e32.large_large.trunc_nadir.mae:
-    value: 17.85
+    value: 17.8499778102
     fmt: '%.1f'
     source: E32
     status: final
   e32.large_large.trunc_nadir.bias:
-    value: 3.1622
+    value: 3.1621691685
     fmt: '%.1f'
     source: E32
     status: final
   e32.large_large.trunc_nadir.p95:
-    value: 35.439
+    value: 35.4390024307
     fmt: '%.1f'
     source: E32
     status: final
   e32.large_large.multiview.mae:
-    value: 18.151
+    value: 18.1509675786
     fmt: '%.1f'
     source: E32
     status: final
   e32.large_large.multiview.bias:
-    value: -1.1956
+    value: -1.195552682
     fmt: '%.1f'
     source: E32
     status: final
   e32.large_large.multiview.p95:
-    value: 37.9509
+    value: 37.9508813671
     fmt: '%.1f'
     source: E32
     status: final
   e32.large_large.geometry.mae:
-    value: 15.5461
+    value: 15.5460992457
     fmt: '%.1f'
     source: E32
     status: final
   e32.large_large.geometry.bias:
-    value: -1.8765
+    value: -1.8765111591
     fmt: '%.1f'
     source: E32
     status: final
   e32.large_large.geometry.p95:
-    value: 35.3396
+    value: 35.339561843
     fmt: '%.1f'
     source: E32
     status: final
   e32.large_large.sameview.mae:
-    value: 15.0508
+    value: 15.0508059277
     fmt: '%.1f'
     source: E32
     status: final
   e32.large_large.sameview.bias:
-    value: -1.8712
+    value: -1.8711896384
     fmt: '%.1f'
     source: E32
     status: final
   e32.large_large.sameview.p95:
-    value: 34.9721
+    value: 34.972081414
     fmt: '%.1f'
     source: E32
     status: final
   e32.geo_minus_trunc_nadir.small_small.diff:
-    value: -6.7843
+    value: -6.7843323234
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_trunc_nadir.small_small.lo:
-    value: -8.4068
+    value: -8.4068124193
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_trunc_nadir.small_small.hi:
-    value: -4.9704
+    value: -4.9703785342
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_multiview.small_small.diff:
-    value: -3.1364
+    value: -3.1364457435
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_multiview.small_small.lo:
-    value: -3.7911
+    value: -3.7910960248
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_multiview.small_small.hi:
-    value: -2.398
+    value: -2.3980258509
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_sameview.small_small.diff:
-    value: 0.0591
+    value: 0.0591024715
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_sameview.small_small.lo:
-    value: 0.0122
+    value: 0.0122490092
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_sameview.small_small.hi:
-    value: 0.1048
+    value: 0.1048150017
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_trunc_nadir.small_large.diff:
-    value: 0.3642
+    value: 0.3641716881
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_trunc_nadir.small_large.lo:
-    value: -1.1109
+    value: -1.1109012678
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_trunc_nadir.small_large.hi:
-    value: 1.9002
+    value: 1.9002213986
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_multiview.small_large.diff:
-    value: 0.0341
+    value: 0.0341101106
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_multiview.small_large.lo:
-    value: -0.5638
+    value: -0.5637641674
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_multiview.small_large.hi:
-    value: 0.6939
+    value: 0.6938968207
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_sameview.small_large.diff:
-    value: -0.1035
+    value: -0.1034753352
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_sameview.small_large.lo:
-    value: -0.1477
+    value: -0.1476955064
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_sameview.small_large.hi:
-    value: -0.0582
+    value: -0.0582453359
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_trunc_nadir.large_small.diff:
-    value: -1.5991
+    value: -1.5991351135
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_trunc_nadir.large_small.lo:
-    value: -1.9478
+    value: -1.9477653961
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_trunc_nadir.large_small.hi:
-    value: -1.2407
+    value: -1.2407418471
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_multiview.large_small.diff:
-    value: -0.2537
+    value: -0.253720658
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_multiview.large_small.lo:
-    value: -0.7942
+    value: -0.7941670911
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_multiview.large_small.hi:
-    value: 0.2896
+    value: 0.2895558546
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_sameview.large_small.diff:
-    value: 0.3186
+    value: 0.3185651534
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_sameview.large_small.lo:
-    value: 0.1397
+    value: 0.139655014
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_sameview.large_small.hi:
-    value: 0.4819
+    value: 0.481949286
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_trunc_nadir.large_large.diff:
-    value: -2.3039
+    value: -2.3038785645
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_trunc_nadir.large_large.lo:
-    value: -3.1225
+    value: -3.1225115093
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_trunc_nadir.large_large.hi:
-    value: -1.4955
+    value: -1.495511062
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_multiview.large_large.diff:
-    value: -2.6049
+    value: -2.6048683329
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_multiview.large_large.lo:
-    value: -3.1655
+    value: -3.165533265
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_multiview.large_large.hi:
-    value: -2.044
+    value: -2.0439633453
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_sameview.large_large.diff:
-    value: 0.4953
+    value: 0.495293318
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_sameview.large_large.lo:
-    value: 0.305
+    value: 0.3050036126
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_sameview.large_large.hi:
-    value: 0.6733
+    value: 0.6733092488
     fmt: '%.2f'
     source: E32
     status: final
   e32.small_minus_large_train.small.trunc_nadir.diff:
-    value: 0.2908
+    value: 0.2908236761
     fmt: '%.2f'
     source: E32
     status: final
   e32.small_minus_large_train.small.trunc_nadir.lo:
-    value: 0.1456
+    value: 0.1456351263
     fmt: '%.2f'
     source: E32
     status: final
   e32.small_minus_large_train.small.trunc_nadir.hi:
-    value: 0.4246
+    value: 0.4245886075
     fmt: '%.2f'
     source: E32
     status: final
   e32.small_minus_large_train.small.multiview.diff:
-    value: -2.0116
+    value: -2.0116484484
     fmt: '%.2f'
     source: E32
     status: final
   e32.small_minus_large_train.small.multiview.lo:
-    value: -2.4108
+    value: -2.4108461813
     fmt: '%.2f'
     source: E32
     status: final
   e32.small_minus_large_train.small.multiview.hi:
-    value: -1.5812
+    value: -1.5811636063
     fmt: '%.2f'
     source: E32
     status: final
   e32.small_minus_large_train.small.geometry.diff:
-    value: -4.8944
+    value: -4.8943735338
     fmt: '%.2f'
     source: E32
     status: final
   e32.small_minus_large_train.small.geometry.lo:
-    value: -6.0839
+    value: -6.0838683371
     fmt: '%.2f'
     source: E32
     status: final
   e32.small_minus_large_train.small.geometry.hi:
-    value: -3.5194
+    value: -3.5193655098
     fmt: '%.2f'
     source: E32
     status: final
   e32.small_minus_large_train.small.sameview.diff:
-    value: -4.6349
+    value: -4.6349108519
     fmt: '%.2f'
     source: E32
     status: final
   e32.small_minus_large_train.small.sameview.lo:
-    value: -5.7551
+    value: -5.7550897837
     fmt: '%.2f'
     source: E32
     status: final
   e32.small_minus_large_train.small.sameview.hi:
-    value: -3.3863
+    value: -3.3863059075
     fmt: '%.2f'
     source: E32
     status: final
   e32.small_minus_large_train.large.trunc_nadir.diff:
-    value: 0.2368
+    value: 0.2367795344
     fmt: '%.2f'
     source: E32
     status: final
   e32.small_minus_large_train.large.trunc_nadir.lo:
-    value: 0.1162
+    value: 0.1161996107
     fmt: '%.2f'
     source: E32
     status: final
   e32.small_minus_large_train.large.trunc_nadir.hi:
-    value: 0.3517
+    value: 0.3517338195
     fmt: '%.2f'
     source: E32
     status: final
   e32.small_minus_large_train.large.multiview.diff:
-    value: 0.2659
+    value: 0.2658513436
     fmt: '%.2f'
     source: E32
     status: final
   e32.small_minus_large_train.large.multiview.lo:
-    value: -0.2646
+    value: -0.2645503816
     fmt: '%.2f'
     source: E32
     status: final
   e32.small_minus_large_train.large.multiview.hi:
-    value: 0.7703
+    value: 0.7703319119
     fmt: '%.2f'
     source: E32
     status: final
   e32.small_minus_large_train.large.geometry.diff:
-    value: 2.9048
+    value: 2.9048297871
     fmt: '%.2f'
     source: E32
     status: final
   e32.small_minus_large_train.large.geometry.lo:
-    value: 2.0877
+    value: 2.087678987
     fmt: '%.2f'
     source: E32
     status: final
   e32.small_minus_large_train.large.geometry.hi:
-    value: 3.6747
+    value: 3.6747005385
     fmt: '%.2f'
     source: E32
     status: final
   e32.small_minus_large_train.large.sameview.diff:
-    value: 3.5036
+    value: 3.5035984403
     fmt: '%.2f'
     source: E32
     status: final
   e32.small_minus_large_train.large.sameview.lo:
-    value: 2.6469
+    value: 2.6468887928
     fmt: '%.2f'
     source: E32
     status: final
   e32.small_minus_large_train.large.sameview.hi:
-    value: 4.2663
+    value: 4.266330386
     fmt: '%.2f'
     source: E32
     status: final
   e32.diag.large.20pct.close.el15.full_OB:
-    value: 1.6492
+    value: 1.6491778673
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.close.el15.target_OB:
-    value: 1.4306
+    value: 1.4306195391
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.close.el15.full_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.close.el15.target_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.close.el30.full_OB:
-    value: 0.9529
+    value: 0.9528906679
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.close.el30.target_OB:
-    value: 0.9967
+    value: 0.9967350924
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.close.el30.full_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.close.el30.target_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.close.el45.full_OB:
-    value: 0.601
+    value: 0.6010070426
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.close.el45.target_OB:
-    value: 0.6073
+    value: 0.6072734071
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.close.el45.full_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.close.el45.target_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.close.el90.full_OB:
-    value: 0.3656
+    value: 0.3655762732
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.close.el90.target_OB:
-    value: 0.3185
+    value: 0.3185042221
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.close.el90.full_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.close.el90.target_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.far.el15.full_OB:
-    value: 0.0916
+    value: 0.0915792511
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.far.el15.target_OB:
-    value: 0.1181
+    value: 0.1180719063
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.far.el15.full_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.far.el15.target_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.far.el30.full_OB:
-    value: 0.0791
+    value: 0.0790953916
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.far.el30.target_OB:
-    value: 0.0882
+    value: 0.0881741339
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.far.el30.full_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.far.el30.target_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.far.el45.full_OB:
-    value: 0.0821
+    value: 0.0821298838
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.far.el45.target_OB:
-    value: 0.0791
+    value: 0.0791108485
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.far.el45.full_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.far.el45.target_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.far.el90.full_OB:
-    value: 0.1139
+    value: 0.1138916064
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.far.el90.target_OB:
-    value: 0.1029
+    value: 0.10290153
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.far.el90.full_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.20pct.far.el90.target_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.close.el15.full_OB:
-    value: 1.6017
+    value: 1.6016952886
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.close.el15.target_OB:
-    value: 1.3295
+    value: 1.3294839747
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.close.el15.full_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.close.el15.target_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.close.el30.full_OB:
-    value: 1.1713
+    value: 1.1712847415
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.close.el30.target_OB:
-    value: 0.9926
+    value: 0.992554931
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.close.el30.full_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.close.el30.target_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.close.el45.full_OB:
-    value: 0.7588
+    value: 0.7588240594
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.close.el45.target_OB:
-    value: 0.7099
+    value: 0.7099167928
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.close.el45.full_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.close.el45.target_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.close.el90.full_OB:
-    value: 0.5718
+    value: 0.5718148135
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.close.el90.target_OB:
-    value: 0.5291
+    value: 0.529111482
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.close.el90.full_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.close.el90.target_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.far.el15.full_OB:
-    value: 0.3413
+    value: 0.3413055008
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.far.el15.target_OB:
-    value: 0.3213
+    value: 0.3213125832
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.far.el15.full_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.far.el15.target_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.far.el30.full_OB:
-    value: 0.3478
+    value: 0.3477856773
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.far.el30.target_OB:
-    value: 0.3112
+    value: 0.3112454536
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.far.el30.full_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.far.el30.target_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.far.el45.full_OB:
-    value: 0.3381
+    value: 0.3380532761
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.far.el45.target_OB:
-    value: 0.3059
+    value: 0.3059479472
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.far.el45.full_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.far.el45.target_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.far.el90.full_OB:
-    value: 0.3477
+    value: 0.3476917474
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.far.el90.target_OB:
-    value: 0.3202
+    value: 0.3201900211
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.far.el90.full_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.50pct.far.el90.target_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.close.el15.full_OB:
-    value: 1.4845
+    value: 1.4845253849
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.close.el15.target_OB:
-    value: 1.2767
+    value: 1.2767226532
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.close.el15.full_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.close.el15.target_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.close.el30.full_OB:
-    value: 1.2568
+    value: 1.2568052032
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.close.el30.target_OB:
-    value: 1.0766
+    value: 1.0766177092
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.close.el30.full_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.close.el30.target_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.close.el45.full_OB:
-    value: 0.9331
+    value: 0.9330805191
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.close.el45.target_OB:
-    value: 0.8846
+    value: 0.8845973097
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.close.el45.full_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.close.el45.target_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.close.el90.full_OB:
-    value: 0.7285
+    value: 0.728513007
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.close.el90.target_OB:
-    value: 0.6949
+    value: 0.6949438202
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.close.el90.full_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.close.el90.target_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.far.el15.full_OB:
-    value: 0.416
+    value: 0.4159652169
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.far.el15.target_OB:
-    value: 0.3312
+    value: 0.3311705087
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.far.el15.full_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.far.el15.target_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.far.el30.full_OB:
-    value: 0.4502
+    value: 0.4501710131
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.far.el30.target_OB:
-    value: 0.4236
+    value: 0.4236411311
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.far.el30.full_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.far.el30.target_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.far.el45.full_OB:
-    value: 0.5013
+    value: 0.5012581922
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.far.el45.target_OB:
-    value: 0.4819
+    value: 0.4818960167
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.far.el45.full_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.far.el45.target_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.far.el90.full_OB:
-    value: 0.5275
+    value: 0.5274636983
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.far.el90.target_OB:
-    value: 0.5027
+    value: 0.5027046015
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.far.el90.full_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.large.80pct.far.el90.target_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.close.el15.full_OB:
-    value: 1.2657
+    value: 1.2656883802
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.close.el15.target_OB:
-    value: 1.3464
+    value: 1.3463762294
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.close.el15.full_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.close.el15.target_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.close.el30.full_OB:
-    value: 1.0892
+    value: 1.0892304634
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.close.el30.target_OB:
-    value: 1.1291
+    value: 1.1290503813
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.close.el30.full_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.close.el30.target_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.close.el45.full_OB:
-    value: 0.7992
+    value: 0.7991848166
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.close.el45.target_OB:
-    value: 0.6376
+    value: 0.6375951345
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.close.el45.full_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.close.el45.target_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.close.el90.full_OB:
-    value: 0.3208
+    value: 0.3207873851
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.close.el90.target_OB:
-    value: 0.3185
+    value: 0.3184562177
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.close.el90.full_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.close.el90.target_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.far.el15.full_OB:
-    value: 0.9836
+    value: 0.9835745271
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.far.el15.target_OB:
-    value: 0.7453
+    value: 0.7452500825
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.far.el15.full_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.far.el15.target_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.far.el30.full_OB:
-    value: 0.8432
+    value: 0.8431910973
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.far.el30.target_OB:
-    value: 0.7129
+    value: 0.7129216135
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.far.el30.full_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.far.el30.target_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.far.el45.full_OB:
-    value: 0.6718
+    value: 0.6717586291
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.far.el45.target_OB:
-    value: 0.2731
+    value: 0.2731171616
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.far.el45.full_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.far.el45.target_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.far.el90.full_OB:
-    value: 0.1325
+    value: 0.1325306297
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.far.el90.target_OB:
-    value: 0.1029
+    value: 0.1028781989
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.far.el90.full_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.20pct.far.el90.target_T_count:
-    value: 0.2225
+    value: 0.2225108225
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.close.el15.full_OB:
-    value: 1.5166
+    value: 1.5166412515
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.close.el15.target_OB:
-    value: 1.3092
+    value: 1.3091800947
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.close.el15.full_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.close.el15.target_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.close.el30.full_OB:
-    value: 1.3211
+    value: 1.3210692373
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.close.el30.target_OB:
-    value: 1.064
+    value: 1.0639847188
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.close.el30.full_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.close.el30.target_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.close.el45.full_OB:
-    value: 0.9871
+    value: 0.9871268265
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.close.el45.target_OB:
-    value: 0.7183
+    value: 0.7183159954
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.close.el45.full_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.close.el45.target_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.close.el90.full_OB:
-    value: 0.5096
+    value: 0.5096330671
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.close.el90.target_OB:
-    value: 0.5286
+    value: 0.5285822572
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.close.el90.full_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.close.el90.target_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.far.el15.full_OB:
-    value: 1.263
+    value: 1.2630328232
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.far.el15.target_OB:
-    value: 0.7712
+    value: 0.7712386766
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.far.el15.full_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.far.el15.target_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.far.el30.full_OB:
-    value: 1.1168
+    value: 1.1167670405
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.far.el30.target_OB:
-    value: 0.6784
+    value: 0.6783929288
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.far.el30.full_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.far.el30.target_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.far.el45.full_OB:
-    value: 0.8921
+    value: 0.8920710428
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.far.el45.target_OB:
-    value: 0.3982
+    value: 0.3982279581
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.far.el45.full_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.far.el45.target_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.far.el90.full_OB:
-    value: 0.3613
+    value: 0.3613273048
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.far.el90.target_OB:
-    value: 0.3195
+    value: 0.3195344606
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.far.el90.full_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.50pct.far.el90.target_T_count:
-    value: 0.5563
+    value: 0.5562770563
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.close.el15.full_OB:
-    value: 1.5015
+    value: 1.5014612727
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.close.el15.target_OB:
-    value: 1.2483
+    value: 1.2482754664
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.close.el15.full_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.close.el15.target_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.close.el30.full_OB:
-    value: 1.3984
+    value: 1.3983897569
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.close.el30.target_OB:
-    value: 1.1205
+    value: 1.1204973183
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.close.el30.full_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.close.el30.target_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.close.el45.full_OB:
-    value: 1.1668
+    value: 1.1667957748
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.close.el45.target_OB:
-    value: 0.8929
+    value: 0.8929097527
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.close.el45.full_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.close.el45.target_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.close.el90.full_OB:
-    value: 0.7018
+    value: 0.7018079473
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.close.el90.target_OB:
-    value: 0.6945
+    value: 0.6944503308
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.close.el90.full_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.close.el90.target_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.far.el15.full_OB:
-    value: 1.2121
+    value: 1.2121499594
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.far.el15.target_OB:
-    value: 0.6681
+    value: 0.668126176
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.far.el15.full_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.far.el15.target_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.far.el30.full_OB:
-    value: 1.1382
+    value: 1.1381558409
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.far.el30.target_OB:
-    value: 0.6888
+    value: 0.688827139
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.far.el30.full_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.far.el30.target_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.far.el45.full_OB:
-    value: 1.0029
+    value: 1.0028815118
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.far.el45.target_OB:
-    value: 0.5495
+    value: 0.5494993496
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.far.el45.full_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.far.el45.target_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.far.el90.full_OB:
-    value: 0.5951
+    value: 0.5950980165
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.far.el90.target_OB:
-    value: 0.5021
+    value: 0.5021229651
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.far.el90.full_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e32.diag.small.80pct.far.el90.target_T_count:
-    value: 0.8424
+    value: 0.8424242424
     fmt: '%.3f'
     source: E32
     status: final
   e28.unclipped.geometry.raw_mae:
-    value: 11.6328
+    value: 11.6327944571
     fmt: '%.2f'
     source: E28
     status: final
@@ -5615,17 +5615,17 @@ numbers:
     source: E28
     status: final
   e28.unclipped.geometry.raw_outside_pct:
-    value: 3.1944
+    value: 3.1944444444
     fmt: '%.1f'
     source: E28
     status: final
   e28.unclipped.geometry.clipped_mae:
-    value: 11.125
+    value: 11.1250059978
     fmt: '%.2f'
     source: E28
     status: final
   e28.unclipped.multiview.raw_mae:
-    value: 14.4959
+    value: 14.4959252168
     fmt: '%.2f'
     source: E28
     status: final
@@ -5635,17 +5635,17 @@ numbers:
     source: E28
     status: final
   e28.unclipped.multiview.raw_outside_pct:
-    value: 2.7778
+    value: 2.7777777778
     fmt: '%.1f'
     source: E28
     status: final
   e28.unclipped.multiview.clipped_mae:
-    value: 14.2615
+    value: 14.2614517413
     fmt: '%.2f'
     source: E28
     status: final
   e28.unclipped.sameview.raw_mae:
-    value: 11.5749
+    value: 11.5749115652
     fmt: '%.2f'
     source: E28
     status: final
@@ -5655,27 +5655,27 @@ numbers:
     source: E28
     status: final
   e28.unclipped.sameview.raw_outside_pct:
-    value: 3.1944
+    value: 3.1944444444
     fmt: '%.1f'
     source: E28
     status: final
   e28.unclipped.sameview.clipped_mae:
-    value: 11.0659
+    value: 11.0659035264
     fmt: '%.2f'
     source: E28
     status: final
   e32.direct.geometry_advantage_change.mean:
-    value: 3.1706
+    value: 3.170555854
     fmt: '%.2f'
     source: E32
     status: final
   e32.direct.geometry_advantage_change.lo:
-    value: 2.6864
+    value: 2.6863614338
     fmt: '%.2f'
     source: E32
     status: final
   e32.direct.geometry_advantage_change.hi:
-    value: 3.6
+    value: 3.6000420778
     fmt: '%.2f'
     source: E32
     status: final
@@ -5685,17 +5685,17 @@ numbers:
     source: E32
     status: final
   e32.direct.geometry_cross_scale_degradation.mean:
-    value: 7.3259
+    value: 7.3259230349
     fmt: '%.2f'
     source: E32
     status: final
   e32.direct.geometry_cross_scale_degradation.lo:
-    value: 6.1153
+    value: 6.1152939663
     fmt: '%.2f'
     source: E32
     status: final
   e32.direct.geometry_cross_scale_degradation.hi:
-    value: 8.4015
+    value: 8.4014989658
     fmt: '%.2f'
     source: E32
     status: final
@@ -5705,17 +5705,17 @@ numbers:
     source: E32
     status: final
   e32.direct.geometry_retrain_recovery.mean:
-    value: -2.9048
+    value: -2.9048297871
     fmt: '%.2f'
     source: E32
     status: final
   e32.direct.geometry_retrain_recovery.lo:
-    value: -3.6747
+    value: -3.6747005385
     fmt: '%.2f'
     source: E32
     status: final
   e32.direct.geometry_retrain_recovery.hi:
-    value: -2.0877
+    value: -2.087678987
     fmt: '%.2f'
     source: E32
     status: final
@@ -5730,17 +5730,17 @@ numbers:
     source: E32
     status: final
   e32.tail.overall.all.mae:
-    value: 18.4509
+    value: 18.4509290328
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.overall.all.p95:
-    value: 51.3868
+    value: 51.3868078321
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.overall.all.bias:
-    value: -11.583
+    value: -11.5830016715
     fmt: '%.1f'
     source: E32
     status: final
@@ -5750,17 +5750,17 @@ numbers:
     source: E32
     status: final
   e32.tail.camera.close.mae:
-    value: 13.202
+    value: 13.2020315314
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.camera.close.p95:
-    value: 37.5679
+    value: 37.5679348509
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.camera.close.bias:
-    value: -3.6423
+    value: -3.6423154225
     fmt: '%.1f'
     source: E32
     status: final
@@ -5770,17 +5770,17 @@ numbers:
     source: E32
     status: final
   e32.tail.camera.far.mae:
-    value: 23.6998
+    value: 23.6998265342
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.camera.far.p95:
-    value: 57.2696
+    value: 57.269551045
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.camera.far.bias:
-    value: -19.5237
+    value: -19.5236879206
     fmt: '%.1f'
     source: E32
     status: final
@@ -5790,17 +5790,17 @@ numbers:
     source: E32
     status: final
   e32.tail.elevation.el15.mae:
-    value: 20.6067
+    value: 20.6066857612
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.elevation.el15.p95:
-    value: 57.3049
+    value: 57.3049329542
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.elevation.el15.bias:
-    value: -14.2767
+    value: -14.276718994
     fmt: '%.1f'
     source: E32
     status: final
@@ -5810,17 +5810,17 @@ numbers:
     source: E32
     status: final
   e32.tail.elevation.el30.mae:
-    value: 18.3873
+    value: 18.3873313839
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.elevation.el30.p95:
-    value: 52.1402
+    value: 52.140182655
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.elevation.el30.bias:
-    value: -14.9248
+    value: -14.9247767427
     fmt: '%.1f'
     source: E32
     status: final
@@ -5830,17 +5830,17 @@ numbers:
     source: E32
     status: final
   e32.tail.elevation.el45.mae:
-    value: 18.0487
+    value: 18.0486742095
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.elevation.el45.p95:
-    value: 51.3658
+    value: 51.3657593526
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.elevation.el45.bias:
-    value: -15.1332
+    value: -15.1331951954
     fmt: '%.1f'
     source: E32
     status: final
@@ -5850,17 +5850,17 @@ numbers:
     source: E32
     status: final
   e32.tail.elevation.el90.mae:
-    value: 16.761
+    value: 16.7610247766
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.elevation.el90.p95:
-    value: 35.0035
+    value: 35.0035144924
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.elevation.el90.bias:
-    value: -1.9973
+    value: -1.9973157539
     fmt: '%.1f'
     source: E32
     status: final
@@ -5870,17 +5870,17 @@ numbers:
     source: E32
     status: final
   e32.tail.stage.20pct.mae:
-    value: 10.0754
+    value: 10.0754260811
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.stage.20pct.p95:
-    value: 23.4417
+    value: 23.4417022049
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.stage.20pct.bias:
-    value: 4.8936
+    value: 4.8935594786
     fmt: '%.1f'
     source: E32
     status: final
@@ -5890,17 +5890,17 @@ numbers:
     source: E32
     status: final
   e32.tail.stage.50pct.mae:
-    value: 16.4873
+    value: 16.4873297678
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.stage.50pct.p95:
-    value: 39.0703
+    value: 39.0703371839
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.stage.50pct.bias:
-    value: -12.2619
+    value: -12.2618601521
     fmt: '%.1f'
     source: E32
     status: final
@@ -5910,17 +5910,17 @@ numbers:
     source: E32
     status: final
   e32.tail.stage.80pct.mae:
-    value: 28.79
+    value: 28.7900312495
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.stage.80pct.p95:
-    value: 62.3533
+    value: 62.3532947203
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.stage.80pct.bias:
-    value: -27.3807
+    value: -27.3807043412
     fmt: '%.1f'
     source: E32
     status: final
@@ -5930,17 +5930,17 @@ numbers:
     source: E32
     status: final
   e32.tail.topping.t12.mae:
-    value: 19.3376
+    value: 19.3376059131
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.topping.t12.p95:
-    value: 58.1965
+    value: 58.1965426408
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.topping.t12.bias:
-    value: -14.3884
+    value: -14.3884109388
     fmt: '%.1f'
     source: E32
     status: final
@@ -5950,17 +5950,17 @@ numbers:
     source: E32
     status: final
   e32.tail.topping.t15.mae:
-    value: 19.2591
+    value: 19.2590759483
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.topping.t15.p95:
-    value: 54.2845
+    value: 54.2844574532
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.topping.t15.bias:
-    value: -11.8999
+    value: -11.8998833213
     fmt: '%.1f'
     source: E32
     status: final
@@ -5970,17 +5970,17 @@ numbers:
     source: E32
     status: final
   e32.tail.topping.t18.mae:
-    value: 16.7561
+    value: 16.756105237
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.topping.t18.p95:
-    value: 46.0677
+    value: 46.0677263389
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.topping.t18.bias:
-    value: -8.4607
+    value: -8.4607107545
     fmt: '%.1f'
     source: E32
     status: final
@@ -5990,17 +5990,17 @@ numbers:
     source: E32
     status: final
   e32.tail.camera_elevation.close_15.mae:
-    value: 10.5912
+    value: 10.5911934108
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.camera_elevation.close_15.p95:
-    value: 23.0269
+    value: 23.0269286815
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.camera_elevation.close_15.bias:
-    value: 2.0687
+    value: 2.0687401236
     fmt: '%.1f'
     source: E32
     status: final
@@ -6010,17 +6010,17 @@ numbers:
     source: E32
     status: final
   e32.tail.camera_elevation.close_30.mae:
-    value: 11.9082
+    value: 11.9081887726
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.camera_elevation.close_30.p95:
-    value: 36.0045
+    value: 36.0044533405
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.camera_elevation.close_30.bias:
-    value: -5.0296
+    value: -5.0296007921
     fmt: '%.1f'
     source: E32
     status: final
@@ -6030,17 +6030,17 @@ numbers:
     source: E32
     status: final
   e32.tail.camera_elevation.close_45.mae:
-    value: 14.6522
+    value: 14.6521842002
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.camera_elevation.close_45.p95:
-    value: 43.0137
+    value: 43.0137061225
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.camera_elevation.close_45.bias:
-    value: -10.8841
+    value: -10.8841270931
     fmt: '%.1f'
     source: E32
     status: final
@@ -6050,17 +6050,17 @@ numbers:
     source: E32
     status: final
   e32.tail.camera_elevation.close_90.mae:
-    value: 15.6566
+    value: 15.6565597421
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.camera_elevation.close_90.p95:
-    value: 31.5822
+    value: 31.5822166848
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.camera_elevation.close_90.bias:
-    value: -0.7243
+    value: -0.7242739284
     fmt: '%.1f'
     source: E32
     status: final
@@ -6070,17 +6070,17 @@ numbers:
     source: E32
     status: final
   e32.tail.camera_elevation.far_15.mae:
-    value: 30.6222
+    value: 30.6221781116
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.camera_elevation.far_15.p95:
-    value: 65.6431
+    value: 65.6431192854
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.camera_elevation.far_15.bias:
-    value: -30.6222
+    value: -30.6221781116
     fmt: '%.1f'
     source: E32
     status: final
@@ -6090,17 +6090,17 @@ numbers:
     source: E32
     status: final
   e32.tail.camera_elevation.far_30.mae:
-    value: 24.8665
+    value: 24.8664739953
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.camera_elevation.far_30.p95:
-    value: 59.4201
+    value: 59.4200806333
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.camera_elevation.far_30.bias:
-    value: -24.82
+    value: -24.8199526934
     fmt: '%.1f'
     source: E32
     status: final
@@ -6110,17 +6110,17 @@ numbers:
     source: E32
     status: final
   e32.tail.camera_elevation.far_45.mae:
-    value: 21.4452
+    value: 21.4451642188
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.camera_elevation.far_45.p95:
-    value: 51.7392
+    value: 51.7392271693
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.camera_elevation.far_45.bias:
-    value: -19.3823
+    value: -19.3822632978
     fmt: '%.1f'
     source: E32
     status: final
@@ -6130,17 +6130,17 @@ numbers:
     source: E32
     status: final
   e32.tail.camera_elevation.far_90.mae:
-    value: 17.8655
+    value: 17.8654898111
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.camera_elevation.far_90.p95:
-    value: 36.4412
+    value: 36.4412376853
     fmt: '%.1f'
     source: E32
     status: final
   e32.tail.camera_elevation.far_90.bias:
-    value: -3.2704
+    value: -3.2703575795
     fmt: '%.1f'
     source: E32
     status: final
@@ -6150,32 +6150,32 @@ numbers:
     source: E33
     status: final
   e33.extra.geometry_D_7param.val_mae:
-    value: 12.2868
+    value: 12.2868284457
     fmt: '%.2f'
     source: E33
     status: final
   e33.extra.geometry_D_7param.val_bias:
-    value: -0.3573
+    value: -0.3572719367
     fmt: '%.2f'
     source: E33
     status: final
   e33.extra.geometry_D_7param.val_p95:
-    value: 30.9447
+    value: 30.9447197183
     fmt: '%.2f'
     source: E33
     status: final
   e33.extra.geometry_D_7param.test_mae:
-    value: 11.125
+    value: 11.1250059978
     fmt: '%.2f'
     source: E33
     status: final
   e33.extra.geometry_D_7param.test_bias:
-    value: -1.5279
+    value: -1.527900378
     fmt: '%.2f'
     source: E33
     status: final
   e33.extra.geometry_D_7param.test_p95:
-    value: 29.205
+    value: 29.2049577351
     fmt: '%.2f'
     source: E33
     status: final
@@ -6185,32 +6185,32 @@ numbers:
     source: E33
     status: final
   e33.extra.geometry_ec_8param.val_mae:
-    value: 12.2707
+    value: 12.2707448774
     fmt: '%.2f'
     source: E33
     status: final
   e33.extra.geometry_ec_8param.val_bias:
-    value: -0.3611
+    value: -0.3611477463
     fmt: '%.2f'
     source: E33
     status: final
   e33.extra.geometry_ec_8param.val_p95:
-    value: 30.8955
+    value: 30.8955185129
     fmt: '%.2f'
     source: E33
     status: final
   e33.extra.geometry_ec_8param.test_mae:
-    value: 11.1115
+    value: 11.1115228495
     fmt: '%.2f'
     source: E33
     status: final
   e33.extra.geometry_ec_8param.test_bias:
-    value: -1.5317
+    value: -1.5317099545
     fmt: '%.2f'
     source: E33
     status: final
   e33.extra.geometry_ec_8param.test_p95:
-    value: 29.3244
+    value: 29.3244202214
     fmt: '%.2f'
     source: E33
     status: final
@@ -6220,12 +6220,12 @@ numbers:
     source: E33
     status: final
   e33.leaveout.single.close.el90.geometry.mae:
-    value: 15.3777
+    value: 15.3776725981
     fmt: '%.2f'
     source: E33
     status: final
   e33.leaveout.single.close.el90.geometry.p95:
-    value: 29.1458
+    value: 29.1457790857
     fmt: '%.2f'
     source: E33
     status: final
@@ -6235,12 +6235,12 @@ numbers:
     source: E33
     status: final
   e33.leaveout.single.close.el90.V_only.mae:
-    value: 18.4245
+    value: 18.4245005223
     fmt: '%.2f'
     source: E33
     status: final
   e33.leaveout.single.close.el90.V_only.p95:
-    value: 45.8088
+    value: 45.8088009294
     fmt: '%.2f'
     source: E33
     status: final
@@ -6250,12 +6250,12 @@ numbers:
     source: E33
     status: final
   e33.leaveout.single.close.el45.geometry.mae:
-    value: 10.3243
+    value: 10.3242890722
     fmt: '%.2f'
     source: E33
     status: final
   e33.leaveout.single.close.el45.geometry.p95:
-    value: 30.7916
+    value: 30.7915600132
     fmt: '%.2f'
     source: E33
     status: final
@@ -6265,12 +6265,12 @@ numbers:
     source: E33
     status: final
   e33.leaveout.single.close.el45.V_only.mae:
-    value: 11.7357
+    value: 11.7357102343
     fmt: '%.2f'
     source: E33
     status: final
   e33.leaveout.single.close.el45.V_only.p95:
-    value: 25.337
+    value: 25.3370170819
     fmt: '%.2f'
     source: E33
     status: final
@@ -6280,12 +6280,12 @@ numbers:
     source: E33
     status: final
   e33.leaveout.single.close.el30.geometry.mae:
-    value: 8.4788
+    value: 8.4787666355
     fmt: '%.2f'
     source: E33
     status: final
   e33.leaveout.single.close.el30.geometry.p95:
-    value: 22.6702
+    value: 22.6701809478
     fmt: '%.2f'
     source: E33
     status: final
@@ -6295,12 +6295,12 @@ numbers:
     source: E33
     status: final
   e33.leaveout.single.close.el30.V_only.mae:
-    value: 13.0607
+    value: 13.0607260261
     fmt: '%.2f'
     source: E33
     status: final
   e33.leaveout.single.close.el30.V_only.p95:
-    value: 24.4422
+    value: 24.4422294438
     fmt: '%.2f'
     source: E33
     status: final
@@ -6310,12 +6310,12 @@ numbers:
     source: E33
     status: final
   e33.leaveout.single.close.el15.geometry.mae:
-    value: 7.4536
+    value: 7.4536484509
     fmt: '%.2f'
     source: E33
     status: final
   e33.leaveout.single.close.el15.geometry.p95:
-    value: 18.2032
+    value: 18.2032417084
     fmt: '%.2f'
     source: E33
     status: final
@@ -6325,12 +6325,12 @@ numbers:
     source: E33
     status: final
   e33.leaveout.single.close.el15.V_only.mae:
-    value: 15.6812
+    value: 15.6812217342
     fmt: '%.2f'
     source: E33
     status: final
   e33.leaveout.single.close.el15.V_only.p95:
-    value: 24.7916
+    value: 24.7916131532
     fmt: '%.2f'
     source: E33
     status: final
@@ -6340,12 +6340,12 @@ numbers:
     source: E33
     status: final
   e33.leaveout.single.far.el90.geometry.mae:
-    value: 16.9355
+    value: 16.9354781233
     fmt: '%.2f'
     source: E33
     status: final
   e33.leaveout.single.far.el90.geometry.p95:
-    value: 33.3094
+    value: 33.309393013
     fmt: '%.2f'
     source: E33
     status: final
@@ -6355,12 +6355,12 @@ numbers:
     source: E33
     status: final
   e33.leaveout.single.far.el90.V_only.mae:
-    value: 21.7228
+    value: 21.7228223656
     fmt: '%.2f'
     source: E33
     status: final
   e33.leaveout.single.far.el90.V_only.p95:
-    value: 51.2212
+    value: 51.2211941856
     fmt: '%.2f'
     source: E33
     status: final
@@ -6370,12 +6370,12 @@ numbers:
     source: E33
     status: final
   e33.leaveout.single.far.el45.geometry.mae:
-    value: 11.5181
+    value: 11.5180707512
     fmt: '%.2f'
     source: E33
     status: final
   e33.leaveout.single.far.el45.geometry.p95:
-    value: 29.273
+    value: 29.2729628751
     fmt: '%.2f'
     source: E33
     status: final
@@ -6385,12 +6385,12 @@ numbers:
     source: E33
     status: final
   e33.leaveout.single.far.el45.V_only.mae:
-    value: 13.0353
+    value: 13.0352607377
     fmt: '%.2f'
     source: E33
     status: final
   e33.leaveout.single.far.el45.V_only.p95:
-    value: 30.1658
+    value: 30.1657692354
     fmt: '%.2f'
     source: E33
     status: final
@@ -6400,12 +6400,12 @@ numbers:
     source: E33
     status: final
   e33.leaveout.single.far.el30.geometry.mae:
-    value: 9.8131
+    value: 9.8130534038
     fmt: '%.2f'
     source: E33
     status: final
   e33.leaveout.single.far.el30.geometry.p95:
-    value: 26.4607
+    value: 26.4607280359
     fmt: '%.2f'
     source: E33
     status: final
@@ -6415,12 +6415,12 @@ numbers:
     source: E33
     status: final
   e33.leaveout.single.far.el30.V_only.mae:
-    value: 12.3982
+    value: 12.3981849389
     fmt: '%.2f'
     source: E33
     status: final
   e33.leaveout.single.far.el30.V_only.p95:
-    value: 22.7784
+    value: 22.7783516335
     fmt: '%.2f'
     source: E33
     status: final
@@ -6430,12 +6430,12 @@ numbers:
     source: E33
     status: final
   e33.leaveout.single.far.el15.geometry.mae:
-    value: 9.1108
+    value: 9.1108262588
     fmt: '%.2f'
     source: E33
     status: final
   e33.leaveout.single.far.el15.geometry.p95:
-    value: 23.2146
+    value: 23.2145818574
     fmt: '%.2f'
     source: E33
     status: final
@@ -6445,12 +6445,12 @@ numbers:
     source: E33
     status: final
   e33.leaveout.single.far.el15.V_only.mae:
-    value: 13.058
+    value: 13.0580123818
     fmt: '%.2f'
     source: E33
     status: final
   e33.leaveout.single.far.el15.V_only.p95:
-    value: 23.3324
+    value: 23.3324022725
     fmt: '%.2f'
     source: E33
     status: final
@@ -6460,12 +6460,12 @@ numbers:
     source: E33
     status: final
   e33.leaveout.both.both.el90.geometry.mae:
-    value: 16.1305
+    value: 16.1305197839
     fmt: '%.2f'
     source: E33
     status: final
   e33.leaveout.both.both.el90.geometry.p95:
-    value: 31.1315
+    value: 31.1314510688
     fmt: '%.2f'
     source: E33
     status: final
@@ -6475,12 +6475,12 @@ numbers:
     source: E33
     status: final
   e33.leaveout.both.both.el90.V_only.mae:
-    value: 22.5522
+    value: 22.5521676676
     fmt: '%.2f'
     source: E33
     status: final
   e33.leaveout.both.both.el90.V_only.p95:
-    value: 54.3004
+    value: 54.3004142853
     fmt: '%.2f'
     source: E33
     status: final
@@ -6490,12 +6490,12 @@ numbers:
     source: E33
     status: final
   e33.leaveout.both.both.el45.geometry.mae:
-    value: 10.9133
+    value: 10.9133080635
     fmt: '%.2f'
     source: E33
     status: final
   e33.leaveout.both.both.el45.geometry.p95:
-    value: 30.2234
+    value: 30.223439326
     fmt: '%.2f'
     source: E33
     status: final
@@ -6505,12 +6505,12 @@ numbers:
     source: E33
     status: final
   e33.leaveout.both.both.el45.V_only.mae:
-    value: 12.5899
+    value: 12.5899411859
     fmt: '%.2f'
     source: E33
     status: final
   e33.leaveout.both.both.el45.V_only.p95:
-    value: 28.1784
+    value: 28.1784002337
     fmt: '%.2f'
     source: E33
     status: final
@@ -6520,12 +6520,12 @@ numbers:
     source: E33
     status: final
   e33.leaveout.both.both.el30.geometry.mae:
-    value: 9.1716
+    value: 9.1716077555
     fmt: '%.2f'
     source: E33
     status: final
   e33.leaveout.both.both.el30.geometry.p95:
-    value: 25.0236
+    value: 25.023561599
     fmt: '%.2f'
     source: E33
     status: final
@@ -6535,12 +6535,12 @@ numbers:
     source: E33
     status: final
   e33.leaveout.both.both.el30.V_only.mae:
-    value: 13.0352
+    value: 13.0351720797
     fmt: '%.2f'
     source: E33
     status: final
   e33.leaveout.both.both.el30.V_only.p95:
-    value: 24.886
+    value: 24.8859545236
     fmt: '%.2f'
     source: E33
     status: final
@@ -6550,12 +6550,12 @@ numbers:
     source: E33
     status: final
   e33.leaveout.both.both.el15.geometry.mae:
-    value: 8.2732
+    value: 8.2732317255
     fmt: '%.2f'
     source: E33
     status: final
   e33.leaveout.both.both.el15.geometry.p95:
-    value: 21.6508
+    value: 21.6507968496
     fmt: '%.2f'
     source: E33
     status: final
@@ -6565,27 +6565,27 @@ numbers:
     source: E33
     status: final
   e33.leaveout.both.both.el15.V_only.mae:
-    value: 14.9338
+    value: 14.9338411385
     fmt: '%.2f'
     source: E33
     status: final
   e33.leaveout.both.both.el15.V_only.p95:
-    value: 25.7397
+    value: 25.7397417379
     fmt: '%.2f'
     source: E33
     status: final
   e32.interaction.camera_diff_15.mean:
-    value: 20.031
+    value: 20.0309847009
     fmt: '%.2f'
     source: E32
     status: final
   e32.interaction.camera_diff_15.lo:
-    value: 16.6586
+    value: 16.658573758
     fmt: '%.2f'
     source: E32
     status: final
   e32.interaction.camera_diff_15.hi:
-    value: 23.0775
+    value: 23.0775061866
     fmt: '%.2f'
     source: E32
     status: final
@@ -6600,17 +6600,17 @@ numbers:
     source: E32
     status: final
   e32.interaction.camera_diff_90.mean:
-    value: 2.2089
+    value: 2.208930069
     fmt: '%.2f'
     source: E32
     status: final
   e32.interaction.camera_diff_90.lo:
-    value: 1.6089
+    value: 1.6089499956
     fmt: '%.2f'
     source: E32
     status: final
   e32.interaction.camera_diff_90.hi:
-    value: 2.7996
+    value: 2.7995998951
     fmt: '%.2f'
     source: E32
     status: final
@@ -6625,17 +6625,17 @@ numbers:
     source: E32
     status: final
   e32.interaction.elevation_effect_close.mean:
-    value: -5.0654
+    value: -5.0653663313
     fmt: '%.2f'
     source: E32
     status: final
   e32.interaction.elevation_effect_close.lo:
-    value: -7.2846
+    value: -7.2846159399
     fmt: '%.2f'
     source: E32
     status: final
   e32.interaction.elevation_effect_close.hi:
-    value: -2.8801
+    value: -2.8800806579
     fmt: '%.2f'
     source: E32
     status: final
@@ -6650,17 +6650,17 @@ numbers:
     source: E32
     status: final
   e32.interaction.elevation_effect_far.mean:
-    value: 12.7567
+    value: 12.7566883006
     fmt: '%.2f'
     source: E32
     status: final
   e32.interaction.elevation_effect_far.lo:
-    value: 10.2589
+    value: 10.2588939204
     fmt: '%.2f'
     source: E32
     status: final
   e32.interaction.elevation_effect_far.hi:
-    value: 15.3478
+    value: 15.347765376
     fmt: '%.2f'
     source: E32
     status: final
@@ -6675,17 +6675,17 @@ numbers:
     source: E32
     status: final
   e32.interaction.interaction.mean:
-    value: 17.8221
+    value: 17.8220546319
     fmt: '%.2f'
     source: E32
     status: final
   e32.interaction.interaction.lo:
-    value: 14.6178
+    value: 14.6178250966
     fmt: '%.2f'
     source: E32
     status: final
   e32.interaction.interaction.hi:
-    value: 20.8299
+    value: 20.8298680562
     fmt: '%.2f'
     source: E32
     status: final
@@ -6705,47 +6705,47 @@ numbers:
     source: E32
     status: final
   e32.vchange.close_15.V_small:
-    value: 0.2058
+    value: 0.2057719276
     fmt: '%.3f'
     source: E32
     status: final
   e32.vchange.close_15.V_large:
-    value: 0.2146
+    value: 0.2146053178
     fmt: '%.3f'
     source: E32
     status: final
   e32.vchange.close_15.delta_V:
-    value: 0.0088
+    value: 0.0088333902
     fmt: '%.3f'
     source: E32
     status: final
   e32.vchange.close_15.MAE_small:
-    value: 7.4165
+    value: 7.4164837445
     fmt: '%.2f'
     source: E32
     status: final
   e32.vchange.close_15.MAE_large:
-    value: 10.5912
+    value: 10.5911934108
     fmt: '%.2f'
     source: E32
     status: final
   e32.vchange.close_15.delta_MAE:
-    value: 3.1747
+    value: 3.1747096663
     fmt: '%.2f'
     source: E32
     status: final
   e32.vchange.close_15.under_small_pct:
-    value: 37.7778
+    value: 37.7777777778
     fmt: '%.1f'
     source: E32
     status: final
   e32.vchange.close_15.under_large_pct:
-    value: 34.4444
+    value: 34.4444444444
     fmt: '%.1f'
     source: E32
     status: final
   e32.vchange.close_15.corr:
-    value: 0.6351
+    value: 0.6351107329
     fmt: '%.2f'
     source: E32
     status: final
@@ -6755,47 +6755,47 @@ numbers:
     source: E32
     status: final
   e32.vchange.close_30.V_small:
-    value: 0.1849
+    value: 0.1849240374
     fmt: '%.3f'
     source: E32
     status: final
   e32.vchange.close_30.V_large:
-    value: 0.164
+    value: 0.1640402954
     fmt: '%.3f'
     source: E32
     status: final
   e32.vchange.close_30.delta_V:
-    value: -0.0209
+    value: -0.020883742
     fmt: '%.3f'
     source: E32
     status: final
   e32.vchange.close_30.MAE_small:
-    value: 8.4038
+    value: 8.4037627968
     fmt: '%.2f'
     source: E32
     status: final
   e32.vchange.close_30.MAE_large:
-    value: 11.9082
+    value: 11.9081887726
     fmt: '%.2f'
     source: E32
     status: final
   e32.vchange.close_30.delta_MAE:
-    value: 3.5044
+    value: 3.5044259757
     fmt: '%.2f'
     source: E32
     status: final
   e32.vchange.close_30.under_small_pct:
-    value: 37.7778
+    value: 37.7777777778
     fmt: '%.1f'
     source: E32
     status: final
   e32.vchange.close_30.under_large_pct:
-    value: 57.7778
+    value: 57.7777777778
     fmt: '%.1f'
     source: E32
     status: final
   e32.vchange.close_30.corr:
-    value: -0.5705
+    value: -0.5704535339
     fmt: '%.2f'
     source: E32
     status: final
@@ -6805,32 +6805,32 @@ numbers:
     source: E32
     status: final
   e32.vchange.close_45.V_small:
-    value: 0.1462
+    value: 0.1461620161
     fmt: '%.3f'
     source: E32
     status: final
   e32.vchange.close_45.V_large:
-    value: 0.1145
+    value: 0.1145409851
     fmt: '%.3f'
     source: E32
     status: final
   e32.vchange.close_45.delta_V:
-    value: -0.0316
+    value: -0.031621031
     fmt: '%.3f'
     source: E32
     status: final
   e32.vchange.close_45.MAE_small:
-    value: 10.2227
+    value: 10.2227448302
     fmt: '%.2f'
     source: E32
     status: final
   e32.vchange.close_45.MAE_large:
-    value: 14.6522
+    value: 14.6521842002
     fmt: '%.2f'
     source: E32
     status: final
   e32.vchange.close_45.delta_MAE:
-    value: 4.4294
+    value: 4.42943937
     fmt: '%.2f'
     source: E32
     status: final
@@ -6840,12 +6840,12 @@ numbers:
     source: E32
     status: final
   e32.vchange.close_45.under_large_pct:
-    value: 65.5556
+    value: 65.5555555556
     fmt: '%.1f'
     source: E32
     status: final
   e32.vchange.close_45.corr:
-    value: -0.7657
+    value: -0.7657461704
     fmt: '%.2f'
     source: E32
     status: final
@@ -6855,47 +6855,47 @@ numbers:
     source: E32
     status: final
   e32.vchange.close_90.V_small:
-    value: 0.0812
+    value: 0.0811907798
     fmt: '%.3f'
     source: E32
     status: final
   e32.vchange.close_90.V_large:
-    value: 0.0857
+    value: 0.085652388
     fmt: '%.3f'
     source: E32
     status: final
   e32.vchange.close_90.delta_V:
-    value: 0.0045
+    value: 0.0044616082
     fmt: '%.3f'
     source: E32
     status: final
   e32.vchange.close_90.MAE_small:
-    value: 15.5678
+    value: 15.5678241528
     fmt: '%.2f'
     source: E32
     status: final
   e32.vchange.close_90.MAE_large:
-    value: 15.6566
+    value: 15.6565597421
     fmt: '%.2f'
     source: E32
     status: final
   e32.vchange.close_90.delta_MAE:
-    value: 0.0887
+    value: 0.0887355893
     fmt: '%.2f'
     source: E32
     status: final
   e32.vchange.close_90.under_small_pct:
-    value: 48.8889
+    value: 48.8888888889
     fmt: '%.1f'
     source: E32
     status: final
   e32.vchange.close_90.under_large_pct:
-    value: 48.8889
+    value: 48.8888888889
     fmt: '%.1f'
     source: E32
     status: final
   e32.vchange.close_90.corr:
-    value: -0.1409
+    value: -0.1409096462
     fmt: '%.2f'
     source: E32
     status: final
@@ -6905,37 +6905,37 @@ numbers:
     source: E32
     status: final
   e32.vchange.far_15.V_small:
-    value: 0.167
+    value: 0.1670441215
     fmt: '%.3f'
     source: E32
     status: final
   e32.vchange.far_15.V_large:
-    value: 0.0506
+    value: 0.0506369143
     fmt: '%.3f'
     source: E32
     status: final
   e32.vchange.far_15.delta_V:
-    value: -0.1164
+    value: -0.1164072072
     fmt: '%.3f'
     source: E32
     status: final
   e32.vchange.far_15.MAE_small:
-    value: 9.0332
+    value: 9.0332253818
     fmt: '%.2f'
     source: E32
     status: final
   e32.vchange.far_15.MAE_large:
-    value: 30.6222
+    value: 30.6221781116
     fmt: '%.2f'
     source: E32
     status: final
   e32.vchange.far_15.delta_MAE:
-    value: 21.589
+    value: 21.5889527299
     fmt: '%.2f'
     source: E32
     status: final
   e32.vchange.far_15.under_small_pct:
-    value: 38.8889
+    value: 38.8888888889
     fmt: '%.1f'
     source: E32
     status: final
@@ -6945,7 +6945,7 @@ numbers:
     source: E32
     status: final
   e32.vchange.far_15.corr:
-    value: -0.2722
+    value: -0.2721683077
     fmt: '%.2f'
     source: E32
     status: final
@@ -6955,47 +6955,47 @@ numbers:
     source: E32
     status: final
   e32.vchange.far_30.V_small:
-    value: 0.1523
+    value: 0.1523046785
     fmt: '%.3f'
     source: E32
     status: final
   e32.vchange.far_30.V_large:
-    value: 0.0526
+    value: 0.0526448124
     fmt: '%.3f'
     source: E32
     status: final
   e32.vchange.far_30.delta_V:
-    value: -0.0997
+    value: -0.0996598661
     fmt: '%.3f'
     source: E32
     status: final
   e32.vchange.far_30.MAE_small:
-    value: 9.7429
+    value: 9.7428988049
     fmt: '%.2f'
     source: E32
     status: final
   e32.vchange.far_30.MAE_large:
-    value: 24.8665
+    value: 24.8664739953
     fmt: '%.2f'
     source: E32
     status: final
   e32.vchange.far_30.delta_MAE:
-    value: 15.1236
+    value: 15.1235751904
     fmt: '%.2f'
     source: E32
     status: final
   e32.vchange.far_30.under_small_pct:
-    value: 41.1111
+    value: 41.1111111111
     fmt: '%.1f'
     source: E32
     status: final
   e32.vchange.far_30.under_large_pct:
-    value: 95.5556
+    value: 95.5555555556
     fmt: '%.1f'
     source: E32
     status: final
   e32.vchange.far_30.corr:
-    value: -0.3928
+    value: -0.3928379817
     fmt: '%.2f'
     source: E32
     status: final
@@ -7005,47 +7005,47 @@ numbers:
     source: E32
     status: final
   e32.vchange.far_45.V_small:
-    value: 0.1289
+    value: 0.1288659246
     fmt: '%.3f'
     source: E32
     status: final
   e32.vchange.far_45.V_large:
-    value: 0.0547
+    value: 0.0546906387
     fmt: '%.3f'
     source: E32
     status: final
   e32.vchange.far_45.delta_V:
-    value: -0.0742
+    value: -0.0741752859
     fmt: '%.3f'
     source: E32
     status: final
   e32.vchange.far_45.MAE_small:
-    value: 11.4532
+    value: 11.4532086297
     fmt: '%.2f'
     source: E32
     status: final
   e32.vchange.far_45.MAE_large:
-    value: 21.4452
+    value: 21.4451642188
     fmt: '%.2f'
     source: E32
     status: final
   e32.vchange.far_45.delta_MAE:
-    value: 9.992
+    value: 9.991955589
     fmt: '%.2f'
     source: E32
     status: final
   e32.vchange.far_45.under_small_pct:
-    value: 47.7778
+    value: 47.7777777778
     fmt: '%.1f'
     source: E32
     status: final
   e32.vchange.far_45.under_large_pct:
-    value: 72.2222
+    value: 72.2222222222
     fmt: '%.1f'
     source: E32
     status: final
   e32.vchange.far_45.corr:
-    value: -0.5151
+    value: -0.5151109181
     fmt: '%.2f'
     source: E32
     status: final
@@ -7055,217 +7055,217 @@ numbers:
     source: E32
     status: final
   e32.vchange.far_90.V_small:
-    value: 0.0635
+    value: 0.0635045601
     fmt: '%.3f'
     source: E32
     status: final
   e32.vchange.far_90.V_large:
-    value: 0.0569
+    value: 0.0569472057
     fmt: '%.3f'
     source: E32
     status: final
   e32.vchange.far_90.delta_V:
-    value: -0.0066
+    value: -0.0065573545
     fmt: '%.3f'
     source: E32
     status: final
   e32.vchange.far_90.MAE_small:
-    value: 17.1599
+    value: 17.159899642
     fmt: '%.2f'
     source: E32
     status: final
   e32.vchange.far_90.MAE_large:
-    value: 17.8655
+    value: 17.8654898111
     fmt: '%.2f'
     source: E32
     status: final
   e32.vchange.far_90.delta_MAE:
-    value: 0.7056
+    value: 0.705590169
     fmt: '%.2f'
     source: E32
     status: final
   e32.vchange.far_90.under_small_pct:
-    value: 55.5556
+    value: 55.5555555556
     fmt: '%.1f'
     source: E32
     status: final
   e32.vchange.far_90.under_large_pct:
-    value: 55.5556
+    value: 55.5555555556
     fmt: '%.1f'
     source: E32
     status: final
   e32.vchange.far_90.corr:
-    value: -0.1906
+    value: -0.1906467195
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.split0.MAE_geometry_small:
-    value: 11.2321
+    value: 11.2321388886
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.split0.MAE_geometry_large:
-    value: 17.8294
+    value: 17.8293589334
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.split0.advantage_change:
-    value: 2.8964
+    value: 2.896406619
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.split0.cross_scale_degradation:
-    value: 6.5972
+    value: 6.5972200448
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.split0.retrain_recovery:
-    value: -2.3917
+    value: -2.3917387126
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.split1.MAE_geometry_small:
-    value: 12.0264
+    value: 12.0264297042
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.split1.MAE_geometry_large:
-    value: 18.2696
+    value: 18.2695818988
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.split1.advantage_change:
-    value: 2.7323
+    value: 2.7322831766
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.split1.cross_scale_degradation:
-    value: 6.2432
+    value: 6.2431521945
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.split1.retrain_recovery:
-    value: -2.0543
+    value: -2.0543259615
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.split2.MAE_geometry_small:
-    value: 12.6251
+    value: 12.6250522667
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.split2.MAE_geometry_large:
-    value: 20.0088
+    value: 20.0088015502
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.split2.advantage_change:
-    value: 3.0315
+    value: 3.031473478
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.split2.cross_scale_degradation:
-    value: 7.3837
+    value: 7.3837492835
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.split2.retrain_recovery:
-    value: -3.0528
+    value: -3.0527818281
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.split3.MAE_geometry_small:
-    value: 12.2622
+    value: 12.2621925381
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.split3.MAE_geometry_large:
-    value: 18.3661
+    value: 18.3660824594
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.split3.advantage_change:
-    value: 2.7052
+    value: 2.7051703246
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.split3.cross_scale_degradation:
-    value: 6.1039
+    value: 6.1038899213
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.split3.retrain_recovery:
-    value: -2.4521
+    value: -2.4520729581
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.split4.MAE_geometry_small:
-    value: 11.3756
+    value: 11.3756121659
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.split4.MAE_geometry_large:
-    value: 17.5241
+    value: 17.5240730387
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.split4.advantage_change:
-    value: 2.6233
+    value: 2.6233422033
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.split4.cross_scale_degradation:
-    value: 6.1485
+    value: 6.1484608728
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.split4.retrain_recovery:
-    value: -1.9192
+    value: -1.9191979026
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.advantage_change.mean:
-    value: 2.7977
+    value: 2.7977351603
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.advantage_change.min:
-    value: 2.6233
+    value: 2.6233422033
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.advantage_change.max:
-    value: 3.0315
+    value: 3.031473478
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.cross_scale_degradation.mean:
-    value: 6.4953
+    value: 6.4952944634
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.cross_scale_degradation.min:
-    value: 6.1039
+    value: 6.1038899213
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.cross_scale_degradation.max:
-    value: 7.3837
+    value: 7.3837492835
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.retrain_recovery.mean:
-    value: -2.374
+    value: -2.3740234726
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.retrain_recovery.min:
-    value: -3.0528
+    value: -3.0527818281
     fmt: '%.2f'
     source: E32
     status: final
   e32.repeat.retrain_recovery.max:
-    value: -1.9192
+    value: -1.9191979026
     fmt: '%.2f'
     source: E32
     status: final
@@ -7275,132 +7275,132 @@ numbers:
     source: E32
     status: final
   e33.geo_minus_V.abs:
-    value: 3.1364
+    value: 3.1364457435
     fmt: '%.2f'
     source: E33
     status: final
   e33.leaveout.both.diff.min:
-    value: 1.6766
+    value: 1.6766331224
     fmt: '%.2f'
     source: E33
     status: final
   e33.leaveout.both.diff.max:
-    value: 6.6606
+    value: 6.660609413
     fmt: '%.2f'
     source: E33
     status: final
   e32.geo_minus_trunc_nadir.small_small.abs:
-    value: 6.7843
+    value: 6.7843323234
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_multiview.small_small.abs:
-    value: 3.1364
+    value: 3.1364457435
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_sameview.small_small.abs:
-    value: 0.0591
+    value: 0.0591024715
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_trunc_nadir.small_large.abs:
-    value: 0.3642
+    value: 0.3641716881
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_multiview.small_large.abs:
-    value: 0.0341
+    value: 0.0341101106
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_sameview.small_large.abs:
-    value: 0.1035
+    value: 0.1034753352
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_trunc_nadir.large_small.abs:
-    value: 1.5991
+    value: 1.5991351135
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_multiview.large_small.abs:
-    value: 0.2537
+    value: 0.253720658
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_sameview.large_small.abs:
-    value: 0.3186
+    value: 0.3185651534
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_trunc_nadir.large_large.abs:
-    value: 2.3039
+    value: 2.3038785645
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_multiview.large_large.abs:
-    value: 2.6049
+    value: 2.6048683329
     fmt: '%.2f'
     source: E32
     status: final
   e32.geo_minus_sameview.large_large.abs:
-    value: 0.4953
+    value: 0.495293318
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.small_only.small.mae:
-    value: 11.125
+    value: 11.1250059978
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.small_only.large.mae:
-    value: 18.4509
+    value: 18.4509290328
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.small_only.mean:
-    value: 14.788
+    value: 14.7879675153
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.small_only.worst:
-    value: 18.4509
+    value: 18.4509290328
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.small_only.p95.small:
-    value: 29.205
+    value: 29.2049577351
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.small_only.p95.large:
-    value: 51.3868
+    value: 51.3868078321
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.small_only.d_pair:
-    value: 11.2977
+    value: 11.2977472102
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.small_only.pred_sd.small:
-    value: 20.6431
+    value: 20.6430726379
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.small_only.pred_sd.large:
-    value: 22.3067
+    value: 22.3067090355
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.small_only.bias.small:
-    value: -1.5279
+    value: -1.527900378
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.small_only.bias.large:
-    value: -11.583
+    value: -11.5830016715
     fmt: '%.2f'
     source: E32
     status: final
@@ -7415,57 +7415,57 @@ numbers:
     source: E32
     status: final
   e32.pooled.large_only.small.mae:
-    value: 16.0194
+    value: 16.0193795317
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.large_only.large.mae:
-    value: 15.5461
+    value: 15.5460992457
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.large_only.mean:
-    value: 15.7827
+    value: 15.7827393887
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.large_only.worst:
-    value: 16.0194
+    value: 16.0193795317
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.large_only.p95.small:
-    value: 33.9996
+    value: 33.9996475643
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.large_only.p95.large:
-    value: 35.3396
+    value: 35.339561843
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.large_only.d_pair:
-    value: 9.8804
+    value: 9.8804013982
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.large_only.pred_sd.small:
-    value: 19.7531
+    value: 19.7530892667
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.large_only.pred_sd.large:
-    value: 16.7198
+    value: 16.7198374354
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.large_only.bias.small:
-    value: 6.9649
+    value: 6.9649135244
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.large_only.bias.large:
-    value: -1.8765
+    value: -1.8765111591
     fmt: '%.2f'
     source: E32
     status: final
@@ -7480,57 +7480,57 @@ numbers:
     source: E32
     status: final
   e32.pooled.V.small.mae:
-    value: 15.366
+    value: 15.3660285093
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.V.large.mae:
-    value: 18.169
+    value: 18.1690175046
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.V.mean:
-    value: 16.7675
+    value: 16.767523007
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.V.worst:
-    value: 18.169
+    value: 18.1690175046
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.V.p95.small:
-    value: 33.1878
+    value: 33.1878322513
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.V.p95.large:
-    value: 41.7038
+    value: 41.7037569264
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.V.d_pair:
-    value: 7.681
+    value: 7.681043062
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.V.pred_sd.small:
-    value: 17.1876
+    value: 17.1875826345
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.V.pred_sd.large:
-    value: 17.2513
+    value: 17.2513257225
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.V.bias.small:
-    value: 2.2711
+    value: 2.2710662164
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.V.bias.large:
-    value: -4.5065
+    value: -4.5064758203
     fmt: '%.2f'
     source: E32
     status: final
@@ -7545,57 +7545,57 @@ numbers:
     source: E32
     status: final
   e32.pooled.geometry.small.mae:
-    value: 13.205
+    value: 13.2049666873
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.geometry.large.mae:
-    value: 16.1088
+    value: 16.1087919128
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.geometry.mean:
-    value: 14.6569
+    value: 14.6568793
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.geometry.worst:
-    value: 16.1088
+    value: 16.1087919128
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.geometry.p95.small:
-    value: 28.735
+    value: 28.7349624519
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.geometry.p95.large:
-    value: 39.0599
+    value: 39.059899811
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.geometry.d_pair:
-    value: 8.9231
+    value: 8.9231492145
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.geometry.pred_sd.small:
-    value: 18.1438
+    value: 18.1438244887
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.geometry.pred_sd.large:
-    value: 17.5219
+    value: 17.521887191
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.geometry.bias.small:
-    value: 2.3935
+    value: 2.3934675072
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.geometry.bias.large:
-    value: -5.4184
+    value: -5.418413919
     fmt: '%.2f'
     source: E32
     status: final
@@ -7610,432 +7610,432 @@ numbers:
     source: E32
     status: final
   e32.pooled.geo_minus_V.small.diff:
-    value: -2.1611
+    value: -2.161061822
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.geo_minus_V.small.lo:
-    value: -2.5361
+    value: -2.5360911993
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.geo_minus_V.small.hi:
-    value: -1.74
+    value: -1.7399875824
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.geo_minus_V.small.abs:
-    value: 2.1611
+    value: 2.161061822
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.geo_minus_V.large.diff:
-    value: -2.0602
+    value: -2.0602255918
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.geo_minus_V.large.lo:
-    value: -2.4798
+    value: -2.4798332365
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.geo_minus_V.large.hi:
-    value: -1.6111
+    value: -1.6111105178
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.geo_minus_V.large.abs:
-    value: 2.0602
+    value: 2.0602255918
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.geo_minus_V.mean.diff:
-    value: -2.1106
+    value: -2.1106437069
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.geo_minus_V.mean.lo:
-    value: -2.4635
+    value: -2.4635321804
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.geo_minus_V.mean.hi:
-    value: -1.7276
+    value: -1.7275932316
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.geo_minus_V.worst.diff:
-    value: -2.0602
+    value: -2.0602255918
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.geo_minus_V.worst.lo:
-    value: -2.4798
+    value: -2.4798332365
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.geo_minus_V.worst.hi:
-    value: -1.6111
+    value: -1.6111105178
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.vs_large_only.small.diff:
-    value: -2.8144
+    value: -2.8144128444
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.vs_large_only.small.lo:
-    value: -3.4862
+    value: -3.486236093
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.vs_large_only.small.hi:
-    value: -2.0579
+    value: -2.0579175335
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.vs_large_only.small.abs:
-    value: 2.8144
+    value: 2.8144128444
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.vs_large_only.large.diff:
-    value: 0.5627
+    value: 0.5626926671
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.vs_large_only.large.lo:
-    value: 0.2253
+    value: 0.2253219471
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.vs_large_only.large.hi:
-    value: 0.8399
+    value: 0.8399099168
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.vs_large_only.large.abs:
-    value: 0.5627
+    value: 0.5626926671
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.vs_large_only.mean.diff:
-    value: -1.1259
+    value: -1.1258600886
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.vs_large_only.mean.lo:
-    value: -1.5596
+    value: -1.559599038
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.vs_large_only.mean.hi:
-    value: -0.6671
+    value: -0.6671365134
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.vs_large_only.worst.diff:
-    value: 0.0894
+    value: 0.0894123811
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.vs_large_only.worst.lo:
-    value: -1.4709
+    value: -1.4708567221
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.vs_large_only.worst.hi:
-    value: 0.83
+    value: 0.8300455068
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M1_small_geometry.small.20pct.bias:
-    value: 9.2755
+    value: 9.275511419
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M1_small_geometry.small.20pct.mae:
-    value: 9.9533
+    value: 9.9532889095
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M1_small_geometry.small.50pct.bias:
-    value: -1.2628
+    value: -1.2628390245
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M1_small_geometry.small.50pct.mae:
-    value: 8.6578
+    value: 8.6577954889
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M1_small_geometry.small.80pct.bias:
-    value: -12.5964
+    value: -12.5963735285
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M1_small_geometry.small.80pct.mae:
-    value: 14.7639
+    value: 14.7639335951
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M1_small_geometry.large.20pct.bias:
-    value: 4.8936
+    value: 4.8935594786
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M1_small_geometry.large.20pct.mae:
-    value: 10.0754
+    value: 10.0754260811
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M1_small_geometry.large.50pct.bias:
-    value: -12.2619
+    value: -12.2618601521
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M1_small_geometry.large.50pct.mae:
-    value: 16.4873
+    value: 16.4873297678
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M1_small_geometry.large.80pct.bias:
-    value: -27.3807
+    value: -27.3807043412
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M1_small_geometry.large.80pct.mae:
-    value: 28.79
+    value: 28.7900312495
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M2_large_geometry.small.20pct.bias:
-    value: 20.9431
+    value: 20.943060236
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M2_large_geometry.small.20pct.mae:
-    value: 20.9431
+    value: 20.943060236
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M2_large_geometry.small.50pct.bias:
-    value: 7.1461
+    value: 7.1461239671
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M2_large_geometry.small.50pct.mae:
-    value: 13.1181
+    value: 13.1181272246
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M2_large_geometry.small.80pct.bias:
-    value: -7.1944
+    value: -7.19444363
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M2_large_geometry.small.80pct.mae:
-    value: 13.997
+    value: 13.9969511344
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M2_large_geometry.large.20pct.bias:
-    value: 16.8878
+    value: 16.8878489605
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M2_large_geometry.large.20pct.mae:
-    value: 16.9269
+    value: 16.9269425925
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M2_large_geometry.large.50pct.bias:
-    value: -2.6376
+    value: -2.6376442331
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M2_large_geometry.large.50pct.mae:
-    value: 9.0851
+    value: 9.0850743454
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M2_large_geometry.large.80pct.bias:
-    value: -19.8797
+    value: -19.8797382045
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M2_large_geometry.large.80pct.mae:
-    value: 20.6263
+    value: 20.6262807992
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M3_pooled_V.small.20pct.bias:
-    value: 18.9737
+    value: 18.9736982967
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M3_pooled_V.small.20pct.mae:
-    value: 18.9737
+    value: 18.9736982967
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M3_pooled_V.small.50pct.bias:
-    value: 1.6439
+    value: 1.6438617988
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M3_pooled_V.small.50pct.mae:
-    value: 10.9546
+    value: 10.9545661861
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M3_pooled_V.small.80pct.bias:
-    value: -13.8044
+    value: -13.8043614464
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M3_pooled_V.small.80pct.mae:
-    value: 16.1698
+    value: 16.1698210451
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M3_pooled_V.large.20pct.bias:
-    value: 16.0781
+    value: 16.0780884153
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M3_pooled_V.large.20pct.mae:
-    value: 16.0781
+    value: 16.0780884153
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M3_pooled_V.large.50pct.bias:
-    value: -5.6316
+    value: -5.6315989524
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M3_pooled_V.large.50pct.mae:
-    value: 12.5255
+    value: 12.5255425101
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M3_pooled_V.large.80pct.bias:
-    value: -23.9659
+    value: -23.9659169239
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M3_pooled_V.large.80pct.mae:
-    value: 25.9034
+    value: 25.9034215884
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M4_pooled_geometry.small.20pct.bias:
-    value: 16.5456
+    value: 16.5456141243
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M4_pooled_geometry.small.20pct.mae:
-    value: 16.5543
+    value: 16.554348452
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M4_pooled_geometry.small.50pct.bias:
-    value: 2.1835
+    value: 2.1834503408
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M4_pooled_geometry.small.50pct.mae:
-    value: 9.5028
+    value: 9.5028432521
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M4_pooled_geometry.small.80pct.bias:
-    value: -11.5487
+    value: -11.5486619434
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M4_pooled_geometry.small.80pct.mae:
-    value: 13.5577
+    value: 13.5577083578
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M4_pooled_geometry.large.20pct.bias:
-    value: 13.1863
+    value: 13.1863438756
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M4_pooled_geometry.large.20pct.mae:
-    value: 13.3752
+    value: 13.3752365213
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M4_pooled_geometry.large.50pct.bias:
-    value: -6.2845
+    value: -6.2845013955
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M4_pooled_geometry.large.50pct.mae:
-    value: 10.8307
+    value: 10.8306606113
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M4_pooled_geometry.large.80pct.bias:
-    value: -23.1571
+    value: -23.157084237
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.bias.M4_pooled_geometry.large.80pct.mae:
-    value: 24.1205
+    value: 24.1204786058
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.m7.lambda0.val_worst:
-    value: 16.8714
+    value: 16.8713688299
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.m7.lambda0.test_worst:
-    value: 16.1088
+    value: 16.1087919128
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.m7.lambda0p01.val_worst:
-    value: 16.8814
+    value: 16.8814318277
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.m7.lambda0p01.test_worst:
-    value: 16.1211
+    value: 16.1211186587
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.m7.lambda0p1.val_worst:
-    value: 16.9735
+    value: 16.9734604004
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.m7.lambda0p1.test_worst:
-    value: 16.2278
+    value: 16.2278379781
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.m7.lambda1.val_worst:
-    value: 17.5946
+    value: 17.5945601577
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.m7.lambda1.test_worst:
-    value: 16.9443
+    value: 16.9443397766
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.m7.lambda10.val_worst:
-    value: 19.4436
+    value: 19.4435771739
     fmt: '%.2f'
     source: E32
     status: final
   e32.pooled.m7.lambda10.test_worst:
-    value: 19.3545
+    value: 19.3545369669
     fmt: '%.2f'
     source: E32
     status: final

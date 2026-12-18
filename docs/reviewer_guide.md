@@ -18,7 +18,7 @@ runtimes are in [`reproduce.md`](reproduce.md).
 
 1. **Scene boundary matters.** With a central 2×2 target locked across plot
    sizes, the close camera is closest to unity at 30° (**OB 0.942**). The 20 m
-   camera stays **0.109–0.214** at 15–30° over 14–80 plants per row. Same-seed
+   camera stays **0.109–0.215** at 15–30° over 14–80 plants per row. Same-seed
    paired 15°−30° contrasts change sign across sizes (**+0.261** at 8 plants,
    **−0.047** at 20, **−0.053** at 28), so no tested far-camera elevation gives a
    near-unity target OB. The full-frame 15° readout is **0.997 at 2×14** and

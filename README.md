@@ -111,7 +111,7 @@ The public code and report archive covers the experiments that established the c
 
 **No raw data required for the statistics.** The paper, supplement, result tables, numbers and figures are directly readable in this repository:
 
-- `paper/main.pdf` (6 pages) · `paper/supplementary.pdf` (23 pages, 7 figures, 51 tables)
+- `paper/main.pdf` (6 pages) · `paper/supplementary.pdf` (24 pages, 7 figures, 51 tables)
 - `results/tables/` — final result tables, including T45–T93
 - `results/numbers.yaml` — number → value map with experiment, table and status
 - `figures/` — main, supplementary and foundation figures
@@ -142,7 +142,7 @@ python tools/verify_key_numbers.py
 
 | Path | Contents |
 |---|---|
-| `paper/` | Current anonymous main paper (6 pages) and single supplementary PDF (23 pages). |
+| `paper/` | Current anonymous main paper (6 pages) and single supplementary PDF (24 pages). |
 | `figures/paper/` | Current main figures (scene boundary; projection/occlusion) and retained paper figures. |
 | `figures/supplement/` | E27–E29 supplement figures, site map and defoliation sequence. |
 | `figures/extra/` | Foundation analysis figures from E19–E25. |

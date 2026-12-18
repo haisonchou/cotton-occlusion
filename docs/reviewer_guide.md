@@ -107,7 +107,7 @@ runtimes are in [`reproduce.md`](reproduce.md).
 
 1. The main paper: [paper/main.pdf](../paper/main.pdf) (6 pages).
 2. The single supplementary PDF: [paper/supplementary.pdf](../paper/supplementary.pdf)
-   (23 pages, 7 figures, 51 tables).
+   (24 pages, 7 figures, 51 tables).
 3. The two main figures: [scene boundary](../figures/paper/scene_boundary.webp)
    and [projection–occlusion plane](../figures/paper/projection_occlusion.webp).
 4. This page; for any number, open [`results/numbers.yaml`](../results/numbers.yaml)

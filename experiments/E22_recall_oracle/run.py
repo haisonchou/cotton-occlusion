@@ -1,4 +1,4 @@
-﻿"""E22 - detector recall and oracle-count decomposition (R5-E4).
+﻿"""E22 - detector recall and oracle-count decomposition.
 
 Two checks:
   1. Detector proxy: a fine grid of phi_min and A_min, at the half-open reference

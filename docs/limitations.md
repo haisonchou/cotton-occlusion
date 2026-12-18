@@ -1,16 +1,14 @@
 # Limitations and scope
 
 This page lists what the paper does **not** establish, and where the caveats are
-documented. It reflects the current revision (R10: public E27–E33 code, frozen
-features and field parameters, data-free statistics, abstract conditions and
-main-text exploratory diagnostics; R9 camera-distance definition, 15° cross-scale
-failure, bootstrap scope, E32++ diagnostics and repeated-split robustness remain;
-E34 is still deferred).
+documented. It accompanies the current public snapshot: E27–E33 code, frozen
+features and field parameters, data-free statistics, and the main-text
+exploratory diagnostics.
 
 ## Simulation, not oblique field validation
 
 - The results come from a structural cotton canopy (`src/cotton/model.py`) rendered with two camera models: a 1.6 m / 45° close camera and a 20 m / ~3.8° narrow-FOV camera. The 20 m is the target-to-camera Euclidean distance, not flight altitude; the camera height relative to the target changes with elevation (5.2 m at 15°). There is no real oblique UAV campaign.
-- The R6 locked-target experiment varies plot size and frame coverage; the **central 2×2 target** is a diagnostic, not a deployable camera readout. It shows how much of the readout is a property of the observation geometry rather than of the field.
+- The locked-target experiment varies plot size and frame coverage; the **central 2×2 target** is a diagnostic, not a deployable camera readout. It shows how much of the readout is a property of the observation geometry rather than of the field.
 - The real UAV images are 20 m nadir orthomosaics only. They support a composition/provenance audit, not the elevation or frame-coverage results.
 - The MARS multi-camera cotton dataset is cited but not analysed; it has no open-boll ground truth in the form needed here. MMCBE was not used. See [data_availability.md](data_availability.md).
 
@@ -32,7 +30,7 @@ E34 is still deferred).
 - The oracle count is not uniformly unbiased (nadir mean bias +2.1 / −2.1 / −9.8 pp at 20 / 50 / 80% open). The detector proxy is a hypothetical threshold model, not a trained detector.
 - E29 decomposes `OB` into projection and occlusion factors. A value near one can be cancellation between the factors, not evidence of an accurate readout.
 - E31 found no reliable two-view gain; a second image is not a general solution under the tested design.
-- E34 (occluder-type attribution for occluded open bolls) was not executed; E29 and E32 report projection/occlusion and scene-transfer readouts, not organ-class or outer-plant attribution. E32 changes outer occlusion, the visible plant set and frame coverage at once, so its degradation is a combined scene-extension effect. The repeated-split check uses five fixed 60/20/20 splits and keeps the frozen split as the primary analysis; it does not redo model selection. MARS is not analysed.
+- No organ-class or outer-plant attribution for occluded open bolls was attempted; E29 and E32 report projection/occlusion and scene-transfer readouts only. E32 changes outer occlusion, the visible plant set and frame coverage at once, so its degradation is a combined scene-extension effect. The repeated-split check uses five fixed 60/20/20 splits and keeps the frozen split as the primary analysis; it does not redo model selection. MARS is not analysed.
 
 ## Real-image composition
 

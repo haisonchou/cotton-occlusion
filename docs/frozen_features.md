@@ -16,8 +16,8 @@ without a renderer.
 | `experiments/E27_scene_convergence/out/convergence_raw.csv` | 2,100 | E27 | 210 configurations × 10 seeds (plot-size grid) |
 | `experiments/E29_projection_decomposition/out/decomposition_raw.csv` | 300 | E29 | 10 seeds × 3 stages × 2 cameras × 5 elevations |
 
-Final summary tables are in `results/tables/` (`T45`–`T89`); the per-row files
-above are the inputs for independent recomputation.
+Final summary tables are in `results/tables/` (`T45`–`T93`); the per-row files
+above are the inputs for independent recomputation. The E32-P control outputs (`e32_pooled_*.csv`) are derived from the same E32 features; see `experiments/E32_scene_calibration/README.md`.
 
 ## E32/E28 column dictionary
 

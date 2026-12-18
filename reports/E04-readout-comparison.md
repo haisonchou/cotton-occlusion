@@ -16,7 +16,7 @@ Reference configuration, azimuth 0/90, elevation 90/60/45/30/15, 384², seed 0.
 | 15.000 | 1.514 | 1.173 | 1.143 | 35.000 | 140.000 |
 
 ## Conclusion
-The three measure different targets; E09 in R2 has already unified the comparison against T_count and presents it in percentage points.
+The three measure different targets; E09 has already unified the comparison against T_count and presents it in percentage points.
 
 ## Limitations
 The detector threshold is a hypothetical value; it has not been calibrated on a real detector.

@@ -20,4 +20,4 @@ python experiments\E09_readout_target\run.py
 ```
 
 ## Paper Location
-§4.3 table/figure (R2 integration)
+§4.3 table/figure

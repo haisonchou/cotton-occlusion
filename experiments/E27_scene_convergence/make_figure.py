@@ -1,4 +1,4 @@
-"""Figure 1 (R6): visual scene-boundary summary and convergence curves.
+"""Figure 1: visual scene-boundary summary and convergence curves.
 
 Top row: the 2x14 and 2x80 far-camera views at 15 degrees and their visible
 open-boll maps.  Bottom row: the locked 2x2 target and full-frame OB curves.

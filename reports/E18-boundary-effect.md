@@ -1,7 +1,7 @@
 # E18 — Boundary effect
 
 ## Purpose
-Compare OB of 2×7, 4×7, 2×14, 4×14 plant plots along rows at 90/60/45/30/15°, to test row-end/plot boundary effects; R5 is extended to 10 seeds and close/far two cameras.
+Compare OB of 2×7, 4×7, 2×14, 4×14 plant plots along rows at 90/60/45/30/15°, to test row-end/plot boundary effects; the analysis extends to 10 seeds and close/far two cameras.
 
 ## Setup
 Reference density, topping 15, full canopy; 384²; original table seed 0; extended table seeds 0–9, two cameras, azimuth 0.

@@ -4,7 +4,7 @@
 
 ### Scene Boundaries and Viewpoint Bias in Cotton Boll-Openness Estimation
 
-**ICME 2027 submission** · **Latest revision: 18 December 2026 (R10)**
+**ICME 2027 submission**
 
 [Paper PDF](paper/main.pdf) · [Supplementary PDF](paper/supplementary.pdf) · [Figures](figures/) · [Videos](videos/)
 [Experiments](experiments/) · [Reports](reports/) · [Reviewer guide](docs/reviewer_guide.md) · [Reproduce](docs/reproduce.md) · [Data & licences](docs/data_availability.md)
@@ -33,7 +33,13 @@
 
 **How the numbers are made.** The canopy parameters are constrained by a 22-treatment / 66-quadrat field campaign, 50-plant architecture surveys, and a per-node morphology survey. Every rendered pixel carries an organ ID, so visible white area and nominal white area are measured directly—not estimated by segmentation. The simulation uses 10 seeds and a resolution-convergence check. The complete setting, tables and limitations are in the [paper](paper/main.pdf) and the [supplementary material](paper/supplementary.pdf).
 
-> **Revision note.** R10 is the reproducibility/finalization revision: public code now covers E01–E33; E27/E28/E29/E32 render without raw data via `experiments/common/field_params.csv`, and all E28/E31/E32/E33 statistics can be recomputed from the frozen per-view features with `tools/reproduce_stats.py`, then checked with `tools/verify_key_numbers.py`. The main text states the 20 m / 15° / full-frame conditions in the abstract, adds the exploratory camera-configuration × elevation interaction (17.82 pp, 95% CI 14.62–20.83) and the far-camera 15° underestimation case (90/90 views, 30 base canopies; canopy-level ΔV–ΔMAE correlation −0.27), and the supplement adds a first-page navigation table plus the existing large→small direction. Main remains 6 pages; the abstract ≤150 words. R9 finalized the fourth-round changes (camera definition, 150-word abstract, §4.3 15° comparison, T87–T89); R6/R7/R8 remain the foundation. E34 counterfactual rendering and real multi-view validation remain deferred.
+## Reproduction at a glance
+
+- **Final manuscript:** [main.pdf](paper/main.pdf) and [supplementary.pdf](paper/supplementary.pdf).
+- **Main experiment reproduction:** [docs/reproduce.md](docs/reproduce.md); install `requirements.txt`, then run `python tools/reproduce_stats.py` and `python tools/verify_key_numbers.py`.
+- **Frozen simulation features:** E27/E28/E29/E32 per-view features and splits under `experiments/*/out/`; row counts and the field dictionary are in [docs/frozen_features.md](docs/frozen_features.md).
+- **Expected numerical outputs:** [results/numbers.yaml](results/numbers.yaml), [results/tables/](results/tables/), and the verification log in [docs/repro_log.md](docs/repro_log.md).
+- **Full rendering instructions:** [docs/reproduce.md](docs/reproduce.md) with `experiments/common/field_params.csv`; raw field data are not needed for the public render entry points.
 
 ## Visual tour
 
@@ -69,7 +75,7 @@
 
 ## Claim → evidence
 
-The table links the current claims to the paper, supplement, result tables and public figures. Paper/supplement section numbers refer to the current revision.
+The table links the current claims to the paper, supplement, result tables and public figures. Paper/supplement section numbers refer to the current paper.
 
 | Claim | Experiment | Paper | Supplement | Result tables / figure |
 |---|---|---|---|---|
@@ -85,7 +91,7 @@ The table links the current claims to the paper, supplement, result tables and p
 <details>
 <summary><b>Foundation analyses (E01–E26) and older one-page reports</b></summary>
 
-The public code and report archive covers the experiments that established the canopy model, the field calibration, the readout definitions and the R5 foundation analyses. They remain useful for provenance, but the current R10 claims above take precedence.
+The public code and report archive covers the experiments that established the canopy model, the field calibration, the readout definitions and the foundation analyses. They remain useful for provenance, but the current claims above take precedence.
 
 | Topic | Experiments | English one-pager |
 |---|---|---|
@@ -105,9 +111,9 @@ The public code and report archive covers the experiments that established the c
 
 **No raw data required for the statistics.** The paper, supplement, result tables, numbers and figures are directly readable in this repository:
 
-- `paper/main.pdf` (6 pages) · `paper/supplementary.pdf` (23 pages, 7 figures, 50 tables)
-- `results/tables/` — final result tables, including the R6–R10 tables T45–T89
-- `results/numbers.yaml` — number → value map with experiment, table and status (1437 entries in the current map)
+- `paper/main.pdf` (6 pages) · `paper/supplementary.pdf` (23 pages, 7 figures, 51 tables)
+- `results/tables/` — final result tables, including T45–T93
+- `results/numbers.yaml` — number → value map with experiment, table and status
 - `figures/` — main, supplementary and foundation figures
 - `reports/` — full reports and English one-pagers; `experiments/` — E01–E33 code, READMEs and frozen outputs
 - `experiments/common/field_params.csv` — frozen field-informed parameters
@@ -126,9 +132,9 @@ python tools/verify_key_numbers.py
 ## Scope, data and limitations
 
 - **Synthetic canopies, not an oblique field campaign.** The data are 22 treatments × 3 quadrats (66 destructive quadrat samples), 50-plant architecture surveys, and one per-node survey. Raw field data and UAV images are not redistributed.
-- **Two camera models only:** 1.6 m / 45° and 20 m / ~3.8°; the R6 locked-target grid spans 2×8 to 2×80 plants (and 2, 4, 6 rows), with the 2×7 plot retained as the field reference.
+- **Two camera models only:** 1.6 m / 45° and 20 m / ~3.8°; the locked-target grid spans 2×8 to 2×80 plants (and 2, 4, 6 rows), with the 2×7 plot retained as the field reference.
 - **Real images:** 20 nadir orthomosaics, 14 plot strips for composition. No oblique images, raw overlapping frames, intrinsics/poses, or open-boll ground truth. MARS is cited but not analysed; MMCBE was not used.
-- **No universal calibration or detector.** Calibration target is $T_{\text{count}}$; on the 2×7 reference geometry conditioning still has 11.1 pp MAE, and E32 shows that this advantage is no longer evident at 2×80 without retraining (retrained error remains 15.5 pp). The per-canopy paired difference in geometry−V-only is +3.17 pp (CI 2.69–3.60) at 2×80 relative to 2×7; E34 did not separate outer occlusion from frame/plant-set change, so the degradation is a combined scene-extension effect. The detector proxy is hypothetical. A second image gives no reliable general gain (E31). Fitted models other than the linear baseline are clipped to [0, 1] before scoring; raw-vs-clipped diagnostics are in T82.
+- **No universal calibration or detector.** Calibration target is $T_{\text{count}}$; on the 2×7 reference geometry conditioning still has 11.1 pp MAE, and E32 shows that this advantage is no longer evident at 2×80 without retraining (retrained error remains 15.5 pp). The per-canopy paired difference in geometry−V-only is +3.17 pp (CI 2.69–3.60) at 2×80 relative to 2×7; the expansion changes outer occlusion, the frame and the visible plant set together, so the degradation is a combined scene-extension effect. The detector proxy is hypothetical. A second image gives no reliable general gain (E31). Fitted models other than the linear baseline are clipped to [0, 1] before scoring; raw-vs-clipped diagnostics are in T82.
 - **Model limits:** no wind, leaf motion, natural senescence, or pest damage; leaf/branch angle distributions come from three plants. The full list is in [Limitations](docs/limitations.md).
 - **Data:** He et al., *Scientific Data* (2026), doi:[10.1038/s41597-026-08656-4](https://doi.org/10.1038/s41597-026-08656-4); dataset files are `All rights reserved`. No raw data are redistributed. Code: [LICENSE](LICENSE).
 
@@ -140,12 +146,12 @@ python tools/verify_key_numbers.py
 | `figures/paper/` | Current main figures (scene boundary; projection/occlusion) and retained paper figures. |
 | `figures/supplement/` | E27–E29 supplement figures, site map and defoliation sequence. |
 | `figures/extra/` | Foundation analysis figures from E19–E25. |
-| `figures/archive/` | Superseded R5 composite figure, retained for transparency. |
+| `figures/archive/` | Superseded composite figure, retained for transparency. |
 | `docs/` | Reviewer guide, reproduction, data/licences, limitations. |
 | `experiments/` | E01–E33: runnable code, README, small outputs and frozen features. |
 | `experiments/common/` | Frozen field-informed parameters (`field_params.csv`) and notes. |
 | `reports/` | E01–E26 full reports + English one-pagers; E27–E33 READMEs. |
-| `results/` | Final tables (T03–T89), R6–R10 result CSVs, and `numbers.yaml`. |
+| `results/` | Final tables (T03–T93), result CSVs and `numbers.yaml`. |
 | `tools/` | Data-free statistics reproduction and key-number verification. |
 | `videos/` | Illustrative growth/elevation-sweep video and previews. |
 | `src/` | Structural cotton model, renderer and readout metrics. |

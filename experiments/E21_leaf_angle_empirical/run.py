@@ -1,4 +1,4 @@
-﻿"""E21 - empirical leaf-angle uncertainty and joint intervals (R5-E3).
+﻿"""E21 - empirical leaf-angle uncertainty and joint intervals.
 
 Extends the E19 scalar +/-15 deg joint sample with per-leaf resampling from the
 measured leaf/branch inclination distributions (Morphological.csv, n=29/33).

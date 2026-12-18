@@ -1,7 +1,6 @@
 meta:
   generated: '2026-12-18'
-  note: 'R8 revision: E32 main-table transfer, direct paired-change tests, P95 tail diagnostics, E33+
-    ec/leave-out checks and corrected text/registers; values and PDFs share the same source; 1294 entries.'
+  note: Frozen results; values in this file, the tables and the PDFs share the same source.
 numbers:
   calib.height.model:
     value: 0.7271
@@ -7289,4 +7288,754 @@ numbers:
     value: 6.6606
     fmt: '%.2f'
     source: E33
+    status: final
+  e32.geo_minus_trunc_nadir.small_small.abs:
+    value: 6.7843
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.geo_minus_multiview.small_small.abs:
+    value: 3.1364
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.geo_minus_sameview.small_small.abs:
+    value: 0.0591
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.geo_minus_trunc_nadir.small_large.abs:
+    value: 0.3642
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.geo_minus_multiview.small_large.abs:
+    value: 0.0341
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.geo_minus_sameview.small_large.abs:
+    value: 0.1035
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.geo_minus_trunc_nadir.large_small.abs:
+    value: 1.5991
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.geo_minus_multiview.large_small.abs:
+    value: 0.2537
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.geo_minus_sameview.large_small.abs:
+    value: 0.3186
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.geo_minus_trunc_nadir.large_large.abs:
+    value: 2.3039
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.geo_minus_multiview.large_large.abs:
+    value: 2.6049
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.geo_minus_sameview.large_large.abs:
+    value: 0.4953
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.small_only.small.mae:
+    value: 11.125
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.small_only.large.mae:
+    value: 18.4509
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.small_only.mean:
+    value: 14.788
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.small_only.worst:
+    value: 18.4509
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.small_only.p95.small:
+    value: 29.205
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.small_only.p95.large:
+    value: 51.3868
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.small_only.d_pair:
+    value: 11.2977
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.small_only.pred_sd.small:
+    value: 20.6431
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.small_only.pred_sd.large:
+    value: 22.3067
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.small_only.bias.small:
+    value: -1.5279
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.small_only.bias.large:
+    value: -11.583
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.small_only.n_small:
+    value: 720.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.pooled.small_only.n_large:
+    value: 720.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.pooled.large_only.small.mae:
+    value: 16.0194
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.large_only.large.mae:
+    value: 15.5461
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.large_only.mean:
+    value: 15.7827
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.large_only.worst:
+    value: 16.0194
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.large_only.p95.small:
+    value: 33.9996
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.large_only.p95.large:
+    value: 35.3396
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.large_only.d_pair:
+    value: 9.8804
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.large_only.pred_sd.small:
+    value: 19.7531
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.large_only.pred_sd.large:
+    value: 16.7198
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.large_only.bias.small:
+    value: 6.9649
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.large_only.bias.large:
+    value: -1.8765
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.large_only.n_small:
+    value: 720.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.pooled.large_only.n_large:
+    value: 720.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.pooled.V.small.mae:
+    value: 15.366
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.V.large.mae:
+    value: 18.169
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.V.mean:
+    value: 16.7675
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.V.worst:
+    value: 18.169
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.V.p95.small:
+    value: 33.1878
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.V.p95.large:
+    value: 41.7038
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.V.d_pair:
+    value: 7.681
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.V.pred_sd.small:
+    value: 17.1876
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.V.pred_sd.large:
+    value: 17.2513
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.V.bias.small:
+    value: 2.2711
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.V.bias.large:
+    value: -4.5065
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.V.n_small:
+    value: 720.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.pooled.V.n_large:
+    value: 720.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.pooled.geometry.small.mae:
+    value: 13.205
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.geometry.large.mae:
+    value: 16.1088
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.geometry.mean:
+    value: 14.6569
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.geometry.worst:
+    value: 16.1088
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.geometry.p95.small:
+    value: 28.735
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.geometry.p95.large:
+    value: 39.0599
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.geometry.d_pair:
+    value: 8.9231
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.geometry.pred_sd.small:
+    value: 18.1438
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.geometry.pred_sd.large:
+    value: 17.5219
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.geometry.bias.small:
+    value: 2.3935
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.geometry.bias.large:
+    value: -5.4184
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.geometry.n_small:
+    value: 720.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.pooled.geometry.n_large:
+    value: 720.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.pooled.geo_minus_V.small.diff:
+    value: -2.1611
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.geo_minus_V.small.lo:
+    value: -2.5361
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.geo_minus_V.small.hi:
+    value: -1.74
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.geo_minus_V.small.abs:
+    value: 2.1611
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.geo_minus_V.large.diff:
+    value: -2.0602
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.geo_minus_V.large.lo:
+    value: -2.4798
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.geo_minus_V.large.hi:
+    value: -1.6111
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.geo_minus_V.large.abs:
+    value: 2.0602
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.geo_minus_V.mean.diff:
+    value: -2.1106
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.geo_minus_V.mean.lo:
+    value: -2.4635
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.geo_minus_V.mean.hi:
+    value: -1.7276
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.geo_minus_V.worst.diff:
+    value: -2.0602
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.geo_minus_V.worst.lo:
+    value: -2.4798
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.geo_minus_V.worst.hi:
+    value: -1.6111
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.vs_large_only.small.diff:
+    value: -2.8144
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.vs_large_only.small.lo:
+    value: -3.4862
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.vs_large_only.small.hi:
+    value: -2.0579
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.vs_large_only.small.abs:
+    value: 2.8144
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.vs_large_only.large.diff:
+    value: 0.5627
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.vs_large_only.large.lo:
+    value: 0.2253
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.vs_large_only.large.hi:
+    value: 0.8399
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.vs_large_only.large.abs:
+    value: 0.5627
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.vs_large_only.mean.diff:
+    value: -1.1259
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.vs_large_only.mean.lo:
+    value: -1.5596
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.vs_large_only.mean.hi:
+    value: -0.6671
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.vs_large_only.worst.diff:
+    value: 0.0894
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.vs_large_only.worst.lo:
+    value: -1.4709
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.vs_large_only.worst.hi:
+    value: 0.83
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M1_small_geometry.small.20pct.bias:
+    value: 9.2755
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M1_small_geometry.small.20pct.mae:
+    value: 9.9533
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M1_small_geometry.small.50pct.bias:
+    value: -1.2628
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M1_small_geometry.small.50pct.mae:
+    value: 8.6578
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M1_small_geometry.small.80pct.bias:
+    value: -12.5964
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M1_small_geometry.small.80pct.mae:
+    value: 14.7639
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M1_small_geometry.large.20pct.bias:
+    value: 4.8936
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M1_small_geometry.large.20pct.mae:
+    value: 10.0754
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M1_small_geometry.large.50pct.bias:
+    value: -12.2619
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M1_small_geometry.large.50pct.mae:
+    value: 16.4873
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M1_small_geometry.large.80pct.bias:
+    value: -27.3807
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M1_small_geometry.large.80pct.mae:
+    value: 28.79
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M2_large_geometry.small.20pct.bias:
+    value: 20.9431
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M2_large_geometry.small.20pct.mae:
+    value: 20.9431
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M2_large_geometry.small.50pct.bias:
+    value: 7.1461
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M2_large_geometry.small.50pct.mae:
+    value: 13.1181
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M2_large_geometry.small.80pct.bias:
+    value: -7.1944
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M2_large_geometry.small.80pct.mae:
+    value: 13.997
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M2_large_geometry.large.20pct.bias:
+    value: 16.8878
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M2_large_geometry.large.20pct.mae:
+    value: 16.9269
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M2_large_geometry.large.50pct.bias:
+    value: -2.6376
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M2_large_geometry.large.50pct.mae:
+    value: 9.0851
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M2_large_geometry.large.80pct.bias:
+    value: -19.8797
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M2_large_geometry.large.80pct.mae:
+    value: 20.6263
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M3_pooled_V.small.20pct.bias:
+    value: 18.9737
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M3_pooled_V.small.20pct.mae:
+    value: 18.9737
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M3_pooled_V.small.50pct.bias:
+    value: 1.6439
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M3_pooled_V.small.50pct.mae:
+    value: 10.9546
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M3_pooled_V.small.80pct.bias:
+    value: -13.8044
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M3_pooled_V.small.80pct.mae:
+    value: 16.1698
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M3_pooled_V.large.20pct.bias:
+    value: 16.0781
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M3_pooled_V.large.20pct.mae:
+    value: 16.0781
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M3_pooled_V.large.50pct.bias:
+    value: -5.6316
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M3_pooled_V.large.50pct.mae:
+    value: 12.5255
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M3_pooled_V.large.80pct.bias:
+    value: -23.9659
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M3_pooled_V.large.80pct.mae:
+    value: 25.9034
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M4_pooled_geometry.small.20pct.bias:
+    value: 16.5456
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M4_pooled_geometry.small.20pct.mae:
+    value: 16.5543
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M4_pooled_geometry.small.50pct.bias:
+    value: 2.1835
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M4_pooled_geometry.small.50pct.mae:
+    value: 9.5028
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M4_pooled_geometry.small.80pct.bias:
+    value: -11.5487
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M4_pooled_geometry.small.80pct.mae:
+    value: 13.5577
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M4_pooled_geometry.large.20pct.bias:
+    value: 13.1863
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M4_pooled_geometry.large.20pct.mae:
+    value: 13.3752
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M4_pooled_geometry.large.50pct.bias:
+    value: -6.2845
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M4_pooled_geometry.large.50pct.mae:
+    value: 10.8307
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M4_pooled_geometry.large.80pct.bias:
+    value: -23.1571
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.bias.M4_pooled_geometry.large.80pct.mae:
+    value: 24.1205
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.m7.lambda0.val_worst:
+    value: 16.8714
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.m7.lambda0.test_worst:
+    value: 16.1088
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.m7.lambda0p01.val_worst:
+    value: 16.8814
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.m7.lambda0p01.test_worst:
+    value: 16.1211
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.m7.lambda0p1.val_worst:
+    value: 16.9735
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.m7.lambda0p1.test_worst:
+    value: 16.2278
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.m7.lambda1.val_worst:
+    value: 17.5946
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.m7.lambda1.test_worst:
+    value: 16.9443
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.m7.lambda10.val_worst:
+    value: 19.4436
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.pooled.m7.lambda10.test_worst:
+    value: 19.3545
+    fmt: '%.2f'
+    source: E32
     status: final

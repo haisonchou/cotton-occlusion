@@ -1,6 +1,6 @@
 ﻿# E25_uav_composition
 
-**Local real UAV image inventory audit and three-date composition recalculation (R5-E9)**
+**Local real UAV image inventory audit and three-date composition recalculation**
 
 ## Purpose
 - Audit the differences between the 134 PNGs in `Visible&MultiSpecPhotos` (20 visible-light + 108 single-band + 6 Z-MultiSpec) and the dataset CSV;

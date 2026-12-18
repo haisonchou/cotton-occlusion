@@ -24,7 +24,7 @@ Reference configuration; ±20% leaf length/internode, ±15° leaf/branch angle; 
 Both single-factor perturbations and topping significantly change nadir OB; no single parameter explains the full range.
 
 ## Limitations
-Only covers nadir/60°, not 45° or joint interactions; R2's E11 has already added joint sampling.
+Only covers nadir/60°, not 45° or joint interactions; E11 adds joint sampling.
 
 ## Reproduction and artifacts
 Run `python experiments\E02_parameter_sensitivity\run.py`; artifact `out/sensitivity.csv`.

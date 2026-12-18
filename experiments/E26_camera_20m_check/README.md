@@ -1,6 +1,6 @@
 # E26_camera_20m_check
 
-**Check the close/far camera models using measured composition from 20 m orthoimagery (R5-E10)**
+**Check the close/far camera models using measured composition from 20 m orthoimagery**
 
 ## Purpose
 Using the three-date real image fractions recomputed in E25, compare the 1.6 m/45° and 20 m/3.8° models on nadir white/green/W/(W+G) for the three dates; this is only a nadir consistency and composition check and cannot replace oblique-view validation.

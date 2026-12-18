@@ -2,7 +2,7 @@
 
 Reuses the existing E32 per-view predictions (no new rendering). All contrasts
 are paired by base canopy (30 held-out test canopies), with 2000 bootstrap
-resamples and seed 7, matching the R8 direct tests.
+resamples and seed 7, matching the direct paired tests.
 
 Outputs:
   out/e32_interaction.csv

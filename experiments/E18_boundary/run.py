@@ -9,7 +9,7 @@ os.makedirs(OUT, exist_ok=True)
 
 """Plot-size / periodic-boundary check: 2x7 vs 4x7, 4x14 and 2x14 (C2).
 
-R5 extension (E18): 10 seeds and both camera models are added.  The original
+Extension (E18): 10 seeds and both camera models are added.  The original
 single-seed close table (boundary.csv) is kept for T22; the extended raw and
 summary go to boundary_seeds.csv / boundary_seeds_summary.csv.
 """
@@ -59,7 +59,7 @@ def main():
     df = pd.DataFrame(rows)
     df.to_csv(os.path.join(OUT, "boundary.csv"), index=False)
 
-    # R5 extension: 10 seeds x both cameras.
+    # extension: 10 seeds x both cameras.
     ext = []
     for n_rows, n_per_row in CONFIGS:
         for seed in SEEDS:

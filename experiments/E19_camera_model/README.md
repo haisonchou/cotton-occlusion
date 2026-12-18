@@ -1,6 +1,6 @@
 ﻿# E19_camera_model
 
-**Comparison of near-range 1.6 m/45° and far-range 20 m/3.8° camera models (R5-E1)**
+**Comparison of near-range 1.6 m/45° and far-range 20 m/3.8° camera models**
 
 ## Purpose
 Address reviewer W1/Q1: OB and 10-seed intervals for the two camera models at 90/75/60/45/30/15° elevation angles and 0/45/90/135° orientations; additionally provide 100-sample joint perturbation and 20/50/60/80% bell-opening stages.

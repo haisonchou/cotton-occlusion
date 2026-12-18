@@ -10,7 +10,7 @@ Reference configuration and three geometry types; fixed seed; E01 parameters.
 Artifacts: curated figures are in `figures/paper/` and `figures/extra/`; the script generates the underlying image assets.
 
 ## Conclusion
-The visual assets support Fig. 1; R1 removed the site locator and pitch mosaic from the main text, but the files are retained.
+The visual assets support Fig. 1; the site locator and pitch mosaic were removed from the main text, but the files are retained.
 
 ## Limitations
 No paper numbers are produced; the images are illustrative and are not used as statistical evidence.

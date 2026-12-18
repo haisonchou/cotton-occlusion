@@ -89,8 +89,8 @@ def main():
              "OB = ratio of visible white area to the canopy's true white area; example seed-0 canopies.",
              ha="center", fontsize=10, color="#444444")
     fig.tight_layout(rect=(0.01, 0.04, 0.99, 0.955))
-    fig.savefig(os.path.join(OUT, "hero_same_canopy_r5.webp"), dpi=160)
-    print("wrote", os.path.join(OUT, "hero_same_canopy_r5.webp"))
+    fig.savefig(os.path.join(OUT, "hero_same_canopy_legacy.webp"), dpi=160)
+    print("wrote", os.path.join(OUT, "hero_same_canopy_legacy.webp"))
 
 
 if __name__ == "__main__":

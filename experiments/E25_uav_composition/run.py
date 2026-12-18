@@ -1,4 +1,4 @@
-﻿"""E25 - reproducible composition of the real nadir UAV images (R5-E9).
+﻿"""E25 - reproducible composition of the real nadir UAV images.
 
 The original three-date image shares (0.017/0.050, 0.027/0.41, 0.240/0.00 in
 the old hard-coded table) had no script or protocol in the repository.  This

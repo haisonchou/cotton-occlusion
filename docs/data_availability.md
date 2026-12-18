@@ -12,7 +12,7 @@ The field campaign is the Changji cotton dataset:
   - `Agronomic/Morphological.csv`: internode length, leaf/branch inclination (3 plants).
   - `Weather/Weather.csv`: daily temperature for thermal time.
   - `Visible&MultiSpecPhotos/`: visible UAV images on 30 June, 30 July and 30 September 2024.
-- The MARS multi-camera cotton dataset is cited but **not analysed**: it has six synchronized cameras, but no open-boll ground truth in the required form. MMCBE was considered (biomass tables only) and **not used** for the main results. The R6/R7/R8/R9/R10 revisions (E27–E33 plus the diagnostics) add no new raw field or UAV data; R9/R10 reuse the existing E32 per-view predictions; E30 documents the real-data scope used here. The E27–E33 simulations are generated from the field-informed canopy model and the camera configurations described in the paper.
+- The MARS multi-camera cotton dataset is cited but **not analysed**: it has six synchronized cameras, but no open-boll ground truth in the required form. MMCBE was considered (biomass tables only) and **not used** for the main results. The E27–E33 simulations add no new raw field or UAV data; they reuse the existing E32 per-view predictions and are generated from the field-informed canopy model and the camera configurations described in the paper. E30 documents the real-data scope used here.
 
 To rerun the image audit or full simulator, point `DATA_ROOT` at a local copy of the dataset; see [reproduce.md](reproduce.md). The public repository does not contain the images or their paths.
 
@@ -52,9 +52,9 @@ To rerun the image audit or full simulator, point `DATA_ROOT` at a local copy of
 
 ## What is in `results/`
 
-- `results/tables/T*.csv`: final tables, one table per experiment output; the current snapshot includes the R6–R10 tables T45–T89.
-- `results/numbers.yaml`: canonical number → value mapping with source experiment, source table, and status; R6/R7/R8/R9/R10 keys `e27.*`–`e33.*` plus `e32.direct.*`, `e32.tail.*`, `e32.interaction.*`, `e32.vchange.*`, `e32.repeat.*`, `e33.extra.*`, `e33.leaveout.*` and `e28.unclipped.*` are included. R10 adds the frozen per-view features and verify tool, not new numeric keys.
-- `reports/`: full reports for E01–E26; `reports/en/` contains short English summaries; each E27–E33 experiment has a README with design, outputs and run commands. The current R10 claims are documented in the paper, supplement and result tables listed above.
+- `results/tables/T*.csv`: final tables, one table per experiment output; the current snapshot includes result tables T45–T93.
+- `results/numbers.yaml`: canonical number → value mapping with source experiment, source table, and status; it includes `e27.*`–`e33.*` plus the E32 direct/tail/interaction/V-change/repeated-split keys, the E33 extra/leave-out keys and the E28 unclipped diagnostics. The public code and frozen features use the same snapshot.
+- `reports/`: full reports for E01–E26; `reports/en/` contains short English summaries; each E27–E33 experiment has a README with design, outputs and run commands. The current claims are documented in the paper, supplement and result tables listed above.
 
 ## How to cite (after publication)
 

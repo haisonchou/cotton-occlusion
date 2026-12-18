@@ -35,7 +35,7 @@ from scripts.fieldcal import read_field, field_params, thermal_time   # noqa: E4
 DATES = [("2024-06-30", 0.00),
          ("2024-07-30", 0.00),
          ("2024-09-30", 0.95)]
-# Measured image composition now comes from E25 (R5-E9), not a hand-typed dict.
+# Measured image composition now comes from E25, not a hand-typed dict.
 # The E25 protocol is fixed in experiments/E25_uav_composition/run.py: full
 # resolution, alpha-mask denominator, white = max(R,G,B)>=0.55 and
 # saturation<=0.10, green = G>1.10R, G>1.10B, G>=0.20, primary set = the 14

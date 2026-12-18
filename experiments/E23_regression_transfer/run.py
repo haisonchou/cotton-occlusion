@@ -1,4 +1,4 @@
-﻿"""E23 - parameterized OB regression: within-view vs cross-view/cross-camera (R5-E5).
+﻿"""E23 - parameterized OB regression: within-view vs cross-view/cross-camera.
 
 Uses the 100 E19 joint samples (same canopy parameters, both cameras and six
 views).  Fits OB on canopy parameters (leaf_scale, internode_scale, leaf_pitch,

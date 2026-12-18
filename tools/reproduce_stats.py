@@ -1,4 +1,4 @@
-"""Re-run the statistics of the E28/E31/E32/E33 analyses from frozen features.
+"""Re-run the E28/E31/E32/E33 statistics and the E32-P pooled control.
 
 No rendering and no raw field data are needed: every script reads the per-view
 CSV files shipped under experiments/*/out.  The script writes the analysis
@@ -24,8 +24,9 @@ SCRIPTS = [
     "experiments/E31_dual_view/run.py",
     "experiments/E32_scene_calibration/analyze.py",
     "experiments/E32_scene_calibration/direct_tests.py",
-    "experiments/E32_scene_calibration/round4_extra.py",
+    "experiments/E32_scene_calibration/interaction_diagnostics.py",
     "experiments/E32_scene_calibration/repeated_splits.py",
+    "experiments/E32_scene_calibration/pooled_control.py",
 ]
 
 

@@ -1,4 +1,4 @@
-﻿"""E20 - calibrate the pixel share to T_count and test transfer (R5-E2).
+﻿"""E20 - calibrate the pixel share to T_count and test transfer.
 
 Protocol (see the paper (Sec. 4.2)):
   1. Render the reference canopy at 1000..1300 degC*d (step 25), 10 seeds, both

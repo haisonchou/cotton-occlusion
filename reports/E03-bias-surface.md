@@ -18,10 +18,10 @@ Mean OB for the reference configuration (topping 15, density 18.5):
 | 75.000 | 0.369 | 0.316 | 0.484 | 0.514 |
 | 90.000 | 0.305 | 0.298 | 0.470 | 0.548 |
 
-Old azimuth decomposition table: `T07_azimuth_effect.csv` (see `T10` for the 10-seed reference values of R2).
+Old azimuth decomposition table: `T07_azimuth_effect.csv` (see `T10` for the 10-seed reference values).
 
 ## Conclusion
-Pitch and defoliation dominate OB; the seed interval and joint sampling of R2 (T10/T11) supplement the statistical uncertainty.
+Pitch and defoliation dominate OB; the seed interval and joint sampling (T10/T11) supplement the statistical uncertainty.
 
 ## Limitations
 The `az` column of the old E03 CSV is lost at non-zero azimuths; the density/topping aggregation (E12) averages over the four azimuths and does not depend on that column.

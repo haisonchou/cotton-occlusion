@@ -1,4 +1,4 @@
-﻿"""E26 - 20 m orthomosaic vs close/far camera predictions at three dates (R5-E10).
+﻿"""E26 - 20 m orthomosaic vs close/far camera predictions at three dates.
 
 Uses the E25 image shares (plot strips, full resolution) and the same dates /
 thermal times / defoliation settings as E05.  This is a nadir consistency check,

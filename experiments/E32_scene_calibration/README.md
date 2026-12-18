@@ -31,15 +31,19 @@ expansion to 2x80, using the same 150 base canopies, parameters, seeds and
 - `direct_tests.py` computes the direct paired tests and tail diagnostics
   (`e32_gain_change.csv`, `e32_tail_summary.csv`): geometry advantage change
   3.17 pp, cross-scale degradation 7.33 pp, retrain recovery -2.90 pp.
-- `round4_extra.py` computes the exploratory camera-configuration x elevation
+- `interaction_diagnostics.py` computes the exploratory camera-configuration x elevation
   interaction and same-canopy V/error changes
   (`e32_interaction.csv`, `e32_vchange.csv`).
 - `repeated_splits.py` reruns five stratified 60/20/20 splits
   (`e32_repeated_splits.csv`).
+- `pooled_control.py` fits the single-scale and pooled models on the same frozen
+  rows and reports the E32-P control: S/L MAE, worst MAE, P95 per scale,
+  D_pair, prediction SD, stage bias and the M7 validation self-check. Outputs:
+  `e32_pooled_summary.csv`, `e32_pooled_paired.csv`, `e32_pooled_by_stage.csv`,
+  `e32_pooled_m7.csv`; see supplement Table 51.
 
-Main Table 1 reports small->small, small->large and large->large.  The existing
-large->small results are in `e32_model_summary.csv` and `e32_paired.csv`, and
-are reported in the supplement.
+Main Table 1 reports all four transfer directions. The large->small results are
+in `e32_model_summary.csv` and `e32_paired.csv`, and are reported in the supplement.
 
 ## Run
 
@@ -47,8 +51,9 @@ are reported in the supplement.
 python experiments/E32_scene_calibration/run.py             # about 45 min, 8 workers
 python experiments/E32_scene_calibration/analyze.py
 python experiments/E32_scene_calibration/direct_tests.py
-python experiments/E32_scene_calibration/round4_extra.py
+python experiments/E32_scene_calibration/interaction_diagnostics.py
 python experiments/E32_scene_calibration/repeated_splits.py
+python experiments/E32_scene_calibration/pooled_control.py
 ```
 
 `E32_WORKERS` controls the process count (default 8) and `E32_SAMPLES` limits the

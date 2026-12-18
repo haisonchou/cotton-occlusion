@@ -18,12 +18,12 @@ python -m pip install -r requirements.txt
 ## What is in the repository
 
 - `paper/main.pdf` (6 pages) and `paper/supplementary.pdf`
-- `results/tables/` — final tables, including T45–T89
+- `results/tables/` — final tables, including T45–T93
 - `results/numbers.yaml` — number → value map with experiment, table and status
 - `figures/` — paper, supplement and foundation figures
 - `experiments/E01_*` … `experiments/E26_*` — foundation code, README and
   small outputs (raw data required for the field-calibration/image steps)
-- `experiments/E27_*` … `experiments/E33_*` — R6–R10 code, README, frozen
+- `experiments/E27_*` … `experiments/E33_*` — code, README, frozen
   per-view features and small outputs (E30 is a scope statement in the
   supplement, with no new code)
 - `experiments/common/field_params.csv` — frozen field-informed parameters
@@ -37,9 +37,12 @@ Open the paper and supplement, then use:
 ```text
 figures/paper/           main Fig. 1–2
 figures/supplement/      supplementary visual gallery
-results/tables/          final CSV tables (T03–T89)
+results/tables/          final CSV tables (T03–T93)
 results/numbers.yaml     numeric map
-experiments/E27_*/out/   frozen features for E27, E28, E29, E32
+experiments/E27_scene_convergence/out/           frozen features for E27
+experiments/E28_bounded_calibration/out/         frozen features for E28
+experiments/E29_projection_decomposition/out/    frozen features for E29
+experiments/E32_scene_calibration/out/           frozen features for E32
 docs/frozen_features.md  field dictionary, row counts, split/seeds
 ```
 
@@ -50,7 +53,7 @@ corresponding CSV.
 
 ## Statistics without raw data (E27–E33)
 
-The E28/E31/E32/E33 analyses read the frozen CSVs and need no rendering:
+The E28/E31/E32/E33 analyses and the E32-P pooled-scale control read the frozen CSVs and need no rendering:
 
 ```bash
 python tools/reproduce_stats.py
@@ -59,7 +62,7 @@ python tools/verify_key_numbers.py
 
 `reproduce_stats.py` runs, in order:
 `E28 analyze.py` → `E33 run.py`/`run_extra.py` → `E31 run.py` →
-`E32 analyze.py`/`direct_tests.py`/`round4_extra.py`/`repeated_splits.py`,
+`E32 analyze.py`/`direct_tests.py`/`interaction_diagnostics.py`/`repeated_splits.py`/`pooled_control.py`,
 then calls `verify_key_numbers.py`.  It writes the analysis tables in place
 under each experiment's `out/`; use `git diff` to confirm that the regenerated
 values match the committed copies.  The statistics run in minutes; E28
@@ -67,10 +70,10 @@ values match the committed copies.  The statistics run in minutes; E28
 
 Tested on 2026-12-18 with Python 3.12.7: the base environment had numpy 1.26.4,
 pandas 2.2.2 and scikit-learn 1.5.1; a clean venv with numpy 2.5.5, pandas
-3.1.2 and scikit-learn 1.10.0 (full `requirements.txt`) passed all 33 key-number
+3.1.2 and scikit-learn 1.10.0 (full `requirements.txt`) passed all key-number
 checks.  Regenerated tables can differ in the last floating-point digits across
 these versions; the committed `out/` CSVs are the canonical copies and the
-verification tolerances cover the differences.
+verification tolerances cover the differences. The recorded clean-environment run is in [repro_log.md](repro_log.md).
 
 ## Rendering without raw data (E27/E28/E29/E32)
 
@@ -129,12 +132,11 @@ machine:
 
 ## Number provenance
 
-`results/numbers.yaml` records value, experiment, table and status.  R10
-reuses the existing R6–R9 keys for the frozen results; the new checks are in
-`tools/verify_key_numbers.py`.  R9 entries cover `e32.interaction.*`,
-`e32.vchange.*` and `e32.repeat.*`; R8 entries cover `e32.direct.*`,
-`e32.tail.*`, `e33.extra.*`, `e33.leaveout.*` and `e28.unclipped.*`; R7 entries
-cover `e32.*`/`e33.*` and the label/scene audits; R6 entries cover `e27.*`–`e31.*`.
+`results/numbers.yaml` records value, experiment, table and status. It includes
+entries for E27–E33, including the E32 direct/tail/interaction/V-change/
+repeated-split keys, the E33 feature/leave-out keys and the E28 unclipped
+diagnostics. `tools/verify_key_numbers.py` records the expected values and
+tolerances.
 The corresponding CSV exports are under `results/tables/`.
 
 ## What is not included

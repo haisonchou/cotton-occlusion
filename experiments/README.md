@@ -2,7 +2,7 @@
 
 Each experiment directory contains a `run.py`, a `README.md`, and the small result files used by the paper. Raw field/UAV data are not included. E01–E26 read `DATA_ROOT`; E27–E33 run from the frozen features and frozen field parameters shipped here. All final tables are in `results/tables/`.
 
-> **Current revision (R10).** This public code snapshot covers E01–E33 (E30 is the real-data scope statement in the supplement, with no new code). E27–E33 include the R6/R7/R8/R9 analyses: label/scene audits, E32 scene-scale transfer with direct paired tests and tail diagnostics, E33 feature ablation/leave-out checks, and the R9 interaction/V-change/repeated-split diagnostics. Frozen per-view features and the field parameters are under the experiment `out/` directories and `experiments/common/`; the statistics can be rerun with `python tools/reproduce_stats.py`. See the [paper](../paper/main.pdf) and [supplement](../paper/supplementary.pdf) for claims, and `results/tables/` for T45–T89.
+> **Current public snapshot.** This code snapshot covers E01–E33 (E30 is the real-data scope statement in the supplement, with no new code). E27–E33 include the label/scene audits, E32 scene-scale transfer with direct paired tests and tail diagnostics, E33 feature ablation/leave-out checks, and the E32 interaction/V-change/repeated-split diagnostics plus the pooled-scale control. Frozen per-view features and the field parameters are under the experiment `out/` directories and `experiments/common/`; the statistics can be rerun with `python tools/reproduce_stats.py`. See the [paper](../paper/main.pdf) and [supplement](../paper/supplementary.pdf) for claims, and `results/tables/` for T45–T93.
 
 | ID | Question / content |
 |---|---|
@@ -40,7 +40,7 @@ Each experiment directory contains a `run.py`, a `README.md`, and the small resu
 | E32 | Scene-scale calibration transfer (2×7→2×80; includes large→small) |
 | E33 | Geometry feature ablation and leave-one-view diagnostics |
 
-Foundation experiments most relevant to the current paper: **E01/E05** (calibration/data), **E18** (boundary), and **E19–E26** (camera model, calibration transfer, uncertainty, readout and real-image composition). The current R10 claims are E27–E33 plus the R6–R10 diagnostics, documented in the paper/supplement. The reviewer guide maps both layers.
+Foundation experiments most relevant to the current paper: **E01/E05** (calibration/data), **E18** (boundary), and **E19–E26** (camera model, calibration transfer, uncertainty, readout and real-image composition). The current claims use E27–E33 and the associated diagnostics, documented in the paper/supplement. The reviewer guide maps both layers.
 
 Run an experiment with the dataset available:
 

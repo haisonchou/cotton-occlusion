@@ -1,6 +1,6 @@
 # E20_calibration_transfer
 
-**Calibration from pixel fraction to T_count, cross-geometry/cross-camera transfer, and decision delays (R5-E2)**
+**Calibration from pixel fraction to T_count, cross-geometry/cross-camera transfer, and decision delays**
 
 ## Purpose
 Reviewer W2/3.9-2/3.10-2/Q2/Q3: replace the percentage-point error from directly subtracting count share from area share with the residual error of "calibrating on a reference geometry and then transferring"; also recompute the 40%/60% threshold delay days.

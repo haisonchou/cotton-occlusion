@@ -1,4 +1,4 @@
-﻿"""E19 - camera-model curves for the R5 revision (R5-E1).
+﻿"""E19 - camera-model curves.
 
 Compare the close-range 1.6 m / 45 deg camera with a 20 m narrow-FOV camera
 (field of view chosen to keep the same ground extent) on the reference canopy.

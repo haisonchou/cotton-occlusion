@@ -20,7 +20,7 @@ All figures are self-rendered or self-drawn. No raw UAV image is redistributed. 
 | `site_map.webp` | Field location in Xinjiang | data provenance |
 | `defoliation_sequence.webp` | Illustrative defoliation sequence | foundation check |
 
-The 15-page supplement also contains the E27–E31 tables and the readout/uncertainty checks.
+The 23-page supplement also contains the E27–E31 tables and the readout/uncertainty checks.
 
 ## Foundation extra figures (`figures/extra/`)
 
@@ -35,12 +35,12 @@ Generated from the released CSV tables.
 | `E24_leaf_area.webp` | E24 | model white/green shares vs leaf-length scale |
 | `E25_real_composition.webp` | E25 | real-image white/green composition by date |
 
-These are foundation analyses; where an earlier summary differs from the current R6 paper, the paper and supplement are authoritative.
+These are foundation analyses; where an earlier summary differs from the current paper, the paper and supplement are authoritative.
 
 ## Archive (`figures/archive/`)
 
-- `results_panel_r5.webp` — the R5 composite main-result figure, superseded by the R6 scene-boundary and projection/occlusion figures. Retained for transparency.
+- `results_panel_legacy.webp` — the composite main-result figure, superseded by the scene-boundary and projection/occlusion figures. Retained for transparency.
 
 ## Hero / README assets
 
-`docs/assets/hero_scene_boundary.webp` is the current R6 homepage hero: 2×14 and 2×80 plots, camera views and visible open-boll maps, with 10-seed full-frame OB labels. It is derived from the R6 E27 scene-boundary renders and figures. The older `docs/assets/archive/hero_same_canopy_r5.webp` is retained only as a historical asset.
+`docs/assets/hero_scene_boundary.webp` is the current homepage hero: 2×14 and 2×80 plots, camera views and visible open-boll maps, with 10-seed full-frame OB labels. It is derived from the E27 scene-boundary renders and figures. The older `docs/assets/archive/hero_same_canopy_legacy.webp` is retained only as a historical asset.

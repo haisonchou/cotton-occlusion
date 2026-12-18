@@ -1,4 +1,4 @@
-﻿"""E24 - leaf-area matching against the real images (R5-E6).
+﻿"""E24 - leaf-area matching against the real images.
 
 At the 30 July state the model green frame share is lower than the image, and
 the W/(W+G) ratio is about 3.4.  Here we increase leaf length and ask how much

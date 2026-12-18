@@ -58,7 +58,7 @@ class Params:
     phyllotaxis: float = 137.5
     branch_angle_u: float = 60.0     # away from the stem
     branch_angle_l: float = 15.0     # droop
-    # optional empirical distributions (R5-E21): if set, each leaf/branch draws
+    # optional empirical distributions: if set, each leaf/branch draws
     # from these measured angles instead of the scalar +/- jitter
     leaf_pitch_samples: tuple = None
     branch_angle_samples: tuple = None

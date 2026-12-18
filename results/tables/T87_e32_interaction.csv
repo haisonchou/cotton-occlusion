@@ -1,0 +1,6 @@
+quantity,definition,mean_pp,lo_pp,hi_pp,n_base_canopies,n_views_per_cell
+camera_diff_15,Far minus close geometry MAE at 15 deg on 2x80,20.030984700874274,16.658573758043868,23.07750618658949,30,90
+camera_diff_90,Far minus close geometry MAE at 90 deg on 2x80,2.208930068964274,1.6089499956216229,2.7995998950604237,30,90
+elevation_effect_close,15 minus 90 deg geometry MAE for the close camera on 2x80,-5.065366331336727,-7.284615939888932,-2.8800806579498803,30,90
+elevation_effect_far,15 minus 90 deg geometry MAE for the far camera on 2x80,12.756688300573275,10.258893920431019,15.34776537599082,30,90
+interaction,"(far15-far90) minus (close15-close90), paired by base canopy",17.822054631910007,14.617825096563418,20.829868056231764,30,90

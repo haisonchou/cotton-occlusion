@@ -6575,3 +6575,718 @@ numbers:
     fmt: '%.2f'
     source: E33
     status: final
+  e32.interaction.camera_diff_15.mean:
+    value: 20.031
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.interaction.camera_diff_15.lo:
+    value: 16.6586
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.interaction.camera_diff_15.hi:
+    value: 23.0775
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.interaction.camera_diff_15.n:
+    value: 30.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.interaction.camera_diff_15.n_views_per_cell:
+    value: 90.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.interaction.camera_diff_90.mean:
+    value: 2.2089
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.interaction.camera_diff_90.lo:
+    value: 1.6089
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.interaction.camera_diff_90.hi:
+    value: 2.7996
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.interaction.camera_diff_90.n:
+    value: 30.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.interaction.camera_diff_90.n_views_per_cell:
+    value: 90.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.interaction.elevation_effect_close.mean:
+    value: -5.0654
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.interaction.elevation_effect_close.lo:
+    value: -7.2846
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.interaction.elevation_effect_close.hi:
+    value: -2.8801
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.interaction.elevation_effect_close.n:
+    value: 30.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.interaction.elevation_effect_close.n_views_per_cell:
+    value: 90.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.interaction.elevation_effect_far.mean:
+    value: 12.7567
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.interaction.elevation_effect_far.lo:
+    value: 10.2589
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.interaction.elevation_effect_far.hi:
+    value: 15.3478
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.interaction.elevation_effect_far.n:
+    value: 30.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.interaction.elevation_effect_far.n_views_per_cell:
+    value: 90.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.interaction.interaction.mean:
+    value: 17.8221
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.interaction.interaction.lo:
+    value: 14.6178
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.interaction.interaction.hi:
+    value: 20.8299
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.interaction.interaction.n:
+    value: 30.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.interaction.interaction.n_views_per_cell:
+    value: 90.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.vchange.close_15.n:
+    value: 90.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.vchange.close_15.V_small:
+    value: 0.2058
+    fmt: '%.3f'
+    source: E32
+    status: final
+  e32.vchange.close_15.V_large:
+    value: 0.2146
+    fmt: '%.3f'
+    source: E32
+    status: final
+  e32.vchange.close_15.delta_V:
+    value: 0.0088
+    fmt: '%.3f'
+    source: E32
+    status: final
+  e32.vchange.close_15.MAE_small:
+    value: 7.4165
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.close_15.MAE_large:
+    value: 10.5912
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.close_15.delta_MAE:
+    value: 3.1747
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.close_15.under_small_pct:
+    value: 37.7778
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.vchange.close_15.under_large_pct:
+    value: 34.4444
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.vchange.close_15.corr:
+    value: 0.6351
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.close_30.n:
+    value: 90.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.vchange.close_30.V_small:
+    value: 0.1849
+    fmt: '%.3f'
+    source: E32
+    status: final
+  e32.vchange.close_30.V_large:
+    value: 0.164
+    fmt: '%.3f'
+    source: E32
+    status: final
+  e32.vchange.close_30.delta_V:
+    value: -0.0209
+    fmt: '%.3f'
+    source: E32
+    status: final
+  e32.vchange.close_30.MAE_small:
+    value: 8.4038
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.close_30.MAE_large:
+    value: 11.9082
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.close_30.delta_MAE:
+    value: 3.5044
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.close_30.under_small_pct:
+    value: 37.7778
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.vchange.close_30.under_large_pct:
+    value: 57.7778
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.vchange.close_30.corr:
+    value: -0.5705
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.close_45.n:
+    value: 90.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.vchange.close_45.V_small:
+    value: 0.1462
+    fmt: '%.3f'
+    source: E32
+    status: final
+  e32.vchange.close_45.V_large:
+    value: 0.1145
+    fmt: '%.3f'
+    source: E32
+    status: final
+  e32.vchange.close_45.delta_V:
+    value: -0.0316
+    fmt: '%.3f'
+    source: E32
+    status: final
+  e32.vchange.close_45.MAE_small:
+    value: 10.2227
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.close_45.MAE_large:
+    value: 14.6522
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.close_45.delta_MAE:
+    value: 4.4294
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.close_45.under_small_pct:
+    value: 50.0
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.vchange.close_45.under_large_pct:
+    value: 65.5556
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.vchange.close_45.corr:
+    value: -0.7657
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.close_90.n:
+    value: 90.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.vchange.close_90.V_small:
+    value: 0.0812
+    fmt: '%.3f'
+    source: E32
+    status: final
+  e32.vchange.close_90.V_large:
+    value: 0.0857
+    fmt: '%.3f'
+    source: E32
+    status: final
+  e32.vchange.close_90.delta_V:
+    value: 0.0045
+    fmt: '%.3f'
+    source: E32
+    status: final
+  e32.vchange.close_90.MAE_small:
+    value: 15.5678
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.close_90.MAE_large:
+    value: 15.6566
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.close_90.delta_MAE:
+    value: 0.0887
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.close_90.under_small_pct:
+    value: 48.8889
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.vchange.close_90.under_large_pct:
+    value: 48.8889
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.vchange.close_90.corr:
+    value: -0.1409
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.far_15.n:
+    value: 90.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.vchange.far_15.V_small:
+    value: 0.167
+    fmt: '%.3f'
+    source: E32
+    status: final
+  e32.vchange.far_15.V_large:
+    value: 0.0506
+    fmt: '%.3f'
+    source: E32
+    status: final
+  e32.vchange.far_15.delta_V:
+    value: -0.1164
+    fmt: '%.3f'
+    source: E32
+    status: final
+  e32.vchange.far_15.MAE_small:
+    value: 9.0332
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.far_15.MAE_large:
+    value: 30.6222
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.far_15.delta_MAE:
+    value: 21.589
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.far_15.under_small_pct:
+    value: 38.8889
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.vchange.far_15.under_large_pct:
+    value: 100.0
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.vchange.far_15.corr:
+    value: -0.2722
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.far_30.n:
+    value: 90.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.vchange.far_30.V_small:
+    value: 0.1523
+    fmt: '%.3f'
+    source: E32
+    status: final
+  e32.vchange.far_30.V_large:
+    value: 0.0526
+    fmt: '%.3f'
+    source: E32
+    status: final
+  e32.vchange.far_30.delta_V:
+    value: -0.0997
+    fmt: '%.3f'
+    source: E32
+    status: final
+  e32.vchange.far_30.MAE_small:
+    value: 9.7429
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.far_30.MAE_large:
+    value: 24.8665
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.far_30.delta_MAE:
+    value: 15.1236
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.far_30.under_small_pct:
+    value: 41.1111
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.vchange.far_30.under_large_pct:
+    value: 95.5556
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.vchange.far_30.corr:
+    value: -0.3928
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.far_45.n:
+    value: 90.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.vchange.far_45.V_small:
+    value: 0.1289
+    fmt: '%.3f'
+    source: E32
+    status: final
+  e32.vchange.far_45.V_large:
+    value: 0.0547
+    fmt: '%.3f'
+    source: E32
+    status: final
+  e32.vchange.far_45.delta_V:
+    value: -0.0742
+    fmt: '%.3f'
+    source: E32
+    status: final
+  e32.vchange.far_45.MAE_small:
+    value: 11.4532
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.far_45.MAE_large:
+    value: 21.4452
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.far_45.delta_MAE:
+    value: 9.992
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.far_45.under_small_pct:
+    value: 47.7778
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.vchange.far_45.under_large_pct:
+    value: 72.2222
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.vchange.far_45.corr:
+    value: -0.5151
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.far_90.n:
+    value: 90.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e32.vchange.far_90.V_small:
+    value: 0.0635
+    fmt: '%.3f'
+    source: E32
+    status: final
+  e32.vchange.far_90.V_large:
+    value: 0.0569
+    fmt: '%.3f'
+    source: E32
+    status: final
+  e32.vchange.far_90.delta_V:
+    value: -0.0066
+    fmt: '%.3f'
+    source: E32
+    status: final
+  e32.vchange.far_90.MAE_small:
+    value: 17.1599
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.far_90.MAE_large:
+    value: 17.8655
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.far_90.delta_MAE:
+    value: 0.7056
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.vchange.far_90.under_small_pct:
+    value: 55.5556
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.vchange.far_90.under_large_pct:
+    value: 55.5556
+    fmt: '%.1f'
+    source: E32
+    status: final
+  e32.vchange.far_90.corr:
+    value: -0.1906
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.split0.MAE_geometry_small:
+    value: 11.2321
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.split0.MAE_geometry_large:
+    value: 17.8294
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.split0.advantage_change:
+    value: 2.8964
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.split0.cross_scale_degradation:
+    value: 6.5972
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.split0.retrain_recovery:
+    value: -2.3917
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.split1.MAE_geometry_small:
+    value: 12.0264
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.split1.MAE_geometry_large:
+    value: 18.2696
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.split1.advantage_change:
+    value: 2.7323
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.split1.cross_scale_degradation:
+    value: 6.2432
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.split1.retrain_recovery:
+    value: -2.0543
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.split2.MAE_geometry_small:
+    value: 12.6251
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.split2.MAE_geometry_large:
+    value: 20.0088
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.split2.advantage_change:
+    value: 3.0315
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.split2.cross_scale_degradation:
+    value: 7.3837
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.split2.retrain_recovery:
+    value: -3.0528
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.split3.MAE_geometry_small:
+    value: 12.2622
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.split3.MAE_geometry_large:
+    value: 18.3661
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.split3.advantage_change:
+    value: 2.7052
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.split3.cross_scale_degradation:
+    value: 6.1039
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.split3.retrain_recovery:
+    value: -2.4521
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.split4.MAE_geometry_small:
+    value: 11.3756
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.split4.MAE_geometry_large:
+    value: 17.5241
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.split4.advantage_change:
+    value: 2.6233
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.split4.cross_scale_degradation:
+    value: 6.1485
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.split4.retrain_recovery:
+    value: -1.9192
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.advantage_change.mean:
+    value: 2.7977
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.advantage_change.min:
+    value: 2.6233
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.advantage_change.max:
+    value: 3.0315
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.cross_scale_degradation.mean:
+    value: 6.4953
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.cross_scale_degradation.min:
+    value: 6.1039
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.cross_scale_degradation.max:
+    value: 7.3837
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.retrain_recovery.mean:
+    value: -2.374
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.retrain_recovery.min:
+    value: -3.0528
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.retrain_recovery.max:
+    value: -1.9192
+    fmt: '%.2f'
+    source: E32
+    status: final
+  e32.repeat.n_splits:
+    value: 5.0
+    fmt: '%d'
+    source: E32
+    status: final
+  e33.geo_minus_V.abs:
+    value: 3.1364
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.both.diff.min:
+    value: 1.6766
+    fmt: '%.2f'
+    source: E33
+    status: final
+  e33.leaveout.both.diff.max:
+    value: 6.6606
+    fmt: '%.2f'
+    source: E33
+    status: final

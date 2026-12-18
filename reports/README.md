@@ -2,7 +2,7 @@
 
 The repository contains one six-part report per experiment. The reviewer-facing **English one-pagers** are in [reports/en/](en/); the full reports are in this directory and contain the complete settings, numbers, limitations, and reproduction commands.
 
-> **Current revision.** The R8 revision (corrected text/units, E32 main-table transfer, direct paired tests and P95 tail diagnostics, E33+ checks; E34 deferred) is documented in the [main paper](../paper/main.pdf), the [supplement](../paper/supplementary.pdf), the R6/R7/R8 result tables and the [reviewer guide](../docs/reviewer_guide.md). The reports below are the E01–E26 foundation archive; where an earlier summary differs, the current paper and supplement are authoritative. The R6/R7/R8 analyses E27–E33 and new diagnostics are represented by result tables and numeric entries in this public snapshot, not by full public reports.
+> **Current revision.** The R9 revision (camera-distance definition, shortened abstract and reorganized contributions, 15° cross-scale failure in the main text, bootstrap scope, E32++ exploratory diagnostics and repeated-split robustness; E34 deferred) is documented in the [main paper](../paper/main.pdf), the [supplement](../paper/supplementary.pdf), the R6/R7/R8/R9 result tables and the [reviewer guide](../docs/reviewer_guide.md). The reports below are the E01–E26 foundation archive; where an earlier summary differs, the current paper and supplement are authoritative. The R6/R7/R8/R9 analyses E27–E33 and new diagnostics are represented by result tables and numeric entries in this public snapshot, not by full public reports.
 
 ## English one-pagers (foundation analyses)
 

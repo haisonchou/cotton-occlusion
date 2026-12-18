@@ -12,7 +12,7 @@ The field campaign is the Changji cotton dataset:
   - `Agronomic/Morphological.csv`: internode length, leaf/branch inclination (3 plants).
   - `Weather/Weather.csv`: daily temperature for thermal time.
   - `Visible&MultiSpecPhotos/`: visible UAV images on 30 June, 30 July and 30 September 2024.
-- The MARS multi-camera cotton dataset is cited but **not analysed**: it has six synchronized cameras, but no open-boll ground truth in the required form. MMCBE was considered (biomass tables only) and **not used** for the main results. The R6/R7/R8 revisions (E27–E33 plus the R8 diagnostics) add no new raw field or UAV data; E30 documents the real-data scope used here. The E27–E33 simulations are generated from the field-calibrated canopy model and the camera configurations described in the paper.
+- The MARS multi-camera cotton dataset is cited but **not analysed**: it has six synchronized cameras, but no open-boll ground truth in the required form. MMCBE was considered (biomass tables only) and **not used** for the main results. The R6/R7/R8/R9 revisions (E27–E33 plus the R8/R9 diagnostics) add no new raw field or UAV data; R9 reuses the existing E32 per-view predictions; E30 documents the real-data scope used here. The E27–E33 simulations are generated from the field-informed canopy model and the camera configurations described in the paper.
 
 To rerun the image audit or full simulator, point `DATA_ROOT` at a local copy of the dataset; see [reproduce.md](reproduce.md). The public repository does not contain the images or their paths.
 
@@ -35,9 +35,9 @@ To rerun the image audit or full simulator, point `DATA_ROOT` at a local copy of
 
 ## What is in `results/`
 
-- `results/tables/T*.csv`: final tables, one table per experiment output; the current snapshot includes the R6/R7/R8 tables T45–T86.
-- `results/numbers.yaml`: canonical number → value mapping with source experiment, source table, and status; R6/R7/R8 keys `e27.*`–`e33.*` plus `e32.direct.*`, `e32.tail.*`, `e33.extra.*`, `e33.leaveout.*` and `e28.unclipped.*` are included.
-- `reports/`: full reports for E01–E26; `reports/en/` contains short English summaries. The current R8 claims are documented in the paper, supplement and result tables listed above.
+- `results/tables/T*.csv`: final tables, one table per experiment output; the current snapshot includes the R6/R7/R8/R9 tables T45–T89.
+- `results/numbers.yaml`: canonical number → value mapping with source experiment, source table, and status; R6/R7/R8/R9 keys `e27.*`–`e33.*` plus `e32.direct.*`, `e32.tail.*`, `e32.interaction.*`, `e32.vchange.*`, `e32.repeat.*`, `e33.extra.*`, `e33.leaveout.*` and `e28.unclipped.*` are included.
+- `reports/`: full reports for E01–E26; `reports/en/` contains short English summaries. The current R9 claims are documented in the paper, supplement and result tables listed above.
 
 ## How to cite (after publication)
 

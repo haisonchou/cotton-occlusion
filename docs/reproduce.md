@@ -2,7 +2,7 @@
 
 ## Environment
 
-- Python 3.10+ (tested with Python 3.12).
+- Python 3.10+ (tested with Python 3.12.7).
 - Install dependencies:
 
 ```bash
@@ -10,18 +10,25 @@ python -m pip install -r requirements.txt
 ```
 
 - No GPU is needed. The simulation is CPU-only.
-- Raw field data and UAV images are **not** included; see [data_availability.md](data_availability.md). Set `DATA_ROOT` to the dataset location.
+- Raw field data and UAV images are **not** included; see
+  [data_availability.md](data_availability.md).
+- E01–E26 read the raw Changji dataset (`DATA_ROOT`).  E27–E33 can be run from
+  the frozen features and frozen field parameters in this repository.
 
 ## What is in the repository
 
-The current paper, supplement, result tables, numbers and figures are included so readers can inspect every claim without rerunning the simulator:
-
-- `paper/main.pdf` (6 pages) and `paper/supplementary.pdf` (21 pages, 7 figures, 50 tables)
-- `results/tables/` — final tables, including the R6/R7/R8/R9 tables T45–T89
-- `results/numbers.yaml` — number → value map with experiment, table and status; R6/R7/R8/R9 keys `e27.*`–`e33.*` plus `e32.direct.*`, `e32.tail.*`, `e32.interaction.*`, `e32.vchange.*`, `e32.repeat.*`, `e33.extra.*`, `e33.leaveout.*` and `e28.unclipped.*` are included
-- `figures/paper/` (main figures), `figures/supplement/` (R6/R7/R8 supplement figures), `figures/extra/` (foundation analyses), `figures/archive/` (superseded images)
-
-The public simulation code snapshot covers **E01–E26**, the foundation experiments: field calibration, camera-model curves, readout comparisons, image composition and uncertainty analyses. The additional R6/R7/R8/R9 analyses (E27–E33, plus R8/R9 diagnostics) are reported in the paper and supplement; their result tables and numeric entries are included here. The experiment/report archive is therefore the foundation provenance, not a complete standalone R9 simulator package.
+- `paper/main.pdf` (6 pages) and `paper/supplementary.pdf`
+- `results/tables/` — final tables, including T45–T89
+- `results/numbers.yaml` — number → value map with experiment, table and status
+- `figures/` — paper, supplement and foundation figures
+- `experiments/E01_*` … `experiments/E26_*` — foundation code, README and
+  small outputs (raw data required for the field-calibration/image steps)
+- `experiments/E27_*` … `experiments/E33_*` — R6–R10 code, README, frozen
+  per-view features and small outputs (E30 is a scope statement in the
+  supplement, with no new code)
+- `experiments/common/field_params.csv` — frozen field-informed parameters
+- `tools/reproduce_stats.py`, `tools/verify_key_numbers.py` — data-free
+  statistical reproduction and key-number checks
 
 ## Inspect without raw data
 
@@ -32,10 +39,55 @@ figures/paper/           main Fig. 1–2
 figures/supplement/      supplementary visual gallery
 results/tables/          final CSV tables (T03–T89)
 results/numbers.yaml     numeric map
-reports/en/              English one-pagers for E01–E26
+experiments/E27_*/out/   frozen features for E27, E28, E29, E32
+docs/frozen_features.md  field dictionary, row counts, split/seeds
 ```
 
-For the current claim-to-evidence map, use [reviewer_guide.md](reviewer_guide.md). For any number, search `results/numbers.yaml` for its key, follow its `source`/`table`, and open the corresponding CSV.
+For the claim-to-evidence map, use
+[reviewer_guide.md](reviewer_guide.md).  For any number, search
+`results/numbers.yaml` for its key, follow its `source`/`table`, and open the
+corresponding CSV.
+
+## Statistics without raw data (E27–E33)
+
+The E28/E31/E32/E33 analyses read the frozen CSVs and need no rendering:
+
+```bash
+python tools/reproduce_stats.py
+python tools/verify_key_numbers.py
+```
+
+`reproduce_stats.py` runs, in order:
+`E28 analyze.py` → `E33 run.py`/`run_extra.py` → `E31 run.py` →
+`E32 analyze.py`/`direct_tests.py`/`round4_extra.py`/`repeated_splits.py`,
+then calls `verify_key_numbers.py`.  It writes the analysis tables in place
+under each experiment's `out/`; use `git diff` to confirm that the regenerated
+values match the committed copies.  The statistics run in minutes; E28
+`analyze.py` needs `scikit-learn` (listed in `requirements.txt`).
+
+Tested on 2026-12-18 with Python 3.12.7: the base environment had numpy 1.26.4,
+pandas 2.2.2 and scikit-learn 1.5.1; a clean venv with numpy 2.5.5, pandas
+3.1.2 and scikit-learn 1.10.0 (full `requirements.txt`) passed all 33 key-number
+checks.  Regenerated tables can differ in the last floating-point digits across
+these versions; the committed `out/` CSVs are the canonical copies and the
+verification tolerances cover the differences.
+
+## Rendering without raw data (E27/E28/E29/E32)
+
+The render entry points use `experiments/common/field_params.csv` when
+`DATA_ROOT` is not set and `data/changji` is absent:
+
+```bash
+python experiments/E29_projection_decomposition/run.py   # ~1.5 min
+python experiments/E28_bounded_calibration/run.py       # ~9 min, 4 workers
+python experiments/E27_scene_convergence/run.py         # ~21 min, 3 workers
+python experiments/E32_scene_calibration/run.py         # ~45 min, 8 workers
+```
+
+`E27_WORKERS`, `E28_WORKERS`, `E29_WORKERS`, `E32_WORKERS` and `E32_SAMPLES`
+control parallelism/quick checks.  With frozen parameters, E28 and E29
+reproduce their committed per-view CSV files exactly (verified 2026-12-18).
+E32 also reads the E28 frozen features for the 150 base canopies.
 
 ## Full simulation (E01–E26)
 
@@ -61,7 +113,9 @@ python experiments/E22_recall_oracle/run.py
 python experiments/E25_uav_composition/run.py
 ```
 
-Each `experiments/E*/README.md` gives the inputs, parameters, outputs and paper section. Approximate CPU costs of the largest foundation runs on the development machine:
+Each `experiments/E*/README.md` gives the inputs, parameters, outputs and paper
+section. Approximate CPU costs of the largest foundation runs on the development
+machine:
 
 | Experiment | Content | Approximate cost |
 |---|---|---|
@@ -75,11 +129,21 @@ Each `experiments/E*/README.md` gives the inputs, parameters, outputs and paper 
 
 ## Number provenance
 
-`results/numbers.yaml` records value, experiment, table and status. For R9, the new entries cover the E32++ interaction, V-change/underestimation and repeated-split diagnostics (`e32.interaction.*`, `e32.vchange.*`, `e32.repeat.*`); R8 entries cover the E32 direct paired tests and tail diagnostics, E33+ eight-parameter/leave-out checks, and corrected register metadata; R7 entries refer to E32/E33, the label/scene audits and the T82 unclipped diagnostics; R6 entries refer to E27–E31. The corresponding CSV exports are under `results/tables/`. Where a number in the current paper is not present in the public code snapshot, the supplement and the table export are the point of verification.
+`results/numbers.yaml` records value, experiment, table and status.  R10
+reuses the existing R6–R9 keys for the frozen results; the new checks are in
+`tools/verify_key_numbers.py`.  R9 entries cover `e32.interaction.*`,
+`e32.vchange.*` and `e32.repeat.*`; R8 entries cover `e32.direct.*`,
+`e32.tail.*`, `e33.extra.*`, `e33.leaveout.*` and `e28.unclipped.*`; R7 entries
+cover `e32.*`/`e33.*` and the label/scene audits; R6 entries cover `e27.*`–`e31.*`.
+The corresponding CSV exports are under `results/tables/`.
 
 ## What is not included
 
-- Raw UAV images, `CottonYield.csv`, agronomic tables and weather files (licence/redistribution restrictions).
-- The LaTeX source of the anonymous paper (kept out of the anonymous mirror to avoid identity leakage). The compiled PDFs are in `paper/`.
+- Raw UAV images, `CottonYield.csv`, agronomic tables and weather files
+  (licence/redistribution restrictions).
+- The LaTeX source of the anonymous paper (kept out of the anonymous mirror to
+  avoid identity leakage). The compiled PDFs are in `paper/`.
 - Intermediate rendering buffers and per-seed rasters (large, regenerable).
-- A standalone runnable R6/R7/R8/R9 simulator package (E27–E33); the current public code snapshot covers E01–E26. See the paper and supplement for the R6/R7/R8/R9 analysis details and result tables.
+- No standalone raw-data simulator package for E27–E33 is needed for the
+  statistics; the render scripts are included and use the frozen field
+  parameters when the raw dataset is absent.

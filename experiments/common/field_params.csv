@@ -1,0 +1,2 @@
+density_plants_m2,nodes,internode_cm,leaf_angle_deg,branch_angle_deg,blade_width_mm,bolls_per_plant,height_cm,source
+18.526730721852676,16,5.580714285714285,65.9,56.7,80.83,8.251408005727631,79.34,"Derived from the Changji cotton dataset (He et al. 2026); same definitions as E01 fieldcal.py: plant 1 internodes, median leaf/branch inclination, median blade width, 1.5 x 2.05 m quadrats. No raw data."

@@ -1,0 +1,2 @@
+n_base_canopies,n_canopy_stage_groups,n_views_per_group,n_cameras_per_group,n_elevations_per_group,max_unique_T_count,max_unique_n_open,max_unique_n_boll,groups_with_inconsistent_label,n_topping_levels,n_stages
+150,450,8,2,4,1,1,1,0,3,3

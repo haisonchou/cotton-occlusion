@@ -1,0 +1,2 @@
+experiment,data,views,n_pairs,selection,test,pair_rule,joint
+E31,E28 grouped dataset,"close_90,close_45,close_30,close_15,far_90,far_45,far_30,far_15",28,val,new canopies,mean of per-view geometry estimates,"OLS on V1,V2,pred1,pred2; clip [0,1]"

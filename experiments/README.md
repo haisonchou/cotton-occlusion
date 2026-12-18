@@ -1,8 +1,8 @@
 # Experiment index
 
-Each experiment directory contains a `run.py`, a `README.md`, and the small result files used by the paper. Raw field/UAV data are not included; set `DATA_ROOT` to rerun. All final tables are in `results/tables/`.
+Each experiment directory contains a `run.py`, a `README.md`, and the small result files used by the paper. Raw field/UAV data are not included. E01–E26 read `DATA_ROOT`; E27–E33 run from the frozen features and frozen field parameters shipped here. All final tables are in `results/tables/`.
 
-> **Current revision.** This public code snapshot covers E01–E26, the foundation experiments. The R6/R7/R8/R9 revisions add E27–E33, the label/scene audits, E32 main-table transfer plus direct paired tests/tail diagnostics, E33+ checks, and the R9 interaction/V-change/repeated-split diagnostics; those analyses are documented in the [paper](../paper/main.pdf) and [supplement](../paper/supplementary.pdf), with result tables T45–T89 in `results/tables/`.
+> **Current revision (R10).** This public code snapshot covers E01–E33 (E30 is the real-data scope statement in the supplement, with no new code). E27–E33 include the R6/R7/R8/R9 analyses: label/scene audits, E32 scene-scale transfer with direct paired tests and tail diagnostics, E33 feature ablation/leave-out checks, and the R9 interaction/V-change/repeated-split diagnostics. Frozen per-view features and the field parameters are under the experiment `out/` directories and `experiments/common/`; the statistics can be rerun with `python tools/reproduce_stats.py`. See the [paper](../paper/main.pdf) and [supplement](../paper/supplementary.pdf) for claims, and `results/tables/` for T45–T89.
 
 | ID | Question / content |
 |---|---|
@@ -32,14 +32,28 @@ Each experiment directory contains a `run.py`, a `README.md`, and the small resu
 | E24 | Leaf-area matching against image green share |
 | E25 | Full-resolution UAV image audit and composition recomputation |
 | E26 | 20 m orthophoto/nadir camera-model check |
+| E27 | Scene-boundary convergence with a locked central target |
+| E28 | Bounded cross-view calibration and grouped splits |
+| E29 | Projection × occlusion decomposition |
+| E30 | Real-data scope statement (in the supplement; no new code) |
+| E31 | Two-image acquisition decisions |
+| E32 | Scene-scale calibration transfer (2×7→2×80; includes large→small) |
+| E33 | Geometry feature ablation and leave-one-view diagnostics |
 
-Foundation experiments most relevant to the current paper: **E01/E05** (calibration/data), **E18** (boundary), and **E19–E26** (camera model, calibration transfer, uncertainty, readout and real-image composition). The current R9 claims are E27–E33 plus the R8/R9 diagnostics, documented in the paper/supplement. The reviewer guide maps both layers.
+Foundation experiments most relevant to the current paper: **E01/E05** (calibration/data), **E18** (boundary), and **E19–E26** (camera model, calibration transfer, uncertainty, readout and real-image composition). The current R10 claims are E27–E33 plus the R6–R10 diagnostics, documented in the paper/supplement. The reviewer guide maps both layers.
 
-Run one experiment (with the dataset available):
+Run an experiment with the dataset available:
 
 ```bash
 export DATA_ROOT=/path/to/CSAMD-Database-v1.6
 python experiments/E19_camera_model/run.py
+```
+
+The E27–E33 render experiments use `experiments/common/field_params.csv` when the raw data are absent; the statistics need no raw data:
+
+```bash
+python experiments/E27_scene_convergence/run.py
+python tools/reproduce_stats.py
 ```
 
 See [docs/reproduce.md](../docs/reproduce.md) for runtimes and the lightweight checks that work without raw data.

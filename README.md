@@ -4,7 +4,7 @@
 
 ### Scene Boundaries and Viewpoint Bias in Cotton Boll-Openness Estimation
 
-**ICME 2027 submission** · **Latest revision: 18 December 2026 (R9)**
+**ICME 2027 submission** · **Latest revision: 18 December 2026 (R10)**
 
 [Paper PDF](paper/main.pdf) · [Supplementary PDF](paper/supplementary.pdf) · [Figures](figures/) · [Videos](videos/)
 [Experiments](experiments/) · [Reports](reports/) · [Reviewer guide](docs/reviewer_guide.md) · [Reproduce](docs/reproduce.md) · [Data & licences](docs/data_availability.md)
@@ -23,7 +23,7 @@
 
 1. **Scene boundary can masquerade as a “best elevation.”** With a locked central 2×2 target, the close camera is closest to unity at 30° (**OB 0.942**), while the 20 m camera stays **0.109–0.214** at 15–30° for 14–80 plants per row. Same-seed paired 15°−30° contrasts change sign across sizes (**+0.261** at 8 plants, **−0.047** at 20, **−0.053** at 28), so no tested far-camera elevation gives a near-unity target OB. The full-frame 20 m readout at 15° is **0.997 at 2×14** but **0.128 at 2×80**: the 20 m / 3.8° frame spans about **5.1 m** along the row, so it includes the row ends at 2×14 but lies inside the rows at 2×80. The 20 m parameter is the target-to-camera Euclidean distance, not flight altitude; at 15° the camera is 5.2 m above the target.
 
-2. **Calibration is scene-specific, and “bounded” is not “transferable.”** On 720 held-out 2×7 views (30 base canopies), a per-camera nadir fit for $T_{\text{count}}$ has **18.6 pp MAE** (6.1% of predictions outside [0, 1]); clipping gives 17.9 pp and geometry conditioning reaches **11.1 pp**. Geometry is **−3.14 pp** better than V-only (95% CI −3.79 to −2.40); a target-view reference (16 parameters) is only 0.06 pp lower but needs target-view labels. E32 repeats the calibration on the same 150 base canopies with a 2×80 expansion: a 2×7-trained geometry model degrades to **18.5 pp**, and its advantage is no longer evident at 2×80 (**+0.03 pp**, 95% CI −0.56 to 0.69). The per-canopy paired difference in geometry−V-only is **+3.17 pp** larger at 2×80 than at 2×7 (95% CI +2.69 to +3.60); geometry P95 rises from 29.2 to **51.4 pp**. Retraining on 2×80 recovers a relative gain (**−2.60 pp**, CI −3.17 to −2.04) but still leaves **15.5 pp MAE**. The fixed 2×2 target is locked in 450/450 checkpoint pairs; scene-level $T_{\text{count}}$ includes all 160 plants (including off-frame), while full-frame $V$ counts only visible pixels. All fitted models except the linear baseline are clipped to [0, 1] before scoring; unclipped geometry has 23/720 out-of-range values and 11.63 pp MAE versus 11.13 pp after clipping (T82). R9 exploratory diagnostics (30 held-out base canopies, 2000 bootstrap resamples, seed 7) add: at far 15° the visible share $V$ falls from **0.167** at 2×7 to **0.051** at 2×80 and **all 90** test views underestimate; the camera-configuration × elevation interaction is **+17.8 pp** (95% CI 14.6–20.8). Five repeated 60/20/20 splits keep the geometry-advantage change at **+2.62 to +3.03 pp** (T87–T89).
+2. **Calibration is scene-specific, and “bounded” is not “transferable.”** On 720 held-out 2×7 views (30 base canopies), a per-camera nadir fit for $T_{\text{count}}$ has **18.6 pp MAE** (6.1% of predictions outside [0, 1]); clipping gives 17.9 pp and geometry conditioning reaches **11.1 pp**. Geometry is **−3.14 pp** better than V-only (95% CI −3.79 to −2.40); a target-view reference (16 parameters) is only 0.06 pp lower but needs target-view labels. E32 repeats the calibration on the same 150 base canopies with a 2×80 expansion: a 2×7-trained geometry model degrades to **18.5 pp**, and its advantage is no longer evident at 2×80 (**+0.03 pp**, 95% CI −0.56 to 0.69). The per-canopy paired difference in geometry−V-only is **+3.17 pp** larger at 2×80 than at 2×7 (95% CI +2.69 to +3.60); geometry P95 rises from 29.2 to **51.4 pp**. Retraining on 2×80 recovers a relative gain (**−2.60 pp**, CI −3.17 to −2.04) but still leaves **15.5 pp MAE**. The fixed 2×2 target is locked in 450/450 checkpoint pairs; scene-level $T_{\text{count}}$ includes all 160 plants (including off-frame), while full-frame $V$ counts only visible pixels. All fitted models except the linear baseline are clipped to [0, 1] before scoring; unclipped geometry has 23/720 out-of-range values and 11.63 pp MAE versus 11.13 pp after clipping (T82). Exploratory diagnostics (30 held-out base canopies, 2000 bootstrap resamples, seed 7) add: at far 15° the visible share $V$ falls from **0.167** at 2×7 to **0.051** at 2×80 and **all 90** test views underestimate; the camera-configuration × elevation interaction is **+17.8 pp** (95% CI 14.6–20.8). Five repeated 60/20/20 splits keep the geometry-advantage change at **+2.62 to +3.03 pp** (T87–T89).
 
 3. **OB is a product—and the two factors can cancel.** Across 300 simulated views, both factors deviate by more than 5% from one in opposite directions in **225 / 300** views. At close 45° and 50% open, **OB = 0.958** while $P/T = 1.267$ and $V/P = 0.756$. Isolated bolls give $V/P = 1$ but OB = 0.979 solely from pixel-versus-nominal area discretisation. An OB near one is not a certificate of accuracy.
 
@@ -33,7 +33,7 @@
 
 **How the numbers are made.** The canopy parameters are constrained by a 22-treatment / 66-quadrat field campaign, 50-plant architecture surveys, and a per-node morphology survey. Every rendered pixel carries an organ ID, so visible white area and nominal white area are measured directly—not estimated by segmentation. The simulation uses 10 seeds and a resolution-convergence check. The complete setting, tables and limitations are in the [paper](paper/main.pdf) and the [supplementary material](paper/supplementary.pdf).
 
-> **Revision note.** The R9 revision implements the fourth-round finalization: the abstract is 150 words with `field-informed` wording and a visible-to-nominal white-area ratio; the introduction is organized as boundary-controlled evaluation / mechanism / cross-scale calibration; §3.2 states that the 20 m camera parameter is the target-to-camera Euclidean distance, not flight altitude; and §4.3 reports the 15° close-vs-far cross-scale failure with bootstrap scope. It adds exploratory E32++ diagnostics (camera×elevation interaction +17.8 pp, $V$ change and underestimation; T87/T88), a five-split robustness check (T89), and the both-camera leave-out sentence (1.68–6.66 pp). E34 counterfactual rendering and real multi-view validation remain deferred; the combined scene/frame limitation and the composition-only real-image scope are explicit. The R6/R7/R8 studies remain the foundation; the current paper and supplement are authoritative where an earlier summary differs.
+> **Revision note.** R10 is the reproducibility/finalization revision: public code now covers E01–E33; E27/E28/E29/E32 render without raw data via `experiments/common/field_params.csv`, and all E28/E31/E32/E33 statistics can be recomputed from the frozen per-view features with `tools/reproduce_stats.py`, then checked with `tools/verify_key_numbers.py`. The main text states the 20 m / 15° / full-frame conditions in the abstract, adds the exploratory camera-configuration × elevation interaction (17.82 pp, 95% CI 14.62–20.83) and the far-camera 15° underestimation case (90/90 views, 30 base canopies; canopy-level ΔV–ΔMAE correlation −0.27), and the supplement adds a first-page navigation table plus the existing large→small direction. Main remains 6 pages; the abstract ≤150 words. R9 finalized the fourth-round changes (camera definition, 150-word abstract, §4.3 15° comparison, T87–T89); R6/R7/R8 remain the foundation. E34 counterfactual rendering and real multi-view validation remain deferred.
 
 ## Visual tour
 
@@ -85,7 +85,7 @@ The table links the current claims to the paper, supplement, result tables and p
 <details>
 <summary><b>Foundation analyses (E01–E26) and older one-page reports</b></summary>
 
-The public code and report archive covers the experiments that established the canopy model, the field calibration, the readout definitions and the R5 foundation analyses. They remain useful for provenance, but the current R9 claims above take precedence.
+The public code and report archive covers the experiments that established the canopy model, the field calibration, the readout definitions and the R5 foundation analyses. They remain useful for provenance, but the current R10 claims above take precedence.
 
 | Topic | Experiments | English one-pager |
 |---|---|---|
@@ -103,15 +103,25 @@ The public code and report archive covers the experiments that established the c
 
 ## Reproduce and inspect
 
-**No raw data required.** The paper, supplement, result tables, numbers and figures are directly readable in this repository:
+**No raw data required for the statistics.** The paper, supplement, result tables, numbers and figures are directly readable in this repository:
 
-- `paper/main.pdf` (6 pages) · `paper/supplementary.pdf` (21 pages, 7 figures, 50 tables)
-- `results/tables/` — final result tables, including the R6/R7/R8/R9 tables T45–T89
+- `paper/main.pdf` (6 pages) · `paper/supplementary.pdf` (23 pages, 7 figures, 50 tables)
+- `results/tables/` — final result tables, including the R6–R10 tables T45–T89
 - `results/numbers.yaml` — number → value map with experiment, table and status (1437 entries in the current map)
 - `figures/` — main, supplementary and foundation figures
-- `reports/` — full reports and English one-pagers; `experiments/` — E01–E26 code and small outputs
+- `reports/` — full reports and English one-pagers; `experiments/` — E01–E33 code, READMEs and frozen outputs
+- `experiments/common/field_params.csv` — frozen field-informed parameters
+- `docs/frozen_features.md` — row counts, field dictionary, frozen split and seeds
+- `tools/reproduce_stats.py`, `tools/verify_key_numbers.py` — data-free statistics and checks
 
-**Full simulation.** The public code snapshot covers E01–E26 and requires a local copy of the Changji dataset (`DATA_ROOT`); see [docs/reproduce.md](docs/reproduce.md) for commands and runtimes. The additional R6/R7/R8/R9 experiments (E27–E33 plus the R8/R9 diagnostics) are reported in the paper and supplement, and their result tables and numeric entries are included here.
+**Statistics without raw data.**
+
+```bash
+python tools/reproduce_stats.py
+python tools/verify_key_numbers.py
+```
+
+**Full simulation.** The public code snapshot covers E01–E33 (E30 is the real-data scope statement). E01–E26 read the raw Changji dataset via `DATA_ROOT`; E27/E28/E29/E32 render from `experiments/common/field_params.csv` when the raw data are absent. See [docs/reproduce.md](docs/reproduce.md) for commands, runtimes and tolerances.
 
 ## Scope, data and limitations
 
@@ -126,15 +136,17 @@ The public code and report archive covers the experiments that established the c
 
 | Path | Contents |
 |---|---|
-| `paper/` | Current anonymous main paper (6 pages) and single supplementary PDF (21 pages). |
+| `paper/` | Current anonymous main paper (6 pages) and single supplementary PDF (23 pages). |
 | `figures/paper/` | Current main figures (scene boundary; projection/occlusion) and retained paper figures. |
 | `figures/supplement/` | E27–E29 supplement figures, site map and defoliation sequence. |
 | `figures/extra/` | Foundation analysis figures from E19–E25. |
 | `figures/archive/` | Superseded R5 composite figure, retained for transparency. |
 | `docs/` | Reviewer guide, reproduction, data/licences, limitations. |
-| `experiments/` | E01–E26: runnable code, README and small outputs. |
-| `reports/` | E01–E26 full reports + English one-pagers. |
-| `results/` | Final tables (T03–T89), R6/R7/R8/R9 result CSVs, and `numbers.yaml`. |
+| `experiments/` | E01–E33: runnable code, README, small outputs and frozen features. |
+| `experiments/common/` | Frozen field-informed parameters (`field_params.csv`) and notes. |
+| `reports/` | E01–E26 full reports + English one-pagers; E27–E33 READMEs. |
+| `results/` | Final tables (T03–T89), R6–R10 result CSVs, and `numbers.yaml`. |
+| `tools/` | Data-free statistics reproduction and key-number verification. |
 | `videos/` | Illustrative growth/elevation-sweep video and previews. |
 | `src/` | Structural cotton model, renderer and readout metrics. |
 

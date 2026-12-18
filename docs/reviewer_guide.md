@@ -2,8 +2,17 @@
 
 This page maps the current claims to experiments, paper sections, supplementary
 tables and public files. Current figures are in [`figures/`](../figures/); the
-R6/R7/R8/R9 result tables are in [`results/tables/`](../results/tables/) and the
+R6–R10 result tables are in [`results/tables/`](../results/tables/) and the
 numeric map is [`results/numbers.yaml`](../results/numbers.yaml).
+
+**R10 reproducibility package.** The public code now covers E01–E33 (E30 is the
+real-data scope statement). E27/E28/E29/E32 can be rendered without the raw
+field data using `experiments/common/field_params.csv`; all E28/E31/E32/E33
+statistics can be recomputed from the frozen per-view features with
+`python tools/reproduce_stats.py`, followed by
+`python tools/verify_key_numbers.py`. The field dictionary, row counts and
+frozen split are in [`frozen_features.md`](frozen_features.md); details and
+runtimes are in [`reproduce.md`](reproduce.md).
 
 ## The 60-second story
 
@@ -83,8 +92,9 @@ numeric map is [`results/numbers.yaml`](../results/numbers.yaml).
   rendering checks, resolution convergence, leaf-transparency control, the basis
   for the analytic oracle-count bias, the E28 clipping diagnostics (T82), E32
   direct paired tests (T83), P95 tail diagnostics (T84), and E33+ checks
-  (T85/T86) are in the 21-page supplement (50 tables); R9 adds T87–T89
-  (interaction, V change/underestimation, repeated splits).
+  (T85/T86) are in the supplement; R9 adds T87–T89 (interaction, V change/
+  underestimation, repeated splits). The per-view frozen features let E28/E32
+  statistics be recomputed with `tools/reproduce_stats.py`.
 - **Single-factor vs joint perturbations:** E02 single-factor nadir ranges are
   **0.10–0.99**; E11 joint Latin-hypercube 5–95% is **0.10–1.03**.
 - **Foundation analyses:** E01–E26 code and one-pagers remain in
@@ -97,12 +107,13 @@ numeric map is [`results/numbers.yaml`](../results/numbers.yaml).
 
 1. The main paper: [paper/main.pdf](../paper/main.pdf) (6 pages).
 2. The single supplementary PDF: [paper/supplementary.pdf](../paper/supplementary.pdf)
-   (21 pages, 7 figures, 50 tables).
+   (23 pages, 7 figures, 50 tables).
 3. The two main figures: [scene boundary](../figures/paper/scene_boundary.webp)
    and [projection–occlusion plane](../figures/paper/projection_occlusion.webp).
 4. This page; for any number, open [`results/numbers.yaml`](../results/numbers.yaml)
-   and follow its experiment/table key. New R9 keys include `e32.interaction.*`,
-   `e32.vchange.*` and `e32.repeat.*`; the R6/R7/R8 keys are retained.
+   and follow its experiment/table key. R9 keys include `e32.interaction.*`,
+   `e32.vchange.*` and `e32.repeat.*`; the R6/R7/R8 keys are retained. R10
+   adds code and frozen features, not new numeric keys.
 5. If you need code-level provenance, start with [reproduce.md](reproduce.md) and
    the [experiment index](../experiments/README.md).
 

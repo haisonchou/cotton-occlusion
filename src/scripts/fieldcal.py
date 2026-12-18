@@ -1,4 +1,4 @@
-﻿r"""Field calibration against the Changji 2024 dataset, and the corrected sweep.
+r"""Field calibration against the Changji 2024 dataset, and the corrected sweep.
 
 Step 1  read the field measurements (yield quadrats, agronomy, morphology)
 Step 2  derive the parameter set from them (no free hand-tuning except where the
@@ -97,6 +97,27 @@ def read_field(root):
         branch_angle_iqr=float(branch.quantile(0.75) - branch.quantile(0.25)),
         blade_width_mm=float(m["average_blade_width(mm)"].median()),
         bolls_per_section=m.groupby(["crop_batch", "cotton_sections"])["bell_count"].sum(),
+    )
+
+
+def read_field_params(path):
+    """Read a frozen field-informed parameter row.
+
+    The CSV stores the scalars returned by read_field() that field_params()
+    consumes.  E27/E28/E29/E32 use this path when the raw Changji data are not
+    available locally, so the render experiments can run without redistributed
+    field data.
+    """
+    row = pd.read_csv(path, float_precision="round_trip").iloc[0]
+    return dict(
+        density=float(row["density_plants_m2"]),
+        nodes=int(row["nodes"]),
+        internode_cm=float(row["internode_cm"]),
+        leaf_angle=float(row["leaf_angle_deg"]),
+        branch_angle=float(row["branch_angle_deg"]),
+        blade_width_mm=float(row["blade_width_mm"]),
+        bolls_plant=float(row["bolls_per_plant"]),
+        height_cm=float(row["height_cm"]),
     )
 
 

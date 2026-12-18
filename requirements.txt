@@ -5,3 +5,4 @@ PyYAML
 Pillow
 opencv-python-headless
 statsmodels
+scikit-learn

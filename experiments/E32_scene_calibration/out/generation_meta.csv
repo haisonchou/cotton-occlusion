@@ -1,0 +1,2 @@
+experiment,n_samples,splits,scenes,target,camera_target,stages,views,resolution,n_rows,target_label_scope
+E32,150,reuses E28 60/20/20 by base canopy,2x7 reference + 2x80 expansion; target-locked 2x2,"cols 3-4 of the E28 2x7 block (ids 3,4,10,11)","0.55 x 2x7 canopy height, fixed across scene sizes",nominal 20/50/80pct at TT 1000/1150/1300,close/far x 90/45/30/15 deg along row,384,2,extended full-frame actual T_count; target IDs diagnostic

@@ -1,0 +1,4 @@
+quantity,definition,mean_pp,lo_pp,hi_pp,n_base_canopies,n_bootstrap,seed
+geometry_advantage_change,(G−V) on the 2x80 test minus (G−V) on the 2x7 test; same 2x7-trained models,3.170555854034222,2.686361433780983,3.6000420778374798,30,2000,7
+geometry_cross_scale_degradation,geometry MAE when the 2x7-trained model is tested on 2x80 minus 2x7,7.3259230349495335,6.115293966315725,8.401498965826518,30,2000,7
+geometry_retrain_recovery,geometry MAE on 2x80: retrained on 2x80 minus trained on 2x7,-2.9048297870766433,-3.6747005385498483,-2.0876789870346375,30,2000,7

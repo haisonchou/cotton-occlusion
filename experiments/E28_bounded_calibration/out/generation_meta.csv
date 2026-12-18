@@ -1,0 +1,2 @@
+experiment,n_samples,splits,stages,views,resolution,lbe_samples,target
+E28,150,"60/20/20 by base canopy, stratified by topping",nominal 20/50/80pct at TT 1000/1150/1300; actual T_count by topping,close/far x 90/45/30/15 deg along row,384,"leaf/internode +-20%, pitch/branch +-15 deg",whole-frame T_count (open bolls / all bolls)

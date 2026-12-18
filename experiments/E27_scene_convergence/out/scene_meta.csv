@@ -1,0 +1,2 @@
+experiment,n_rows,n_per_row,seeds,elevations,cameras,resolution,tt,close_distance_m,close_fov_deg,far_distance_m,far_fov_deg,ground_extent_close_m,ground_extent_far_m,target_set,camera_target
+E27,"2,4,6","8,14,20,28,40,56,80",0-9,"90,60,45,30,15","close,far",384,1150.0,1.6,45.0,20.0,3.795841275241682,1.3254833995939042,1.3254833995939042,"central 2x2, relative offsets +-1",0.55 x target-set height per seed (fixed across sizes)

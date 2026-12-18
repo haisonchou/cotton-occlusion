@@ -1,10 +1,11 @@
 # Limitations and scope
 
 This page lists what the paper does **not** establish, and where the caveats are
-documented. It reflects the current revision (R9: camera-distance definition,
-shortened abstract and reorganized contributions, 15° cross-scale failure in the
-main text, bootstrap scope, E32++ exploratory diagnostics and repeated-split
-robustness; E34 remains deferred).
+documented. It reflects the current revision (R10: public E27–E33 code, frozen
+features and field parameters, data-free statistics, abstract conditions and
+main-text exploratory diagnostics; R9 camera-distance definition, 15° cross-scale
+failure, bootstrap scope, E32++ diagnostics and repeated-split robustness remain;
+E34 is still deferred).
 
 ## Simulation, not oblique field validation
 
@@ -24,14 +25,14 @@ robustness; E34 remains deferred).
 ## Readouts, targets and calibration
 
 - The pixel-share readout is `OB = V/T`, where `V` is the visible white share and `T` is the true white area share. It is a ratio, not an open-boll count.
-- The calibration target is `T_count` (open bolls over all bolls), not `OB`. On the 2×7 reference, geometry conditioning reaches an MAE of about 11.1 pp, but its advantage is no longer evident at 2×80 without retraining; the per-canopy paired change in geometry−V-only is +3.17 pp (95% CI +2.69 to +3.60), and retraining on 2×80 still leaves 15.5 pp MAE. The stage names 20/50/80% are nominal; actual `T_count` varies by topping (0.286/0.714/1.000 at topping 12, 0.200/0.500/0.800 at 15, 0.182/0.455/0.727 at 18). R9 exploratory diagnostics (30 held-out base canopies, 2000 bootstrap resamples, seed 7) give a camera-configuration × elevation interaction of +17.82 pp (95% CI 14.62–20.83); at far 15° the visible share `V` falls from 0.167 to 0.051 and all 90 test views underestimate. These are post hoc group summaries, not pre-specified tests.
+- The calibration target is `T_count` (open bolls over all bolls), not `OB`. On the 2×7 reference, geometry conditioning reaches an MAE of about 11.1 pp, but its advantage is no longer evident at 2×80 without retraining; the per-canopy paired change in geometry−V-only is +3.17 pp (95% CI +2.69 to +3.60), and retraining on 2×80 still leaves 15.5 pp MAE. The stage names 20/50/80% are nominal; actual `T_count` varies by topping (0.286/0.714/1.000 at topping 12, 0.200/0.500/0.800 at 15, 0.182/0.455/0.727 at 18). Exploratory diagnostics (30 held-out base canopies, 2000 bootstrap resamples, seed 7) give a camera-configuration × elevation interaction of +17.82 pp (95% CI 14.62–20.83); at far 15° the visible share `V` falls from 0.167 to 0.051 and all 90 test views underestimate. These are post hoc group summaries, not pre-specified tests.
 - All fitted models other than the linear baseline are clipped to [0, 1] before scoring; the main table's out-of-range column is therefore after clipping. Raw geometry OLS has 23/720 out-of-range predictions and 11.63 pp MAE, versus 11.13 pp after clipping (T82).
 - E32's unchanged target `T_count` across scene sizes follows from all plants sharing the checkpoint opening fraction; it cannot validate heterogeneous canopy labels. It is a mechanism diagnostic, not a deployment label check.
 - The E20 reference nadir calibration applied to unseen canopies has extreme residual error (170.8 pp unbounded, 34.8 pp after truncation). Raw calibration residuals from the older 2×7 analysis are not the current test metric.
 - The oracle count is not uniformly unbiased (nadir mean bias +2.1 / −2.1 / −9.8 pp at 20 / 50 / 80% open). The detector proxy is a hypothetical threshold model, not a trained detector.
 - E29 decomposes `OB` into projection and occlusion factors. A value near one can be cancellation between the factors, not evidence of an accurate readout.
 - E31 found no reliable two-view gain; a second image is not a general solution under the tested design.
-- E34 (occluder-type attribution for occluded open bolls) was not executed; E29 and E32 report projection/occlusion and scene-transfer readouts, not organ-class or outer-plant attribution. E32 changes outer occlusion, the visible plant set and frame coverage at once, so its degradation is a combined scene-extension effect. The R9 repeated-split check uses five fixed 60/20/20 splits and keeps the frozen split as the primary analysis; it does not redo model selection. MARS is not analysed.
+- E34 (occluder-type attribution for occluded open bolls) was not executed; E29 and E32 report projection/occlusion and scene-transfer readouts, not organ-class or outer-plant attribution. E32 changes outer occlusion, the visible plant set and frame coverage at once, so its degradation is a combined scene-extension effect. The repeated-split check uses five fixed 60/20/20 splits and keeps the frozen split as the primary analysis; it does not redo model selection. MARS is not analysed.
 
 ## Real-image composition
 
